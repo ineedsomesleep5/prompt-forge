@@ -26,6 +26,7 @@ engine/        How we build prompts: the method, the quality rubric, reusable pa
 library/       Our finished prompts, by category (index: library/README.md)
 studies/       Breakdowns of other people's prompts and what we took from them
 projects/      Catalog of open-source projects and builds worth referencing (index: projects/README.md)
+references/    Full repos we study, linked in as submodules (agent-demos, golden-line)
 templates/     Blank templates for prompts, studies and project entries
 scripts/       build_index.py regenerates the library and project indexes
 .claude/skills Slash commands: forge, improve, study, track

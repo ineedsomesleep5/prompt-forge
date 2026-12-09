@@ -4,11 +4,13 @@ Open-source projects and builds worth referencing. Use `/track` to add one.
 
 | Project | Kind | Link | License | Tags |
 |---|---|---|---|---|
+| [The Golden Line](golden-line.md) | app | [repo](https://github.com/StarKnightt/golden-line) | MIT | three-js, webgpu, procedural, code-film, cinematic-cameras, claude-code |
 | [Anthropic Prompt Engineering Interactive Tutorial](anthropic-prompt-tutorial.md) | course | [repo](https://github.com/anthropics/prompt-eng-interactive-tutorial) | unknown | claude, tutorial, fundamentals |
 | [Claude Cookbook](anthropic-cookbook.md) | course | [repo](https://github.com/anthropics/anthropic-cookbook) | unknown | claude, recipes, tool-use, rag |
 | [OpenAI Cookbook](openai-cookbook.md) | course | [repo](https://github.com/openai/openai-cookbook) | unknown | gpt, recipes, guides |
 | [promptfoo](promptfoo.md) | eval | [repo](https://github.com/promptfoo/promptfoo) | unknown | testing, evals, red-teaming |
 | [DSPy](dspy.md) | framework | [repo](https://github.com/stanfordnlp/dspy) | unknown | optimization, pipelines, python |
+| [Agent Demos](agent-demos.md) | prompt-library | [repo](https://github.com/RezAIT00/agent-demos) | none stated | coding-agents, benchmarks, three-js, code-film, model-comparison |
 | [Anthropic Skills](anthropic-skills.md) | prompt-library | [repo](https://github.com/anthropics/skills) | unknown | claude, skills, agents |
 | [Awesome ChatGPT Prompts](awesome-chatgpt-prompts.md) | prompt-library | [repo](https://github.com/f/awesome-chatgpt-prompts) | unknown | role-prompts, collection |
 | [Prompt Engineering Guide](prompt-engineering-guide.md) | prompt-library | [repo](https://github.com/dair-ai/Prompt-Engineering-Guide) | unknown | guide, techniques, papers |

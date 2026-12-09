@@ -1,0 +1,6 @@
+[submodule "references/agent-demos"]
+	path = references/agent-demos
+	url = https://github.com/RezAIT00/agent-demos
+[submodule "references/golden-line"]
+	path = references/golden-line
+	url = https://github.com/StarKnightt/golden-line

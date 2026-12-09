@@ -5,7 +5,9 @@ Our finished prompts. Use `/forge` to make a new one, `/improve` to sharpen one.
 | Prompt | Category | Target | Score | Status | Tags |
 |---|---|---|---|---|---|
 | [Agent System Prompt Scaffold](agents/agent-system-prompt.md) | agents | claude | 36/40 | draft | system-prompt, agent, tools |
+| [Goal + Critic Loop Build Brief](agents/goal-critic-loop.md) | agents | claude | 36/40 | draft | coding-agent, goal, critic-loop, short-brief, visual-build |
 | [Code Reviewer](coding/code-reviewer.md) | coding | claude | 37/40 | draft | code-review, bugs, pull-request |
+| [Code-Built Film Brief](image-video/code-film-brief.md) | image-video | claude | 37/40 | draft | code-film, three-js, coding-agent, long-brief, proof-gates, video |
 | [Image Prompt Formula](image-video/image-prompt.md) | image-video | midjourney | 36/40 | draft | image, midjourney, flux, formula |
 | [Video Shot Writer](image-video/video-shot-writer.md) | image-video | claude | 37/40 | draft | video, sora, veo, shot-list, storyboard |
 | [Prompt Improver](meta/prompt-improver.md) | meta | any-llm | 38/40 | draft | meta-prompting, rewrite, rubric |

@@ -58,3 +58,67 @@ Split big jobs into steps where each prompt's output feeds the next (research �
 
 ## Meta-prompting
 Ask a model to write or improve a prompt, giving it the rubric. See `library/meta/prompt-improver.md`.
+
+---
+
+## Patterns from big agent builds
+
+From `studies/agent-demos-the-clockmaker.md` and `studies/golden-line-brief.md`. These matter most for long, autonomous builds (films, games, worlds made in code).
+
+### Proof gates
+Turn every taste word into a measurement the agent must save and fix. "Vivid" becomes a number it can fail.
+```
+Prove it: for every 6th frame, count the 30° hue bins holding ≥3% of pixels with saturation ≥0.35.
+Every frame in the first 5 s needs ≥4 bins. Save results to hook/colour.json and fix every second that fails.
+```
+
+### Audience behaviour as the reason
+Describe how the real audience behaves, then the rules. The agent can then judge cases the rules miss.
+```
+This will be posted on X, where people decide in a second whether to stop scrolling.
+So frame 0 is the thumbnail and must be one of the three best images in the film.
+```
+
+### The law
+Replace "make it realistic" with the real numbers the subject must obey. Real constraints produce richer detail than adjectives.
+```
+The balance wheel swings at 4 Hz with ~280° amplitude; the pendulum's period follows T = 2π√(L/g).
+```
+
+### Name past failures
+Tell the agent what went wrong last time, specifically.
+```
+An earlier build was criticised for a bass-heavy mix and steady high tones. Do not repeat either.
+```
+
+### Deterministic render contract
+For anything turned into video: an API that renders any moment exactly, captured frame by frame, never screen-recorded.
+```
+With ?render=1, expose window.ready, window.renderAt(t) (same t → same image) and window.renderAudio().
+Capture frames at t = frame/60 and pipe them into ffmpeg.
+```
+
+### Final-reply spec
+List exactly what the last message must report, so every run is comparable and checkable.
+```
+In your final reply give: the file paths, ffprobe resolution/fps/duration, loudness and true peak, and a 3-5 line summary.
+```
+
+### Goal + capped critic loop
+Define "done" as a goal, and have a separate critic review screenshots, with a round limit so it can't polish forever.
+```
+Goal: it runs at 60 fps and the critic's last round found nothing major (or 5 rounds are done).
+Critic loop: a separate critic compares screenshots against refs/ side by side and lists what looks fake or ugly. Fix and repeat, max 5 rounds.
+```
+
+### Reference photos as ground truth
+Have the agent collect real reference images first and judge its output against them, not against its own idea of good.
+```
+Before building, download 6-10 real reference photos of {{SUBJECT}} into refs/.
+```
+
+### Flag what matters most
+One line saying where effort should go: "cameras (this is the most important part)".
+
+### Long brief vs. short brief
+Long specs (3,000 words) buy control, consistency and comparability across models. Short briefs with a goal and critic loop (300 words) leave room for the model's taste. For a new idea, try both.
