@@ -1,0 +1,24 @@
+---
+name: Awesome ChatGPT Prompts
+url: https://github.com/f/awesome-chatgpt-prompts
+kind: prompt-library
+license: unknown
+tags: [role-prompts, collection]
+added: 2026-12-09
+---
+
+# Awesome ChatGPT Prompts
+
+**One line:** One of the biggest community collections of role-play style prompts ("Act as a ...").
+
+## Why it's interesting
+
+Huge volume of real-world prompts; useful raw material for /study and for seeing which patterns people reach for.
+
+## Use it for
+
+- Finding a starting point for a niche task, then running it through /improve
+
+## Notes
+
+Seeded from memory when the repo was created; run `/track https://github.com/f/awesome-chatgpt-prompts` to verify details and fill in the license.
