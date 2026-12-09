@@ -11,7 +11,7 @@ added: 2026-12-09
 
 **One line:** Fixed prompts for coding agents, and what different models built from them, compared side by side (60+ briefs, HTML builds, MP4 videos, stills and notes).
 
-Full copy linked at `references/agent-demos/`. Playable site: https://rezait00.github.io/agent-demos/
+This repo is a fork of it: its briefs and results are in `prompts/`. Playable site: https://rezait00.github.io/agent-demos/
 
 ## Why it's interesting
 

@@ -11,7 +11,7 @@ added: 2026-12-09
 
 ## The prompt
 
-About 3,000 words; read it in full at `references/agent-demos/prompts/the-clockmaker/prompt.md`.
+About 3,000 words; read it in full at `prompts/the-clockmaker/prompt.md`.
 It asks a coding agent for a 40-second vertical three.js film: a camera pulls out from a watch's escapement through a clock tower, a clockwork city, a clockwork planet and an orrery, which turns out to be the watch's own balance wheel. Opening:
 
 > Create a single self-contained HTML file using three.js that renders "The Clockmaker": a 40-second vertical film that pulls out from the escapement of a watch through a chain of ever-larger machines driven by its ticking [...] until the orrery turns out to be the watch's own balance wheel.

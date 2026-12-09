@@ -1,6 +1,7 @@
 # Prompt Forge
 
-Our prompt engine and reference library. Prompts here follow one house style, the [Agent Demos](https://github.com/RezAIT00/agent-demos) style: see [`engine/house-style.md`](engine/house-style.md).
+Our prompt engine and reference library, built on a fork of [Agent Demos](https://github.com/RezAIT00/agent-demos).
+The upstream demos (60+ briefs, with every model's HTML builds, videos and stills) are in [`prompts/`](https://github.com/ineedsomesleep5/prompt-forge/tree/main/prompts), listed in the [demo catalog](https://github.com/ineedsomesleep5/prompt-forge/blob/main/README.md). Prompts here follow one house style, the [Agent Demos](https://github.com/RezAIT00/agent-demos) style: see [`engine/house-style.md`](https://github.com/ineedsomesleep5/prompt-forge/blob/main/engine/house-style.md).
 
 Use it to:
 
@@ -30,7 +31,8 @@ briefs/        Ready-to-run agent briefs, each with its recorded runs (index: br
 library/       Reusable prompts and templates, by category (index: library/README.md)
 studies/       Breakdowns of other people's prompts and what we took from them
 projects/      Catalog of open-source projects and builds worth referencing (index: projects/README.md)
-references/    Full repos we study, linked in as submodules (agent-demos, golden-line)
+prompts/       Upstream Agent Demos briefs and every model's results (don't edit: synced from upstream)
+references/    Other repos we study, linked in as submodules (golden-line)
 templates/     Blank templates for prompts, briefs, studies and project entries
 scripts/       build_index.py regenerates the indexes (library, briefs, studies, projects)
 .claude/skills Slash commands: forge, improve, study, track, log-run
@@ -43,3 +45,9 @@ scripts/       build_index.py regenerates the indexes (library, briefs, studies,
 3. After adding or editing files, run `python3 scripts/build_index.py`.
 4. A prompt only goes in `library/` once it scores 4+ on every line of `engine/quality-rubric.md`.
 5. When a study teaches us a new trick, add it to `engine/patterns.md`.
+
+## Staying in sync with Agent Demos
+
+This repo is a fork. When Agent Demos adds new demos, press **Sync fork** on the GitHub page (or ask Claude to sync it).
+Syncing stays clean because we never edit upstream files: the root `README.md`, `prompts/`, `.github/pages/`, `.github/workflows/` and `.gitignore`.
+Our own front page is this file, `.github/README.md`, which GitHub shows instead of the root README.

@@ -3,6 +3,13 @@
 This repo is a prompt engine and reference library. Act as a senior prompt engineer and librarian.
 Work out which mode the user wants from what they say. The slash commands in `.claude/skills/` hold the full steps for each mode.
 
+## This repo is a fork of Agent Demos
+
+- Upstream files belong to Agent Demos and are never edited: the root `README.md`, `prompts/`, `.github/pages/`, `.github/workflows/`, `.gitignore`. Editing them would make syncing the fork conflict.
+- Our front page is `.github/README.md`. Our own work lives in `engine/`, `briefs/`, `library/`, `studies/`, `projects/`, `templates/`, `references/`, `scripts/`.
+- `prompts/` is the best reference we have for the house style: read the relevant upstream prompt before writing a new brief of the same kind.
+- To sync with upstream: `git fetch https://github.com/RezAIT00/agent-demos main` then merge it; or the user presses Sync fork on GitHub.
+
 ## House style
 
 Write every prompt in the house style: `engine/house-style.md` (the Agent Demos style). It sets the voice, how long to make a brief, and the order of its sections.
