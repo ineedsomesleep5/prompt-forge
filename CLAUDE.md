@@ -5,10 +5,11 @@ Work out which mode the user wants from what they say. The slash commands in `.c
 
 ## This repo is a fork of Agent Demos
 
-- Upstream files belong to Agent Demos and are never edited: the root `README.md`, `prompts/`, `.github/pages/`, `.github/workflows/`, `.gitignore`. Editing them would make syncing the fork conflict.
+- Upstream files belong to Agent Demos and are never edited: the root `README.md`, `prompts/`, `.github/pages/`, `.github/workflows/pages.yml`, `.gitignore`. Editing them would make syncing the fork conflict. (`.github/workflows/sync-upstream.yml` is ours.)
 - Our front page is `.github/README.md`. Our own work lives in `engine/`, `briefs/`, `library/`, `studies/`, `projects/`, `templates/`, `references/`, `scripts/`.
 - `prompts/` is the best reference we have for the house style: read the relevant upstream prompt before writing a new brief of the same kind.
-- To sync with upstream: `git fetch https://github.com/RezAIT00/agent-demos main` then merge it; or the user presses Sync fork on GitHub.
+- Syncing: `.github/workflows/sync-upstream.yml` merges upstream into main every day and rebuilds the demo site when something new came in. By hand: Sync fork on GitHub, or fetch `https://github.com/RezAIT00/agent-demos main` and merge it.
+- The demo site (built by upstream's `pages.yml` on every push to main) is at https://ineedsomesleep5.github.io/prompt-forge/.
 
 ## House style
 

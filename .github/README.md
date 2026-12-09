@@ -48,6 +48,9 @@ scripts/       build_index.py regenerates the indexes (library, briefs, studies,
 
 ## Staying in sync with Agent Demos
 
-This repo is a fork. When Agent Demos adds new demos, press **Sync fork** on the GitHub page (or ask Claude to sync it).
-Syncing stays clean because we never edit upstream files: the root `README.md`, `prompts/`, `.github/pages/`, `.github/workflows/` and `.gitignore`.
+This repo is a fork. A daily workflow (`.github/workflows/sync-upstream.yml`) pulls in new Agent Demos and rebuilds the demo site. To sync right away, press **Sync fork** on the GitHub page, or run the workflow from the Actions tab.
+
+**Play the demos:** https://ineedsomesleep5.github.io/prompt-forge/
+
+Syncing stays clean because we never edit upstream files: the root `README.md`, `prompts/`, `.github/pages/`, `.github/workflows/pages.yml` and `.gitignore`.
 Our own front page is this file, `.github/README.md`, which GitHub shows instead of the root README.

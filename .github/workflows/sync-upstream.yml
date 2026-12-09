@@ -1,0 +1,36 @@
+name: Sync from Agent Demos
+
+# Ours, not upstream's. Once a day (or when run by hand from the Actions tab), pulls new
+# demos from RezAIT00/agent-demos into main, then rebuilds the demo site if anything changed.
+# It does the same thing as pressing "Sync fork" on GitHub. If it ever fails, press that button instead.
+
+on:
+  schedule:
+    - cron: '17 9 * * *'   # every day at 09:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  sync:
+    if: github.event.repository.fork
+    runs-on: ubuntu-latest
+    steps:
+      - name: Merge upstream into main
+        id: sync
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          result=$(gh api -X POST "repos/${{ github.repository }}/merge-upstream" -f branch=main)
+          echo "$result"
+          echo "type=$(echo "$result" | jq -r '.merge_type')" >> "$GITHUB_OUTPUT"
+
+      # Pushes made by a workflow don't start other workflows on their own,
+      # so start the site build ourselves when new demos came in.
+      - name: Rebuild the demo site
+        if: steps.sync.outputs.type != 'none'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run pages.yml --repo "${{ github.repository }}" --ref main
