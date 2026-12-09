@@ -32,7 +32,7 @@ library/       Reusable prompts and templates, by category (index: library/READM
 studies/       Breakdowns of other people's prompts and what we took from them
 projects/      Catalog of open-source projects and builds worth referencing (index: projects/README.md)
 prompts/       Upstream Agent Demos briefs and every model's results (don't edit: synced from upstream)
-references/    Other repos we study, linked in as submodules (golden-line)
+references/    Other repos we study, linked in as submodules (golden-line, sea-reel)
 templates/     Blank templates for prompts, briefs, studies and project entries
 scripts/       build_index.py regenerates the indexes (library, briefs, studies, projects)
 .claude/skills Slash commands: forge, improve, study, track, log-run

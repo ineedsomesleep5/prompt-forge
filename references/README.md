@@ -7,6 +7,7 @@ The files aren't copied into this repo, so it stays small and fast to clone.
 
 | Folder | Repo | What's in it |
 |---|---|---|
+| `sea-reel/` | [JimGHTB12/sea-reel](https://github.com/JimGHTB12/sea-reel) | A 9.8 s film of a humpback breaching through a breaking wave: its own fluid simulation, path tracer and synthesized sound, all written from scratch by Opus 5.5 in one 6 h 20 min run. About 40 MB |
 | `golden-line/` | [StarKnightt/golden-line](https://github.com/StarKnightt/golden-line) | An endless steam-train ride built fully in code in three.js, plus the brief that made it (`PROMPT.md`) |
 
 ## Downloading them locally
@@ -14,7 +15,7 @@ The files aren't copied into this repo, so it stays small and fast to clone.
 The folders are empty until you fetch them:
 
 ```bash
-git submodule update --init references/golden-line
+git submodule update --init references/golden-line references/sea-reel
 ```
 
 Pull their latest changes later:

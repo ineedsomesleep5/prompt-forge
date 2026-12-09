@@ -1,3 +1,6 @@
 [submodule "references/golden-line"]
 	path = references/golden-line
 	url = https://github.com/StarKnightt/golden-line
+[submodule "references/sea-reel"]
+	path = references/sea-reel
+	url = https://github.com/JimGHTB12/sea-reel

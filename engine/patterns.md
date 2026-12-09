@@ -122,3 +122,22 @@ One line saying where effort should go: "cameras (this is the most important par
 
 ### Long brief vs. short brief
 Long specs (3,000 words) buy control, consistency and comparability across models. Short briefs with a goal and critic loop (300 words) leave room for the model's taste. For a new idea, try both.
+
+## Patterns from Sea Reel
+
+From `studies/sea-reel.md`.
+
+### Pitch in physical events
+Write the idea as a few sentences, each one an event the viewer sees, told from where the camera is. No quality adjectives.
+```
+A wall of sea stands up between us and the low sun. As it thins the light comes through it and shows there is a whale inside, hunting. The whale bursts out through the face of the wave, and the wave comes down on both of us.
+```
+
+### A beat order that can't be shuffled
+List the story as a chain of causes, and say the order is fixed. The agent keeps the spine and improvises everything around it.
+```
+Order that cannot be shuffled: wave eclipses sun -> sun shines through wave -> we see the whale -> it breaks out -> lip closes over.
+```
+
+### Proof for skeptics
+Ask the agent to keep evidence for every big claim: frames from each work-in-progress render, test renders of the hardest part, raw logs, measurements, and checksums of the final files, in one `proof/` folder.
