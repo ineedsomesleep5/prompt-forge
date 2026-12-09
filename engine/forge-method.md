@@ -2,6 +2,8 @@
 
 How we turn "I need a prompt for X" into a prompt that works the first time.
 
+**Write in the house style first: `house-style.md`.** It decides the voice, the length and the section order. This page covers intake, general building blocks, and notes per model.
+
 ## 1. Pin down the job (intake)
 
 Answer these, from the request or by asking (max 3 questions):

@@ -1,6 +1,8 @@
 # Prompt Forge
 
-Our prompt engine and reference library. Use it to:
+Our prompt engine and reference library. Prompts here follow one house style, the [Agent Demos](https://github.com/RezAIT00/agent-demos) style: see [`engine/house-style.md`](engine/house-style.md).
+
+Use it to:
 
 - **Forge** prompts: describe what you need and get a finished, tested-quality prompt back
 - **Improve** prompts: paste one and get a critique plus a stronger rewrite
@@ -18,23 +20,26 @@ You can also call a mode directly:
 | `/improve <paste a prompt>` | Critique an existing prompt and rewrite it |
 | `/study <paste a prompt or link>` | Dissect someone else's prompt into a study note |
 | `/track <repo or link>` | Add an open-source project to the catalog |
+| `/log-run <brief + results>` | Record what a model built from one of our briefs |
 
 ## Layout
 
 ```
-engine/        How we build prompts: the method, the quality rubric, reusable patterns
-library/       Our finished prompts, by category (index: library/README.md)
+engine/        How we build prompts: the house style, the method, the quality rubric, reusable patterns
+briefs/        Ready-to-run agent briefs, each with its recorded runs (index: briefs/README.md)
+library/       Reusable prompts and templates, by category (index: library/README.md)
 studies/       Breakdowns of other people's prompts and what we took from them
 projects/      Catalog of open-source projects and builds worth referencing (index: projects/README.md)
 references/    Full repos we study, linked in as submodules (agent-demos, golden-line)
-templates/     Blank templates for prompts, studies and project entries
-scripts/       build_index.py regenerates the library and project indexes
-.claude/skills Slash commands: forge, improve, study, track
+templates/     Blank templates for prompts, briefs, studies and project entries
+scripts/       build_index.py regenerates the indexes (library, briefs, studies, projects)
+.claude/skills Slash commands: forge, improve, study, track, log-run
 ```
 
 ## Rules of the house
 
-1. Every saved prompt has frontmatter (title, category, target model, tags, score) so the index stays accurate.
-2. After adding or editing files, run `python3 scripts/build_index.py`.
-3. A prompt only goes in `library/` once it scores 4+ on every line of `engine/quality-rubric.md`.
-4. When a study teaches us a new trick, add it to `engine/patterns.md`.
+1. Write in the house style (`engine/house-style.md`).
+2. Every saved library prompt has frontmatter (title, category, target model, tags, score) so the index stays accurate.
+3. After adding or editing files, run `python3 scripts/build_index.py`.
+4. A prompt only goes in `library/` once it scores 4+ on every line of `engine/quality-rubric.md`.
+5. When a study teaches us a new trick, add it to `engine/patterns.md`.

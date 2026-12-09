@@ -84,7 +84,26 @@ def main():
           "# Project Catalog\n\nOpen-source projects and builds worth referencing. Use `/track` to add one.",
           ["Project", "Kind", "Link", "License", "Tags"], rows, "_No projects yet._")
 
-    print("Indexes rebuilt: library, studies, projects")
+    br = ROOT / "briefs"
+    rows = []
+    for d in sorted(p for p in br.iterdir() if p.is_dir()) if br.exists() else []:
+        if not (d / "prompt.md").exists():
+            continue
+        title = d.name
+        readme = d / "README.md"
+        if readme.exists():
+            first = readme.read_text(encoding="utf-8").splitlines()[0]
+            title = first.lstrip("# ").strip() or d.name
+        words = len((d / "prompt.md").read_text(encoding="utf-8").split())
+        gens = d / "generations"
+        runs = len([g for g in gens.iterdir() if g.is_dir()]) if gens.exists() else 0
+        rows.append([f"[{title}]({d.name}/)", str(words), str(runs)])
+    write(br / "README.md",
+          "# Briefs\n\nOur ready-to-run prompts for coding agents, in the house style (`engine/house-style.md`), "
+          "with every run recorded under `generations/`. Use `/forge` to write one and `/log-run` to record a run.",
+          ["Brief", "Words", "Runs"], rows, "_No briefs yet. Use `/forge` to write the first one._")
+
+    print("Indexes rebuilt: library, studies, projects, briefs")
 
 
 if __name__ == "__main__":

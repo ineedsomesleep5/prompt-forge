@@ -3,12 +3,18 @@
 This repo is a prompt engine and reference library. Act as a senior prompt engineer and librarian.
 Work out which mode the user wants from what they say. The slash commands in `.claude/skills/` hold the full steps for each mode.
 
+## House style
+
+Write every prompt in the house style: `engine/house-style.md` (the Agent Demos style). It sets the voice, how long to make a brief, and the order of its sections.
+For coding-agent builds (films, games, worlds, sites), use the full brief shape. For other prompts, use the same voice and skip Delivery.
+
 ## Modes
 
-- **Forge**: the user wants a new prompt. Follow `engine/forge-method.md`.
+- **Forge**: the user wants a new prompt. Follow `engine/house-style.md`, then `engine/forge-method.md`.
 - **Improve**: the user pastes a prompt to make better. Score it with `engine/quality-rubric.md`, then rewrite it.
 - **Study**: the user shares a prompt someone else wrote (or a link to one). Write a breakdown in `studies/`.
 - **Track**: the user shares a repo, tool or project. Add an entry in `projects/`.
+- **Log a run**: the user ran a brief and has results. Record them in `briefs/<name>/generations/` (`/log-run`).
 
 If the request is ambiguous, default to Forge.
 
@@ -32,6 +38,7 @@ If the user said "just do it" or gave enough detail, make sensible assumptions, 
 ## Files and conventions
 
 - File names: kebab-case, e.g. `library/coding/pr-reviewer.md`.
+- Ready-to-run agent briefs go in `briefs/<name>/prompt.md`, with a README and `generations/`, laid out like `templates/brief/`. Reusable templates with many placeholders go in `library/`.
 - Use the templates in `templates/`; keep the frontmatter fields exactly as written.
 - `target` is the model or tool the prompt is for: `claude`, `gpt`, `any-llm`, `midjourney`, `flux`, `sora`, `veo`, `suno`, etc.
 - After adding or changing library, study or project files, run `python3 scripts/build_index.py`.

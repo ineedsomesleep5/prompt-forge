@@ -1,0 +1,12 @@
+{
+  "label": "{{Model (Harness)}}",
+  "date": "{{YYYY-MM-DD}}",
+  "harness": "{{e.g. Claude Code 2.x}}",
+  "model": "{{model id as reported}}",
+  "reasoning_effort": "{{low | medium | high | xhigh | max}}",
+  "build_time_minutes": 0,
+  "follow_up_messages": 0,
+  "gpu": "{{GPU}}",
+  "renderer": "{{what it built and how it captured}}",
+  "notes": "{{anything unusual about the run}}"
+}

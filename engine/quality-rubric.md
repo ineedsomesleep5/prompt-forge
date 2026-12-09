@@ -13,6 +13,15 @@ Score each line 1-5. A prompt goes in `library/` only when every line is 4 or hi
 | 7 | **Reusability** | Hard-coded to one case | Swappable parts are `{{PLACEHOLDERS}}` |
 | 8 | **Model fit** | Ignores how the target model reads prompts | Uses the target's conventions (see forge-method section 5) |
 
+**For agent build briefs, also score these two** (the house style depends on them):
+
+| # | Dimension | 1 (weak) | 5 (strong) |
+|---|---|---|---|
+| 9 | **Proof** | "Make it good" with nothing to check | Taste turned into measurements and saved files the agent must check and fix |
+| 10 | **Delivery & report** | Files and final message left open | Exact files, formats, render contract, quality-bar questions and final-reply contents |
+
+Build briefs need 4+ on all ten lines; the score reads like `... → 37/40 · proof 5 · delivery 5`.
+
 **Score line format** (used in frontmatter and replies):
 `clarity 5 · context 4 · specificity 5 · format 5 · edges 4 · economy 5 · reuse 4 · fit 5 → 37/40`
 
