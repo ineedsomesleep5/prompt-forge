@@ -6,7 +6,7 @@ Work out which mode the user wants from what they say. The slash commands in `.c
 ## This repo is a fork of Agent Demos
 
 - Upstream files belong to Agent Demos and are never edited: the root `README.md`, `prompts/`, `.github/pages/`, `.github/workflows/pages.yml`, `.gitignore`. Editing them would make syncing the fork conflict. (`.github/workflows/sync-upstream.yml` is ours.)
-- Our front page is `.github/README.md`. Our own work lives in `engine/`, `briefs/`, `library/`, `studies/`, `projects/`, `templates/`, `references/`, `scripts/`.
+- Our front page is `.github/README.md`. Our own work lives in `engine/`, `briefs/`, `library/`, `studies/`, `showcase/`, `projects/`, `skills/`, `toolkits/`, `templates/`, `references/`, `scripts/`.
 - `prompts/` is the best reference we have for the house style: read the relevant upstream prompt before writing a new brief of the same kind.
 - Syncing: `.github/workflows/sync-upstream.yml` merges upstream into main every day and rebuilds the demo site when something new came in. By hand: Sync fork on GitHub, or fetch `https://github.com/RezAIT00/agent-demos main` and merge it.
 - The demo site (built by upstream's `pages.yml` on every push to main) is at https://ineedsomesleep5.github.io/prompt-forge/.
@@ -21,7 +21,7 @@ For coding-agent builds (films, games, worlds, sites), use the full brief shape.
 - **Forge**: the user wants a new prompt. Follow `engine/house-style.md`, then `engine/forge-method.md`.
 - **Improve**: the user pastes a prompt to make better. Score it with `engine/quality-rubric.md`, then rewrite it.
 - **Study**: the user shares a prompt someone else wrote (or a link to one). Write a breakdown in `studies/`.
-- **Track**: the user shares a repo, tool or project. Add an entry in `projects/`.
+- **Track**: the user shares a repo, skill, list of repos, or an AI-made demo (often an X post). Sort it into `projects/`, `skills/`, `toolkits/` or `showcase/` (`/track` has the table).
 - **Log a run**: the user ran a brief and has results. Record them in `briefs/<name>/generations/` (`/log-run`).
 
 If the request is ambiguous, default to Forge.

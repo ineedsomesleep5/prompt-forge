@@ -8,7 +8,7 @@ Use it to:
 - **Forge** prompts: describe what you need and get a finished, tested-quality prompt back
 - **Improve** prompts: paste one and get a critique plus a stronger rewrite
 - **Study** prompts: break down great prompts other people wrote and save what we learn
-- **Track** projects: keep a catalog of open-source repos, tools and cool builds to reference later
+- **Track** what's worth keeping: AI-made demos (the showcase), useful repos, skills and MCP servers, and toolkits of repos for a kind of build
 
 ## How to use it
 
@@ -20,7 +20,7 @@ You can also call a mode directly:
 | `/forge <what you need>` | Build a new prompt from scratch, score it, and offer to save it |
 | `/improve <paste a prompt>` | Critique an existing prompt and rewrite it |
 | `/study <paste a prompt or link>` | Dissect someone else's prompt into a study note |
-| `/track <repo or link>` | Add an open-source project to the catalog |
+| `/track <link>` | Add a demo, repo, skill or list of repos (works with X posts) |
 | `/log-run <brief + results>` | Record what a model built from one of our briefs |
 
 ## Layout
@@ -30,11 +30,14 @@ engine/        How we build prompts: the house style, the method, the quality ru
 briefs/        Ready-to-run agent briefs, each with its recorded runs (index: briefs/README.md)
 library/       Reusable prompts and templates, by category (index: library/README.md)
 studies/       Breakdowns of other people's prompts and what we took from them
-projects/      Catalog of open-source projects and builds worth referencing (index: projects/README.md)
+showcase/      Our demos section: impressive AI-made builds from outside Agent Demos (index: showcase/README.md)
+projects/      Single repos worth reading or borrowing from (index: projects/README.md)
+skills/        Skills, plugins and MCP servers Claude can load (index: skills/README.md)
+toolkits/      Curated sets of repos for one kind of build, licenses checked (index: toolkits/README.md)
 prompts/       Upstream Agent Demos briefs and every model's results (don't edit: synced from upstream)
 references/    Other repos we study, linked in as submodules (golden-line, sea-reel)
-templates/     Blank templates for prompts, briefs, studies and project entries
-scripts/       build_index.py regenerates the indexes (library, briefs, studies, projects)
+templates/     Blank templates for every kind of entry
+scripts/       build_index.py regenerates every index
 .claude/skills Slash commands: forge, improve, study, track, log-run
 ```
 

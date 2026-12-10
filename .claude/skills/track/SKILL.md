@@ -1,14 +1,33 @@
 ---
 name: track
-description: Add an open-source project, tool, repo or cool build to the reference catalog. Use when the user shares a GitHub link or names a project they want to remember.
+description: Add something worth keeping to the repo - a single repo, a skill/plugin/MCP server, a list of repos, or an impressive AI-made demo from a post or repo. Use when the user shares a GitHub link, a post or article, or names a project, skill or demo they want to remember.
 ---
 
-# Track a project
+# Track something
 
-The project: $ARGUMENTS
+What to track: $ARGUMENTS
 
-1. Open the project (repo page or README). Take the name, one-line description, and license from the source. If you can't reach it, say so and mark unknown fields `unknown`; don't invent facts.
-2. Check `projects/README.md` so you don't add a duplicate. If it's already there, update that entry instead.
-3. Fill `templates/project.md` and save as `projects/<kebab-name>.md`. In "Why it's interesting", say what we could learn or borrow, not just what it is.
-4. Run `python3 scripts/build_index.py` and commit.
-5. Reply with one line confirming what was added and why it's useful.
+## 1. Look at it first
+
+Open the link. For X posts that won't load, the public mirror works: `https://api.fxtwitter.com/<user>/status/<id>` (post and article) and `https://api.fxtwitter.com/2/conversation/<id>` (replies, where authors often put the prompt). For repos, read the README and LICENSE with a shallow `--filter=blob:none --no-checkout` clone; never download a big repo just to read it. If you can't reach something, say so and mark unknown fields `unknown`. Never invent facts.
+
+## 2. Decide where it goes
+
+| It is... | Put it in | Template |
+|---|---|---|
+| A single repo worth reading or borrowing from | `projects/<name>.md` | `templates/project.md` |
+| A skill, plugin or MCP server Claude can load | `skills/<name>.md` | `templates/skill.md` |
+| A list of repos for one kind of build | `toolkits/<name>.md` (check every license and last-commit date) | `templates/toolkit.md` |
+| An impressive AI-made demo (film, game, world, site) from outside Agent Demos | `showcase/<name>/README.md`, plus `prompt.md` if the prompt is published | `templates/showcase.md` |
+
+One link can produce several: a demo post can bring a showcase entry, a toolkit and a study.
+If the prompt is published, also write a study in `studies/` and add new techniques to `engine/patterns.md`.
+To keep a full copy of a smallish repo (videos included), link it as a submodule under `references/` and add it to `references/README.md`. Never edit `prompts/`: it belongs to Agent Demos.
+
+## 3. Be honest in the entry
+
+Use "Read with care" or "Notes" for anything unverified: unreleased code, prompts summarised after the fact, claims about tools you couldn't check, missing or restrictive licenses.
+
+## 4. Finish
+
+Run `python3 scripts/build_index.py`, commit, push, and reply with what was added where, plus your honest take in a few lines.

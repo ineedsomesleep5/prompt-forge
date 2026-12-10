@@ -141,3 +141,42 @@ Order that cannot be shuffled: wave eclipses sun -> sun shines through wave -> w
 
 ### Proof for skeptics
 Ask the agent to keep evidence for every big claim: frames from each work-in-progress render, test renders of the hardest part, raw logs, measurements, and checksums of the final files, in one `proof/` folder.
+
+## Patterns from the Unreal Night Raid workflow
+
+From `studies/unreal-night-raid.md`. Most useful for long builds inside real tools (game engines, editors, anything driven through MCP).
+
+### Step gates with stills and numbers
+```
+One step at a time. Stop after each step with stills and numbers, and wait for my go-ahead.
+```
+
+### Roll back what costs
+Pair every budget with a consequence.
+```
+If a change costs frame rate, roll it back and say why.
+```
+
+### Read back every change
+Tools can report success and change nothing. Make the agent verify.
+```
+After every change, read the value back and confirm it took. Check the status inside every tool reply, not just whether it errored.
+```
+
+### Fail loudly
+```
+If a route fails, stop and say so. Don't work around it silently.
+```
+Because a silent workaround looks finished in a screenshot.
+
+### Count, don't eyeball
+Give every task a number to print ("placed 412 of 600 props"), because a screenshot can look finished while a count shows it isn't.
+
+### First piece first
+Build one piece (one street, one room, one enemy), get it past the numbers and the human's eyes, then let the agent repeat it. Every later piece copies the first one's mistakes.
+
+### Bug report shape
+```
+Steps: ... Expected: ... Actual: ... Find the cause before you change anything.
+```
+If two fixes fail, roll back to the last good version and ask again in a smaller piece.

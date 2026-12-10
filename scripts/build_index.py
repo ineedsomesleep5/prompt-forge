@@ -103,7 +103,48 @@ def main():
           "with every run recorded under `generations/`. Use `/forge` to write one and `/log-run` to record a run.",
           ["Brief", "Words", "Runs"], rows, "_No briefs yet. Use `/forge` to write the first one._")
 
-    print("Indexes rebuilt: library, studies, projects, briefs")
+    sc = ROOT / "showcase"
+    rows = []
+    if sc.exists():
+        for d in sorted(p for p in sc.iterdir() if p.is_dir()):
+            m = frontmatter(d / "README.md") if (d / "README.md").exists() else {}
+            if not m:
+                continue
+            if (d / "prompt.md").exists():
+                prompt = "[yes](" + d.name + "/prompt.md)"
+            elif m.get("prompt", "").startswith("http"):
+                prompt = "[yes](" + m["prompt"] + ")"
+            else:
+                prompt = "not published"
+            rows.append([f"[{m.get('title', d.name)}]({d.name}/)", m.get("kind", ""), m.get("author", ""),
+                         m.get("made_with", ""), prompt, m.get("code", "")])
+        write(sc / "README.md",
+              "# Showcase\n\nImpressive builds made with AI agents, from outside Agent Demos (those are in `prompts/`). "
+              "Use `/track` with a link to add one.",
+              ["Demo", "Kind", "By", "Made with", "Prompt", "Code"], rows, "_Nothing here yet._")
+
+    sk = ROOT / "skills"
+    rows = []
+    if sk.exists():
+        for path, m in sorted(entries(sk), key=lambda e: (e[1].get("kind", ""), e[1].get("name", "").lower())):
+            rows.append([f"[{m.get('name', path.stem)}]({path.name})", m.get("kind", ""), m.get("for", ""),
+                         m.get("license", ""), f"`{m.get('install', '')}`" if m.get("install", "").startswith("npx") else m.get("install", "")])
+        write(sk / "README.md",
+              "# Skills\n\nSkills, plugins and MCP servers that Claude can load, worth knowing for building or prompting. "
+              "Use `/track` with a link to add one. Entries are a catalog: nothing here is installed unless its notes say so.",
+              ["Skill", "Kind", "For", "License", "Install"], rows, "_Nothing here yet._")
+
+    tk = ROOT / "toolkits"
+    rows = []
+    if tk.exists():
+        for path, m in sorted(entries(tk), key=lambda e: e[1].get("title", "")):
+            n = sum(1 for line in path.read_text(encoding="utf-8").splitlines() if line.startswith("| ") and "](http" in line)
+            rows.append([f"[{m.get('title', path.stem)}]({path.name})", m.get("for", ""), str(n)])
+        write(tk / "README.md",
+              "# Toolkits\n\nCurated sets of repos for one kind of build, with licenses checked. Use `/track` with a list to add one.",
+              ["Toolkit", "For", "Repos"], rows, "_Nothing here yet._")
+
+    print("Indexes rebuilt: library, studies, projects, briefs, showcase, skills, toolkits")
 
 
 if __name__ == "__main__":
