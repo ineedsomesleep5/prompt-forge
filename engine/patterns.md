@@ -180,3 +180,25 @@ Build one piece (one street, one room, one enemy), get it past the numbers and t
 Steps: ... Expected: ... Actual: ... Find the cause before you change anything.
 ```
 If two fixes fail, roll back to the last good version and ask again in a smaller piece.
+
+## Patterns from the FPS weapons workflow
+
+From `studies/fps-weapons-workflow.md`.
+
+### Prototype where it's easy to judge
+If something is hard to judge in place (a 3-frame muzzle flash, a transition), have the agent mock it up where it can be seen clearly (composited on a still, slowed down) and approve it there before building it for real.
+
+### Build from a table, not by hand
+Describe the thing as data the agent edits, one line per part, and rebuild from it. Changes become one-line edits and nothing drifts.
+```
+The model is a parts table, one line per part. Never edit the mesh by hand: change the table and rebuild.
+```
+
+### Measure before you design
+When new work must fit existing work (animations, sockets, layouts), measure the existing positions first and reject any design that doesn't fit them.
+
+### Give the human a tuning page
+For choices the agent can measure but can't judge (how a sound feels, how a grade looks), have it build a small page of sliders with an A/B against the current version. The human tunes by ear or eye and sends back the numbers.
+```
+Build a web page with sliders for {{PARAMETERS}} and a button that plays the current version for comparison. I'll send back the values I like.
+```
