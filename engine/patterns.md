@@ -208,3 +208,17 @@ Turn "find the objects" into a check: an object counts only if it is one cleanly
 
 ## Text clean plate
 When some things are being removed or made separately, describe only what remains, not what to leave out. *(from `skills/image-blaster.md`)*
+
+## Patterns from Starglade (`studies/starglade.md`)
+
+### Measure the model's grid
+Image models draw at their own pixel density, whatever the prompt says. Measure it once (art pixels per source pixel at each size and shape), write a size chart in final pixels, and snap every output to that grid and palette with a script.
+
+### Verified facts about the model
+Give the brief a section of measured facts about each model: endpoints, parameters, cost and time per call, and known habits (it keeps the input pose, confuses left and right, makes soft glows that break when the palette is snapped). Turn each habit into a rule.
+
+### Pair assets in one image
+When two assets must stay in sync, generate them in one image: an animation strip with the spectrogram of its sound, or a sprite with its mask. They are aligned by construction.
+
+### Lanes with folder ownership
+For many agents on one project: one planner owns the brief; each agent owns named folders and writes nowhere else; if the brief is wrong, agents report it instead of working around it.

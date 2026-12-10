@@ -33,6 +33,7 @@ The top half is sorted by hand. The **Full catalog** at the bottom is regenerate
   - `skills/unreal-mcp.md`
   - `showcase/unreal-night-raid/`, which has its full prompt
   - `studies/unreal-night-raid.md`. Its patterns: step gates, roll back what costs, read back every change.
+- **Pixel-art games made with Nano Banana 3:** `showcase/starglade/` and `studies/starglade.md`. Covers the art pipeline, sounds drawn as spectrograms, and agents working in lanes.
 - **Weapons and game feel:** `studies/fps-weapons-workflow.md`. Its patterns: prototype where it's easy to judge, build from a table, a tuning page.
 - **Meng To's game skills:** 55 of them, covering an isometric ARPG, inventory, enemies and AI, combat VFX, rigged characters, HUDs, and optimising and testing web games. See `skills/mengto-skills.md`.
 - **Godot or your own engine:** `toolkits/game-engine-building-blocks.md`.
@@ -48,7 +49,7 @@ The top half is sorted by hand. The **Full catalog** at the bottom is regenerate
 ## Images and image editing
 
 - **Prompt:** `library/image-video/image-prompt.md`.
-- **Nano Banana:** `toolkits/nano-banana-repos.md`. It has skills, MCP servers and CLIs, plus two big collections of prompts to study. The notes on Nano Banana 3 are in `skills/image-blaster.md`.
+- **Nano Banana:** `toolkits/nano-banana-repos.md`. For verified fal endpoints, costs and habits of Nano Banana 3, see `studies/starglade.md`. It has skills, MCP servers and CLIs, plus two big collections of prompts to study. The notes on Nano Banana 3 are in `skills/image-blaster.md`.
 
 ## Websites, slides and documents
 
@@ -108,6 +109,7 @@ When `/track` saves something new, it also adds a line under the right heading a
 - [How to build FPS weapons, muzzle flash and sound with AI (workflow notes)](studies/fps-weapons-workflow.md): Leonis (@leozzz515)
 - [The Golden Line build brief](studies/golden-line-brief.md): Prasenjit (StarKnightt)
 - [Sea Reel (agent's film pitch and proof folder)](studies/sea-reel.md): JimGHTB12 (run), Opus 5.5 (notes)
+- [Starglade build brief and Nano Banana 3 asset pipeline](studies/starglade.md): Kevin Ngo (@kevin_t_ngo)
 - [Unreal Night Raid prompt and the "AI game studio" workflow](studies/unreal-night-raid.md): Kensei (@0xKense1)
 
 **Projects**
@@ -130,5 +132,6 @@ When `/track` saves something new, it also adds a line under the right heading a
 
 - [The Golden Line (endless train ride)](showcase/golden-line/): interactive
 - [Sea Reel (humpback breaching a breaking wave)](showcase/sea-reel/): film
+- [Starglade](showcase/starglade/): game
 - [Unreal Night Raid (special forces mission)](showcase/unreal-night-raid/): game
 <!-- CATALOG:END -->
