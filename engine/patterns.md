@@ -202,3 +202,9 @@ For choices the agent can measure but can't judge (how a sound feels, how a grad
 ```
 Build a web page with sliders for {{PARAMETERS}} and a button that plays the current version for comparison. I'll send back the values I like.
 ```
+
+## Liftable-object test
+Turn "find the objects" into a check: an object counts only if it is one cleanly segmentable item a person could lift or push. No compound assets. *(from `skills/image-blaster.md`)*
+
+## Text clean plate
+When some things are being removed or made separately, describe only what remains, not what to leave out. *(from `skills/image-blaster.md`)*
