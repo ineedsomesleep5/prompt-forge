@@ -21,6 +21,7 @@ You can also call a mode directly:
 | `/improve <paste a prompt>` | Critique an existing prompt and rewrite it |
 | `/study <paste a prompt or link>` | Dissect someone else's prompt into a study note |
 | `/track <link>` | Add a demo, repo, skill or list of repos (works with X posts) |
+| `/kickoff <your project>` | Get a starter pack of skills, repos, demos and patterns from `INDEX.md`, then a ready-to-run brief |
 | `/log-run <brief + results>` | Record what a model built from one of our briefs |
 
 ## Layout
@@ -38,7 +39,7 @@ prompts/       Upstream Agent Demos briefs and every model's results (don't edit
 references/    Other repos we study, linked in as submodules (golden-line, sea-reel)
 templates/     Blank templates for every kind of entry
 scripts/       build_index.py regenerates every index
-.claude/skills Slash commands: forge, improve, study, track, log-run
+.claude/skills Slash commands: kickoff, forge, improve, study, track, log-run
 ```
 
 ## Rules of the house

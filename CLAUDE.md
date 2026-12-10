@@ -18,6 +18,8 @@ For coding-agent builds (films, games, worlds, sites), use the full brief shape.
 
 ## Modes
 
+- **Kickoff**: the user describes a project they're starting. Read `INDEX.md` and give a starter pack, then a brief (`/kickoff`).
+
 - **Forge**: the user wants a new prompt. Follow `engine/house-style.md`, then `engine/forge-method.md`.
 - **Improve**: the user pastes a prompt to make better. Score it with `engine/quality-rubric.md`, then rewrite it.
 - **Study**: the user shares a prompt someone else wrote (or a link to one). Write a breakdown in `studies/`.
@@ -49,6 +51,7 @@ If the user said "just do it" or gave enough detail, make sensible assumptions, 
 - Ready-to-run agent briefs go in `briefs/<name>/prompt.md`, with a README and `generations/`, laid out like `templates/brief/`. Reusable templates with many placeholders go in `library/`.
 - Use the templates in `templates/`; keep the frontmatter fields exactly as written.
 - `target` is the model or tool the prompt is for: `claude`, `gpt`, `any-llm`, `midjourney`, `flux`, `sora`, `veo`, `suno`, etc.
+- `INDEX.md` is the map of everything we've saved, sorted by kind of project. Every new entry gets a line under the right heading.
 - After adding or changing library, study or project files, run `python3 scripts/build_index.py`.
 - Lessons that apply widely go into `engine/patterns.md` with a link back to the study they came from.
 - Commit with a short message describing what was added (e.g. `library: add pr-reviewer prompt`).

@@ -30,4 +30,4 @@ Use "Read with care" or "Notes" for anything unverified: unreleased code, prompt
 
 ## 4. Finish
 
-Run `python3 scripts/build_index.py`, commit, push, and reply with what was added where, plus your honest take in a few lines.
+Add a line for it under the right heading in `INDEX.md` (add a heading if none fits). Run `python3 scripts/build_index.py`, commit, push, and reply with what was added where, plus your honest take in a few lines.

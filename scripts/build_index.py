@@ -144,7 +144,37 @@ def main():
               "# Toolkits\n\nCurated sets of repos for one kind of build, with licenses checked. Use `/track` with a list to add one.",
               ["Toolkit", "For", "Repos"], rows, "_Nothing here yet._")
 
+    catalog()
     print("Indexes rebuilt: library, studies, projects, briefs, showcase, skills, toolkits")
+
+
+def catalog():
+    """Rewrite the generated part of INDEX.md: one line for every saved item."""
+    idx = ROOT / "INDEX.md"
+    if not idx.exists():
+        return
+    lines = ["## Full catalog (generated)", ""]
+    groups = [("Skills", "skills", "name", "for"), ("Toolkits", "toolkits", "title", "for"),
+              ("Library prompts", "library", "title", "category"), ("Studies", "studies", "title", "author"),
+              ("Projects", "projects", "name", "kind")]
+    for label, folder, name_key, desc_key in groups:
+        rows = [f"- [{m.get(name_key, p.stem)}]({p.relative_to(ROOT).as_posix()}): {m.get(desc_key, '')}"
+                for p, m in entries(ROOT / folder)]
+        if rows:
+            lines += [f"**{label}**", ""] + rows + [""]
+    sc = ROOT / "showcase"
+    rows = []
+    for d in sorted(p for p in sc.iterdir() if p.is_dir()) if sc.exists() else []:
+        m = frontmatter(d / "README.md") if (d / "README.md").exists() else {}
+        if m:
+            rows.append(f"- [{m.get('title', d.name)}](showcase/{d.name}/): {m.get('kind', '')}")
+    if rows:
+        lines += ["**Showcase**", ""] + rows + [""]
+    text = idx.read_text(encoding="utf-8")
+    a, b = "<!-- CATALOG:START -->", "<!-- CATALOG:END -->"
+    if a in text and b in text:
+        text = text.split(a)[0] + a + "\n" + "\n".join(lines) + b + text.split(b)[1]
+        idx.write_text(text, encoding="utf-8")
 
 
 if __name__ == "__main__":
