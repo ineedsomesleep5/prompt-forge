@@ -4,3 +4,6 @@
 [submodule "references/sea-reel"]
 	path = references/sea-reel
 	url = https://github.com/JimGHTB12/sea-reel
+[submodule "references/mengto-skills"]
+	path = references/mengto-skills
+	url = https://github.com/MengTo/Skills

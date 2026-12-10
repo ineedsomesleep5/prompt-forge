@@ -20,6 +20,8 @@ The top half is sorted by hand. The **Full catalog** at the bottom is regenerate
   - `skills/image-blaster.md`: a Gaussian splat plus 3D props, using paid APIs.
   - `toolkits/nano-banana-repos.md`: playbanana3 and Open Scenes, which run in the browser for free.
 - **Patterns:** "Liftable-object test", "Text clean plate", and "Patterns from big agent builds".
+- **Turning an image into a splat on your own computer:** brief `briefs/image-to-splat-garden/`.
+- **Meng To's skills:** `skills/mengto-skills.md`. Code: `references/mengto-skills`. For example: 3D Sky Background, Scroll 3D Scene Tour, 3D Floorplan Intro, Light Shallow-Focus Groves.
 - **Systems:** `toolkits/game-engine-building-blocks.md`. For the browser, meshoptimizer; the rest are reference implementations.
 
 ## Games
@@ -31,11 +33,13 @@ The top half is sorted by hand. The **Full catalog** at the bottom is regenerate
   - `showcase/unreal-night-raid/`, which has its full prompt
   - `studies/unreal-night-raid.md`. Its patterns: step gates, roll back what costs, read back every change.
 - **Weapons and game feel:** `studies/fps-weapons-workflow.md`. Its patterns: prototype where it's easy to judge, build from a table, a tuning page.
+- **Meng To's game skills:** driving towns, garages, fishing, farming, cooking, a spellblade. See `skills/mengto-skills.md`.
 - **Godot or your own engine:** `toolkits/game-engine-building-blocks.md`.
 
 ## Films and motion made in code
 
 - **Demo to copy:** `showcase/sea-reel/`. Study: `studies/sea-reel.md`. Code: `references/sea-reel`.
+- **Meng To's "What the Hand Remembers":** 8 procedural-film skills (direction, camera, transitions, hands, realism). See `skills/mengto-skills.md`.
 - **Prompts:** `library/image-video/code-film-brief.md` and `library/image-video/video-shot-writer.md`.
 - **Patterns:** "Pitch in physical events", "Beat order that can't be shuffled", "Proof for skeptics".
 - **Upstream:** the Clockmaker demo. Study: `studies/agent-demos-the-clockmaker.md`.
@@ -48,6 +52,7 @@ The top half is sorted by hand. The **Full catalog** at the bottom is regenerate
 ## Websites, slides and documents
 
 - **Websites:** in `toolkits/nano-banana-repos.md`, the AI Studio Skill (images become a scrolling site) and the parallax skill.
+- **Meng To's landing-page skills:** Image to Code, No AI Design Slop, and the effects from Exuvia, Folvra, Saltmere and Stillhertz. See `skills/mengto-skills.md`.
 - **Slides:** Banana Slides (AGPL) and PPT Skills (no license), in the same toolkit.
 - **Writing:** `library/writing/plain-english-rewrite.md`.
 
@@ -72,6 +77,7 @@ When `/track` saves something new, it also adds a line under the right heading a
 **Skills**
 
 - [image-blaster](skills/image-blaster.md): turning one image into an explorable 3D world (Gaussian splat environment, movable 3D objects, sound effects) with a local React viewer
+- [Meng To's Skills](skills/mengto-skills.md): 3D scenes, procedural films, landing pages, browser games and illustration in three.js and HTML (285 skills, each a SKILL.md, many with a runnable demo and the prompt that made it)
 - [Unreal MCP (chongdashu)](skills/unreal-mcp.md): Letting an AI assistant drive the Unreal Engine editor (spawn actors, edit blueprints) through MCP
 - [world-taste](skills/world-taste.md): 3D worlds in three.js, react-three-fiber or WebGPU (scenes, browser games, dioramas, cinematic rides)
 
