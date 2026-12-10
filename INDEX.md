@@ -20,6 +20,7 @@ The top half is sorted by hand. The **Full catalog** at the bottom is regenerate
   - `skills/image-blaster.md`: a Gaussian splat plus 3D props, using paid APIs.
   - `toolkits/nano-banana-repos.md`: playbanana3 and Open Scenes, which run in the browser for free.
 - **Patterns:** "Liftable-object test", "Text clean plate", and "Patterns from big agent builds".
+- **Walks through a 3D place, with their build prompts:** Meng To's Seijaku and Kage. See `toolkits/mengto-builds.md` (look and learn; no license is granted to reuse them).
 - **Turning an image into a splat on your own computer:** brief `briefs/image-to-splat-garden/`.
 - **Meng To's skills:** `skills/mengto-skills.md`. Code: `references/mengto-skills`. For example: 3D Sky Background, Scroll 3D Scene Tour, 3D Floorplan Intro, Light Shallow-Focus Groves.
 - **Systems:** `toolkits/game-engine-building-blocks.md`. For the browser, meshoptimizer; the rest are reference implementations.
@@ -33,7 +34,7 @@ The top half is sorted by hand. The **Full catalog** at the bottom is regenerate
   - `showcase/unreal-night-raid/`, which has its full prompt
   - `studies/unreal-night-raid.md`. Its patterns: step gates, roll back what costs, read back every change.
 - **Weapons and game feel:** `studies/fps-weapons-workflow.md`. Its patterns: prototype where it's easy to judge, build from a table, a tuning page.
-- **Meng To's game skills:** driving towns, garages, fishing, farming, cooking, a spellblade. See `skills/mengto-skills.md`.
+- **Meng To's game skills:** 55 of them, covering an isometric ARPG, inventory, enemies and AI, combat VFX, rigged characters, HUDs, and optimising and testing web games. See `skills/mengto-skills.md`.
 - **Godot or your own engine:** `toolkits/game-engine-building-blocks.md`.
 
 ## Films and motion made in code
@@ -84,6 +85,7 @@ When `/track` saves something new, it also adds a line under the right heading a
 **Toolkits**
 
 - [Game engine building blocks](toolkits/game-engine-building-blocks.md): Adding AAA-style systems (physics, terrain, navigation, animation, effects) to a game with Claude Code or Codex
+- [Meng To's builds and repos](toolkits/mengto-builds.md): Studying finished three.js sites, walks and films, with the build prompts that made them (Kyoto walks, a moss landscape, a bookshelf, towers, a short film), plus ThreeUI components
 - [Nano Banana repos](toolkits/nano-banana-repos.md): Building with Google's Nano Banana image models (3D scenes from one image, moving characters, layered parallax, slides, image-generation skills and MCP servers for agents)
 - [Unreal FPS game toolkit](toolkits/unreal-fps-game.md): Building a first-person shooter in Unreal Engine with Claude Code
 

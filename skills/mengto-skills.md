@@ -49,10 +49,16 @@ There's also [liquid-chrome wordmark](https://github.com/MengTo/Skills/blob/main
 | Stillhertz | Relight Windblown Portraits, Photo Grid Ripples, Light Three.js Backgrounds, Paint Ink on Scroll |
 | Kyoto Machiya Tea-Loft | 3D Floorplan Intro, Ink Brush Heading, Scroll 3D Scene Tour |
 
-### Games
-- **Tideworks:** Japanese driving towns, custom car garages.
-- **Bellwater:** fishing, farming and cooking. Each has a JavaScript example with tests.
-- **Brackenmere:** a first-person spellblade, elemental spells, a wayfinder HUD.
+### Game development (55 skills, in `agent-skills/game-development/` and `agent-skills/game-combat/`)
+These are the game-dev skills; they're in this repo, not a separate one.
+- **Whole games and worlds:** isometric ARPG, Japanese driving towns, retrofuturistic 3D worlds, ultra-realistic game interiors, mobile three.js games, site 3D game structures.
+- **Systems:** inventory, map editor, monster system, enemy systems, tune enemy AI, encounters, action combat, camera controls, audio feedback, game foley, levels, changelog.
+- **Gameplay loops:** fishing, farming, cooking (each with JS examples and tests), custom car garages, first-person spellblade.
+- **Characters and assets:** game character model, image to 3D character, image to rigged character, rigged assets, hybrid assets, 3D character selector, character turnaround sheet, procedural 3D cars, 3D landscape textures, point-cloud scan, 3D construction.
+- **HUD and feel:** glass game HUD, wayfinder HUD, lens raindrops, game VFX.
+- **Combat VFX (game-combat):** elemental spells, combat animation and polish, fire and smoke, ice and frost, lightning and energy, water and crystal.
+- **Shipping:** optimize three.js games, test playable web games, ship web games.
+Browse the folders: [game-development](https://github.com/MengTo/Skills/tree/main/agent-skills/game-development) · [game-combat](https://github.com/MengTo/Skills/tree/main/agent-skills/game-combat)
 
 ### Prompting workflows (most useful for this repo)
 - [Video to Super Prompt](https://github.com/MengTo/Skills/blob/main/agent-skills/codex/video-to-superprompt/SKILL.md): turns a screen recording into a detailed prompt that can build the page in one go.
@@ -70,6 +76,8 @@ There's also [liquid-chrome wordmark](https://github.com/MengTo/Skills/blob/main
 - **Image first, then code** (Image to Code). This is the same idea as our Nano Banana work: design the picture, then build to match it.
 
 ## Notes
+
+- His finished builds (Seijaku, Kage, Complete Shelf and more), with their build prompts, are in `toolkits/mengto-builds.md`.
 
 - To load one, give the agent the single `SKILL.md` that fits; don't load the whole repo.
 - Fits these sections of `INDEX.md`: 3D worlds, films, websites, games.
