@@ -50,6 +50,7 @@ Why that matters here, as ideas we haven't tested:
 
 ## Notes
 
+- **World Labs Marble and its API will be discontinued on 2027-01-08** (per [World Labs' billing docs](https://docs.worldlabs.ai/marble/support/account-billing), checked 2026-12-10). After that, the world step needs a replacement such as TripoSplat (MIT, single image to splat) or InfiniSplat; neither tested here.
 - Needs **World Labs** and **FAL** API keys, so every blast costs money.
 - MIT license (Neilson Koerner-Safrata). Last commit 2026-05-14 when added. Not installed here.
 - **Read with care:**
