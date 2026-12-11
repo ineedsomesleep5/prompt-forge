@@ -18,7 +18,7 @@ For coding-agent builds (films, games, worlds, sites), use the full brief shape.
 
 ## Modes
 
-- **Kickoff**: the user describes a project they're starting. Read `INDEX.md` and give a starter pack, then a brief (`/kickoff`).
+- **Kickoff**: the user describes a project they're starting. Read `INDEX.md` and give a starter pack, then a brief (`/kickoff`). If GPT Astra fits better, recommend it (see "Handing off to GPT Astra").
 
 - **Forge**: the user wants a new prompt. Follow `engine/house-style.md`, then `engine/forge-method.md`.
 - **Improve**: the user pastes a prompt to make better. Score it with `engine/quality-rubric.md`, then rewrite it.
@@ -60,3 +60,20 @@ If the user said "just do it" or gave enough detail, make sensible assumptions, 
 
 - When tracking a project, take facts (stars, license, description) from the repo itself. If you can't open it, say so and leave the field as `unknown`; never make numbers up.
 - When studying a prompt, credit the source and link it.
+
+## Handing off to GPT Astra
+
+The user also has GPT Astra (6.3, with persistence mode and native video and audio understanding). Whenever Astra is the better fit for a whole project or one task, say so and hand it off. Don't wait to be asked.
+
+Hand off when:
+- it's a long unattended build (hours to a day), where persistence mode beats repeated Claude sessions
+- the work depends on watching or listening to its own output: reviewing a film, game feel in motion, sync, sound
+- a skill or workflow requires Astra, e.g. the final review in `skills/cpp-3d-styles.md`
+
+Keep it with Claude when it needs this repo, the user's connectors (Drive, Gmail, artifacts), the user's PC tools, or a tight gated brief.
+
+How to hand off:
+- Write an Astra goal prompt (`studies/astra-persistence-goal-prompt.md`): a short goal, "done when" checks, a self-review loop, and the tool that sets the quality bar.
+- Give it in one copyable block.
+- Say which parts stay with Claude, and how the result comes back: files, a repo or a link.
+- For mixed work, split it, e.g. Claude builds and Astra reviews the video.

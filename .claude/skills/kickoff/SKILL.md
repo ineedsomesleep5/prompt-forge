@@ -18,5 +18,6 @@ The project: $ARGUMENTS
    - **Steal:** the patterns from `engine/patterns.md` that apply, by name.
    - **Watch out for:** licenses, costs, anything unverified.
    - **Missing:** anything the project needs that we haven't saved. Offer to look for it.
+   - **Best model:** Claude or GPT Astra. If Astra fits better (long unattended build, or review that needs video or sound), say so and give an Astra goal prompt in place of the brief or alongside it. Rules: `CLAUDE.md`, under "Handing off to GPT Astra".
 5. Then forge the brief with `/forge` (house style). It should name the chosen skills and references, so the agent that runs it uses them.
 6. Ask at most 3 questions, and only if the answers would change the brief (engine or tool, what counts as done, budget for paid APIs). Otherwise state your assumptions in one line and go.
