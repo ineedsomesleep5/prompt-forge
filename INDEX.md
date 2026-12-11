@@ -36,7 +36,7 @@ The top half is sorted by hand. The **Full catalog** at the bottom is regenerate
 - **Pixel-art games made with Nano Banana 3:** `showcase/starglade/` and `studies/starglade.md`. Covers the art pipeline, sounds drawn as spectrograms, and agents working in lanes.
 - **Weapons and game feel:** `studies/fps-weapons-workflow.md`. Its patterns: prototype where it's easy to judge, build from a table, a tuning page.
 - **Meng To's game skills:** 55 of them, covering an isometric ARPG, inventory, enemies and AI, combat VFX, rigged characters, HUDs, and optimising and testing web games. See `skills/mengto-skills.md`.
-- **One-line goal prompts for GPT Astra in persistence mode** `studies/astra-persistence-goal-prompt.md`. It also has a section on what Claude can borrow. Covers the 24-hour racing-game prompt, why it works and a version with checks.
+- **One-line goal prompts for GPT Astra in persistence mode:** `studies/astra-persistence-goal-prompt.md`. It also has a section on what Claude can borrow. Covers the 24-hour racing-game prompt, why it works and a version with checks.
 - **Godot or your own engine:** `toolkits/game-engine-building-blocks.md`.
 
 ## Films and motion made in code
