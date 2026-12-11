@@ -4,6 +4,7 @@ Breakdowns of prompts other people wrote, and what we learned. Use `/study` to a
 
 | Study | Author | Target | Source | Added |
 |---|---|---|---|---|
+| [One-line goal prompt for GPT Astra 6.3 in persistence mode](astra-persistence-goal-prompt.md) | Pietro Schirano (@skirano) | gpt (Astra 6.3, persistence mode) | [link](https://x.com/skirano/status/2131468244158726622) | 2026-12-11 |
 | [Starglade build brief and Nano Banana 3 asset pipeline](starglade.md) | Kevin Ngo (@kevin_t_ngo) | claude (multi-agent build) + nano-banana-3 | [link](https://github.com/kevintngo/starglade/blob/main/BRIEF.md) | 2026-12-11 |
 | [How to build FPS weapons, muzzle flash and sound with AI (workflow notes)](fps-weapons-workflow.md) | Leonis (@leozzz515) | claude (Opus 5.5, Fable 5.2) with Unity URP | [link](https://x.com/leozzz515/status/2130359230758842700) | 2026-12-10 |
 | [Unreal Night Raid prompt and the "AI game studio" workflow](unreal-night-raid.md) | Kensei (@0xKense1) | claude (Claude Code, Opus 5.5 builder, Fable 5.2 director, Unreal Engine 5.8) | [link](https://x.com/0xKense1/status/2130676295730155525) | 2026-12-10 |

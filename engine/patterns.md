@@ -222,3 +222,6 @@ When two assets must stay in sync, generate them in one image: an animation stri
 
 ### Lanes with folder ownership
 For many agents on one project: one planner owns the brief; each agent owns named folders and writes nowhere else; if the brief is wrong, agents report it instead of working around it.
+
+## Goal prompts for persistent models
+For a model that runs for hours on its own (e.g. GPT Astra in persistence mode), a short goal can beat a long brief. Add 3–5 "done when" checks and a loop where it records its work, watches it and fixes the worst thing. This doesn't carry over to Claude sessions. From [studies/astra-persistence-goal-prompt.md](../studies/astra-persistence-goal-prompt.md).
