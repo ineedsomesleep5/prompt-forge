@@ -36,7 +36,7 @@ The top half is sorted by hand. The **Full catalog** at the bottom is regenerate
 - **Pixel-art games made with Nano Banana 3:** `showcase/starglade/` and `studies/starglade.md`. Covers the art pipeline, sounds drawn as spectrograms, and agents working in lanes.
 - **Weapons and game feel:** `studies/fps-weapons-workflow.md`. Its patterns: prototype where it's easy to judge, build from a table, a tuning page.
 - **Meng To's game skills:** 55 of them, covering an isometric ARPG, inventory, enemies and AI, combat VFX, rigged characters, HUDs, and optimising and testing web games. See `skills/mengto-skills.md`.
-- **One-line goal prompts for GPT Astra in persistence mode** (not for Claude): `studies/astra-persistence-goal-prompt.md`. Covers the 24-hour racing-game prompt, why it works and a version with checks.
+- **One-line goal prompts for GPT Astra in persistence mode** `studies/astra-persistence-goal-prompt.md`. It also has a section on what Claude can borrow. Covers the 24-hour racing-game prompt, why it works and a version with checks.
 - **Godot or your own engine:** `toolkits/game-engine-building-blocks.md`.
 
 ## Films and motion made in code
@@ -45,6 +45,7 @@ The top half is sorted by hand. The **Full catalog** at the bottom is regenerate
 - **Meng To's "What the Hand Remembers":** 8 procedural-film skills (direction, camera, transitions, hands, realism). See `skills/mengto-skills.md`.
 - **Prompts:** `library/image-video/code-film-brief.md` and `library/image-video/video-shot-writer.md`.
 - **Patterns:** "Pitch in physical events", "Beat order that can't be shuffled", "Proof for skeptics".
+- **C++ 3D Styles:** 630 film looks, each with a recipe and C++, behind a search CLI. Plus a full film workflow with a cold review. Written for GPT Astra, adapted for Claude. See `skills/cpp-3d-styles.md` and `studies/cpp-3d-styles.md`. Copy: `references/cpp-3d-styles`.
 - **Upstream:** the Clockmaker demo. Study: `studies/agent-demos-the-clockmaker.md`.
 
 ## Images and image editing
@@ -79,6 +80,7 @@ When `/track` saves something new, it also adds a line under the right heading a
 
 **Skills**
 
+- [C++ 3D Styles (Code to Video skill)](skills/cpp-3d-styles.md): 
 - [image-blaster](skills/image-blaster.md): turning one image into an explorable 3D world (Gaussian splat environment, movable 3D objects, sound effects) with a local React viewer
 - [Meng To's Skills](skills/mengto-skills.md): 3D scenes, procedural films, landing pages, browser games and illustration in three.js and HTML (285 skills, each a SKILL.md, many with a runnable demo and the prompt that made it)
 - [Unreal MCP (chongdashu)](skills/unreal-mcp.md): Letting an AI assistant drive the Unreal Engine editor (spawn actors, edit blueprints) through MCP
@@ -108,6 +110,7 @@ When `/track` saves something new, it also adds a line under the right heading a
 
 - [The Clockmaker (and the Agent Demos brief style)](studies/agent-demos-the-clockmaker.md): RezAIT00
 - [One-line goal prompt for GPT Astra 6.3 in persistence mode](studies/astra-persistence-goal-prompt.md): Pietro Schirano (@skirano)
+- [C++ 3D Styles - style atlas, film workflow and independent review](studies/cpp-3d-styles.md): Peter Gostev (@petergostev)
 - [How to build FPS weapons, muzzle flash and sound with AI (workflow notes)](studies/fps-weapons-workflow.md): Leonis (@leozzz515)
 - [The Golden Line build brief](studies/golden-line-brief.md): Prasenjit (StarKnightt)
 - [Sea Reel (agent's film pitch and proof folder)](studies/sea-reel.md): JimGHTB12 (run), Opus 5.5 (notes)

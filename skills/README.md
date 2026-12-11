@@ -4,6 +4,7 @@ Skills, plugins and MCP servers that Claude can load, worth knowing for building
 
 | Skill | Kind | For | License | Install |
 |---|---|---|---|---|
+| [C++ 3D Styles (Code to Video skill)](cpp-3d-styles.md) |  |  | none stated (no LICENSE file at b78f0a4). Read and learn from it; don't copy its code into public work without asking. |  |
 | [Unreal MCP (chongdashu)](unreal-mcp.md) | mcp-server | Letting an AI assistant drive the Unreal Engine editor (spawn actors, edit blueprints) through MCP | none stated | see the repo README |
 | [image-blaster](image-blaster.md) | skill | turning one image into an explorable 3D world (Gaussian splat environment, movable 3D objects, sound effects) with a local React viewer | MIT | git clone https://github.com/neilsonnn/image-blaster && cd image-blaster && claude   # then put an image in input/ and say "blast it and confirm each step with me" |
 | [Meng To's Skills](mengto-skills.md) | skill | 3D scenes, procedural films, landing pages, browser games and illustration in three.js and HTML (285 skills, each a SKILL.md, many with a runnable demo and the prompt that made it) | MIT | git submodule update --init references/mengto-skills   # or give the agent the SKILL.md link directly |

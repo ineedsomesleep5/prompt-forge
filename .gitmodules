@@ -7,3 +7,6 @@
 [submodule "references/mengto-skills"]
 	path = references/mengto-skills
 	url = https://github.com/MengTo/Skills
+[submodule "references/cpp-3d-styles"]
+	path = references/cpp-3d-styles
+	url = https://github.com/petergpt/cpp-3d-styles

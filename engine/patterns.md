@@ -225,3 +225,12 @@ For many agents on one project: one planner owns the brief; each agent owns name
 
 ## Goal prompts for persistent models
 For a model that runs for hours on its own (e.g. GPT Astra in persistence mode), a short goal can beat a long brief. Add 3–5 "done when" checks and a loop where it records its work, watches it and fixes the worst thing. This doesn't carry over to Claude sessions. From [studies/astra-persistence-goal-prompt.md](../studies/astra-persistence-goal-prompt.md).
+
+## Patterns from C++ 3D Styles (`studies/cpp-3d-styles.md`)
+
+- **Index, don't load.** Put a big library behind a search CLI (SQLite plus `find`, `show`, `code`) and tell the agent to read only the chosen item. Hundreds of examples cost one example's worth of tokens.
+- **Recipe = check + control + transfer.** Each reusable technique says which moment proves it works, what the scene looks like without it (a control render), and which code to swap to reuse it.
+- **A hero still can't pass.** Prove the hardest beat in motion, with final materials and sound, before building the rest.
+- **One cause per retake.** Keep the last good take. Change one thing, re-render the whole beat, and look at what got worse too.
+- **Cold reviewer, separate verdicts.** A fresh reviewer sees only the output and gives first impressions before the brief. Each area gets KEEP, REVISE or RETHINK, and the maker can't argue an objection away. In Claude: a fresh subagent given frame strips and a spectrogram.
+- **No silent substitutes.** If a required tool or reviewer is missing, report the gap rather than quietly using something else.

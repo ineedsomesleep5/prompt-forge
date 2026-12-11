@@ -48,4 +48,13 @@ Build an original {{GAME_TYPE: realistic racing sim}} in the browser. Incredible
 - Name the tool that sets the quality bar (Blender, real HDRIs, etc.).
 - Give it a self-review loop it can do with its own eyes: record, watch, fix the worst thing.
 - Describe the genre, never a specific existing game.
-- Use these only on a model and runtime built for long, unattended runs. For Claude, write a full brief with `/kickoff`.
+- Use these as-is only on a model and runtime built for long, unattended runs.
+
+## What Claude can borrow
+
+Claude doesn't have persistence mode or native video, but most of the prompt's strength still carries over:
+- **Keep the goal short.** Then add a "Done when" list. Our long briefs can lead with one goal sentence like this.
+- **Name the tool that sets the quality bar.** "Make every asset in Blender" works the same in Claude, through the Blender MCP or Patch's cloud Blender.
+- **Swap the video loop for something Claude can see.** In place of "record a lap and watch it": render a frame strip or contact sheet with Playwright and ffmpeg, look at it, and fix the worst frame. Repeat every step.
+- **Use a fresh reviewer.** Hand only the output to a fresh subagent for a cold verdict (see `studies/cpp-3d-styles.md`).
+- **Run it for long.** For long runs, use `/loop` or scheduled wakeups with a progress file. That's the closest thing Claude has to persistence mode.

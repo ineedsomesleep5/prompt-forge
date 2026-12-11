@@ -10,6 +10,7 @@ The files aren't copied into this repo, so it stays small and fast to clone.
 | `sea-reel/` | [JimGHTB12/sea-reel](https://github.com/JimGHTB12/sea-reel) | A 9.8 s film of a humpback breaching through a breaking wave: its own fluid simulation, path tracer and synthesized sound, all written from scratch by Opus 5.5 in one 6 h 20 min run. About 40 MB |
 | `mengto-skills/` | [MengTo/Skills](https://github.com/MengTo/Skills) | Meng To's 285 open-source agent skills (MIT): 3D, procedural film, web design, games, illustration. Our guide: `skills/mengto-skills.md` |
 | `golden-line/` | [StarKnightt/golden-line](https://github.com/StarKnightt/golden-line) | An endless steam-train ride built fully in code in three.js, plus the brief that made it (`PROMPT.md`) |
+| `cpp-3d-styles/` | [petergpt/cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles) | 630 C++ film looks with recipes, a search CLI and the Code to Video skill (no license stated). Our guide: `skills/cpp-3d-styles.md` |
 
 ## Downloading them locally
 
