@@ -23,6 +23,7 @@ The top half is sorted by hand. The **Full catalog** at the bottom is regenerate
 - **Walks through a 3D place, with their build prompts:** Meng To's Seijaku and Kage. See `toolkits/mengto-builds.md` (look and learn; no license is granted to reuse them).
 - **Turning an image into a splat on your own computer:** brief `briefs/image-to-splat-garden/`.
 - **Meng To's skills:** `skills/mengto-skills.md`. Code: `references/mengto-skills`. For example: 3D Sky Background, Scroll 3D Scene Tour, 3D Floorplan Intro, Light Shallow-Focus Groves.
+- **What AI can make with three.js and plain JavaScript (benchmark):** Hogwarts After Dark. It's a whole castle, village, crowds and score in code, with no assets. Built by GPT Astra in 2 h 22 m. See `showcase/hogwarts-after-dark/` and `studies/hogwarts-after-dark.md`. Fan IP: study the methods only.
 - **Systems:** `toolkits/game-engine-building-blocks.md`. For the browser, meshoptimizer; the rest are reference implementations.
 
 ## Games
@@ -113,6 +114,7 @@ When `/track` saves something new, it also adds a line under the right heading a
 - [C++ 3D Styles - style atlas, film workflow and independent review](studies/cpp-3d-styles.md): Peter Gostev (@petergostev)
 - [How to build FPS weapons, muzzle flash and sound with AI (workflow notes)](studies/fps-weapons-workflow.md): Leonis (@leozzz515)
 - [The Golden Line build brief](studies/golden-line-brief.md): Prasenjit (StarKnightt)
+- [Hogwarts After Dark - how GPT Astra built a whole three.js world](studies/hogwarts-after-dark.md): Call Me Sensei (@juminoz)
 - [Sea Reel (agent's film pitch and proof folder)](studies/sea-reel.md): JimGHTB12 (run), Opus 5.5 (notes)
 - [Starglade build brief and Nano Banana 3 asset pipeline](studies/starglade.md): Kevin Ngo (@kevin_t_ngo)
 - [Unreal Night Raid prompt and the "AI game studio" workflow](studies/unreal-night-raid.md): Kensei (@0xKense1)
@@ -136,6 +138,7 @@ When `/track` saves something new, it also adds a line under the right heading a
 **Showcase**
 
 - [The Golden Line (endless train ride)](showcase/golden-line/): interactive
+- [Hogwarts After Dark](showcase/hogwarts-after-dark/): world
 - [Sea Reel (humpback breaching a breaking wave)](showcase/sea-reel/): film
 - [Starglade](showcase/starglade/): game
 - [Unreal Night Raid (special forces mission)](showcase/unreal-night-raid/): game

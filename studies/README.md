@@ -4,6 +4,7 @@ Breakdowns of prompts other people wrote, and what we learned. Use `/study` to a
 
 | Study | Author | Target | Source | Added |
 |---|---|---|---|---|
+| [Hogwarts After Dark - how GPT Astra built a whole three.js world](hogwarts-after-dark.md) | Call Me Sensei (@juminoz) | gpt (GPT-6.3 Astra, Ultra effort); lessons for claude too | [link](https://www.callmesensei.app/experiments/hogwarts-after-dark) | 2026-12-12 |
 | [One-line goal prompt for GPT Astra 6.3 in persistence mode](astra-persistence-goal-prompt.md) | Pietro Schirano (@skirano) | gpt (Astra 6.3, persistence mode) | [link](https://x.com/skirano/status/2131468244158726622) | 2026-12-11 |
 | [C++ 3D Styles - style atlas, film workflow and independent review](cpp-3d-styles.md) | Peter Gostev (@petergostev) | gpt (GPT-6.3-Astra); lessons adapted for claude | [link](https://github.com/petergpt/cpp-3d-styles/blob/main/skills/code-to-video-cpp/references/filmmaking.md) | 2026-12-11 |
 | [Starglade build brief and Nano Banana 3 asset pipeline](starglade.md) | Kevin Ngo (@kevin_t_ngo) | claude (multi-agent build) + nano-banana-3 | [link](https://github.com/kevintngo/starglade/blob/main/BRIEF.md) | 2026-12-11 |

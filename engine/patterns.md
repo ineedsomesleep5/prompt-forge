@@ -234,3 +234,11 @@ For a model that runs for hours on its own (e.g. GPT Astra in persistence mode),
 - **One cause per retake.** Keep the last good take. Change one thing, re-render the whole beat, and look at what got worse too.
 - **Cold reviewer, separate verdicts.** A fresh reviewer sees only the output and gives first impressions before the brief. Each area gets KEEP, REVISE or RETHINK, and the maker can't argue an objection away. In Claude: a fresh subagent given frame strips and a spectrogram.
 - **No silent substitutes.** If a required tool or reviewer is missing, report the gap rather than quietly using something else.
+
+## Patterns from Hogwarts After Dark (`studies/hogwarts-after-dark.md`)
+
+- **One module per place or system.** A big world splits into files (castle, hall, forest, sky, sound) that threads or agents can each own.
+- **Detail fits the camera.** Decide per shot what's seen close up. Crowds and far buildings get only the detail the shot needs.
+- **Named checkpoint captures.** Screenshot every milestone with a name and time. It's the progress log, the regression check and the timelapse.
+- **Tour = test path.** A list of camera stops is both the guided tour and the screenshot checklist.
+- **Reference-driven steering.** Steer with reference images in many short requests. On Astra, this suits detail work better than one big prompt.
