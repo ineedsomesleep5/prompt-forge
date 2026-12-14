@@ -242,3 +242,11 @@ For a model that runs for hours on its own (e.g. GPT Astra in persistence mode),
 - **Named checkpoint captures.** Screenshot every milestone with a name and time. It's the progress log, the regression check and the timelapse.
 - **Tour = test path.** A list of camera stops is both the guided tour and the screenshot checklist.
 - **Reference-driven steering.** Steer with reference images in many short requests. On Astra, this suits detail work better than one big prompt.
+
+## Patterns for photoreal three.js (`studies/realistic-threejs-room-tips.md`)
+
+- **Fixed-angle renders every pass.** A headless script renders the same 4 angles plus close-ups after each change, and the agent must look before continuing.
+- **Bake light offline.** Generate the lightmap and AO with a CPU ray tracer (Python + Embree), not live WebGL lights.
+- **Real textures, procedural shapes.** Use CC0 photo-scans with anti-tiling, plus a label atlas for small props.
+- **Close-up QA walk.** Inspect every corner up close. Replace fake shapes with simple physics (cloth sim, cable sag) or better optics (refraction).
+- **Finish with optics and sound.** MSAA, a soft multi-pass bloom, grain, and short ambient sounds placed in 3D with reverb.
