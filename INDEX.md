@@ -24,6 +24,7 @@ The top half is sorted by hand. The **Full catalog** at the bottom is regenerate
 - **Turning an image into a splat on your own computer:** brief `briefs/image-to-splat-garden/`.
 - **Meng To's skills:** `skills/mengto-skills.md`. Code: `references/mengto-skills`. For example: 3D Sky Background, Scroll 3D Scene Tour, 3D Floorplan Intro, Light Shallow-Focus Groves.
 - **What AI can make with three.js and plain JavaScript (benchmark):** Hogwarts After Dark. It's a whole castle, village, crowds and score in code, with no assets. Built by GPT Astra in 2 h 22 m. See `showcase/hogwarts-after-dark/` and `studies/hogwarts-after-dark.md`. Fan IP: study the methods only.
+- **Procedural trees, plants and rocks for any engine:** TreeGen Studio (MIT). See `toolkits/ai-3d-game-stack.md`.
 - **Systems:** `toolkits/game-engine-building-blocks.md`. For the browser, meshoptimizer; the rest are reference implementations.
 
 ## Games
@@ -38,6 +39,7 @@ The top half is sorted by hand. The **Full catalog** at the bottom is regenerate
 - **Weapons and game feel:** `studies/fps-weapons-workflow.md`. Its patterns: prototype where it's easy to judge, build from a table, a tuning page.
 - **Meng To's game skills:** 55 of them, covering an isometric ARPG, inventory, enemies and AI, combat VFX, rigged characters, HUDs, and optimising and testing web games. See `skills/mengto-skills.md`.
 - **One-line goal prompts for GPT Astra in persistence mode:** `studies/astra-persistence-goal-prompt.md`. It also has a section on what Claude can borrow. Covers the 24-hour racing-game prompt, why it works and a version with checks.
+- **Agent makes the assets in Blender, game ships in the browser:** `toolkits/ai-3d-game-stack.md`. Covers Codex/Astra, Blender plus Blender MCP or BlenderCLI (Windows), TreeGen plants and rocks, R3F, Rapier, postprocessing, three-mesh-bvh and glTF-Transform, all with checked licenses.
 - **Godot or your own engine:** `toolkits/game-engine-building-blocks.md`.
 
 ## Films and motion made in code
@@ -89,6 +91,7 @@ When `/track` saves something new, it also adds a line under the right heading a
 
 **Toolkits**
 
+- [AI 3D game stack (agent + Blender + browser)](toolkits/ai-3d-game-stack.md): Games and worlds where an agent (Astra via Codex, or Claude) makes every asset in Blender and ships a fast browser game in three.js
 - [Game engine building blocks](toolkits/game-engine-building-blocks.md): Adding AAA-style systems (physics, terrain, navigation, animation, effects) to a game with Claude Code or Codex
 - [Meng To's builds and repos](toolkits/mengto-builds.md): Studying finished three.js sites, walks and films, with the build prompts that made them (Kyoto walks, a moss landscape, a bookshelf, towers, a short film), plus ThreeUI components
 - [Nano Banana repos](toolkits/nano-banana-repos.md): Building with Google's Nano Banana image models (3D scenes from one image, moving characters, layered parallax, slides, image-generation skills and MCP servers for agents)
