@@ -255,3 +255,9 @@ For a model that runs for hours on its own (e.g. GPT Astra in persistence mode),
 
 - **Zeroed control rig, not raw joints.** Give the agent clean controls with a neutral zero pose. It reasons about them like an animator does.
 - **Two-call loop.** One call edits the keys, one call evaluates (a render, playblast or pose check). Make the loop as cheap as possible so the agent can iterate many times.
+
+## Patterns from Physika (`skills/physika.md`)
+
+- **Bake the spectacle, simulate the gameplay.** Pre-bake huge or destructive physics offline (thousands of pieces) and play it back. Keep live physics for what the player touches.
+- **Tools that report in JSON.** A bake or build command that returns a machine-readable report ("what happened, what to fix") lets an agent close the loop without guessing.
+- **Tiny run first.** Try a few frames or a small slice before the full, expensive run.

@@ -13,6 +13,7 @@ The files aren't copied into this repo, so it stays small and fast to clone.
 | `cpp-3d-styles/` | [petergpt/cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles) | 630 C++ film looks with recipes, a search CLI and the Code to Video skill (no license stated). Our guide: `skills/cpp-3d-styles.md` |
 | `handcraft/` | [kevintngo/handcraft](https://github.com/kevintngo/handcraft) | 64 retargetable hand animations with an interaction rig, for glTF, Blender and Unreal (MIT). Our guide: `skills/handcraft.md` |
 | `sierra-water/` | [rehan/sierra-water](https://patch.gg/rehan/sierra-water) | Real-time river and lake for three.js: river solver, wakes, caustics (code MIT, art CC BY 4.0). Our guide: `skills/sierra-water.md` |
+| `physika/` | [voyager-so/physika](https://github.com/voyager-so/physika) | Jolt-based physics and destruction for Blender, Python and USD, with an agent skill (engine MIT/Apache-2.0; add-on GPL-3.0). Our guide: `skills/physika.md` |
 
 ## Downloading them locally
 

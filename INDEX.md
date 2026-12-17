@@ -44,6 +44,7 @@ The top half is sorted by hand. The **Full catalog** at the bottom is regenerate
 - **Agent makes the assets in Blender, game ships in the browser:** `toolkits/ai-3d-game-stack.md`. Covers Codex/Astra, Blender plus Blender MCP or BlenderCLI (Windows), TreeGen plants and rocks, R3F, Rapier, postprocessing, three-mesh-bvh and glTF-Transform, all with checked licenses.
 - **Hand and grip animations (64 clips, MIT):** Handcraft, with retargeting to your rig, a weight and prop interaction rig, and Blender, Unreal and glTF versions. See `skills/handcraft.md`. Copy: `references/handcraft`.
 - **Agent-made keyframe animation:** Clay Graph (Windows, proprietary, built-in MCP, free in early access), plus the zeroed-rig, two-call loop. See `skills/clay-graph.md`.
+- **Physics and destruction (baked):** Physika, built on Jolt. It plugs into Blender, works from Python or the command line, exports USD or Alembic, and has an agent skill. The engine is MIT or Apache. See `skills/physika.md`. Copy: `references/physika`.
 - **Godot or your own engine:** `toolkits/game-engine-building-blocks.md`.
 
 ## Films and motion made in code
@@ -92,6 +93,7 @@ When `/track` saves something new, it also adds a line under the right heading a
 - [Handcraft (64 reusable hand animations)](skills/handcraft.md): 
 - [image-blaster](skills/image-blaster.md): turning one image into an explorable 3D world (Gaussian splat environment, movable 3D objects, sound effects) with a local React viewer
 - [Meng To's Skills](skills/mengto-skills.md): 3D scenes, procedural films, landing pages, browser games and illustration in three.js and HTML (285 skills, each a SKILL.md, many with a runnable demo and the prompt that made it)
+- [Physika (agent-friendly physics engine for Blender and USD)](skills/physika.md): 
 - [Sierra Water (real-time river and lake for three.js)](skills/sierra-water.md): 
 - [Unreal MCP (chongdashu)](skills/unreal-mcp.md): Letting an AI assistant drive the Unreal Engine editor (spawn actors, edit blueprints) through MCP
 - [world-taste](skills/world-taste.md): 3D worlds in three.js, react-three-fiber or WebGPU (scenes, browser games, dioramas, cinematic rides)

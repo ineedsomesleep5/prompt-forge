@@ -16,3 +16,6 @@
 [submodule "references/sierra-water"]
 	path = references/sierra-water
 	url = https://git.patch.gg/rehan/sierra-water.git
+[submodule "references/physika"]
+	path = references/physika
+	url = https://github.com/voyager-so/physika
