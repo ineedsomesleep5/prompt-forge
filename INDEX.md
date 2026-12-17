@@ -26,6 +26,7 @@ The top half is sorted by hand. The **Full catalog** at the bottom is regenerate
 - **What AI can make with three.js and plain JavaScript (benchmark):** Hogwarts After Dark. It's a whole castle, village, crowds and score in code, with no assets. Built by GPT Astra in 2 h 22 m. See `showcase/hogwarts-after-dark/` and `studies/hogwarts-after-dark.md`. Fan IP: study the methods only.
 - **Procedural trees, plants and rocks for any engine:** TreeGen Studio (MIT). See `toolkits/ai-3d-game-stack.md`.
 - **Making three.js look photoreal (5 tips):** `studies/realistic-threejs-room-tips.md`. Covers fixed-angle renders every pass, a baked lightmap with Embree, CC0 photo textures, a close-up QA walk, and optics plus 3D sound.
+- **Water (rivers, lakes, wakes, caustics):** Sierra Water. A drop-in three.js block plus a standalone river solver. Code is MIT, art CC BY. See `skills/sierra-water.md`. Copy: `references/sierra-water`.
 - **Systems:** `toolkits/game-engine-building-blocks.md`. For the browser, meshoptimizer; the rest are reference implementations.
 
 ## Games
@@ -89,6 +90,7 @@ When `/track` saves something new, it also adds a line under the right heading a
 - [Handcraft (64 reusable hand animations)](skills/handcraft.md): 
 - [image-blaster](skills/image-blaster.md): turning one image into an explorable 3D world (Gaussian splat environment, movable 3D objects, sound effects) with a local React viewer
 - [Meng To's Skills](skills/mengto-skills.md): 3D scenes, procedural films, landing pages, browser games and illustration in three.js and HTML (285 skills, each a SKILL.md, many with a runnable demo and the prompt that made it)
+- [Sierra Water (real-time river and lake for three.js)](skills/sierra-water.md): 
 - [Unreal MCP (chongdashu)](skills/unreal-mcp.md): Letting an AI assistant drive the Unreal Engine editor (spawn actors, edit blueprints) through MCP
 - [world-taste](skills/world-taste.md): 3D worlds in three.js, react-three-fiber or WebGPU (scenes, browser games, dioramas, cinematic rides)
 

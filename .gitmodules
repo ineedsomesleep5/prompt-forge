@@ -13,3 +13,6 @@
 [submodule "references/handcraft"]
 	path = references/handcraft
 	url = https://github.com/kevintngo/handcraft
+[submodule "references/sierra-water"]
+	path = references/sierra-water
+	url = https://git.patch.gg/rehan/sierra-water.git
