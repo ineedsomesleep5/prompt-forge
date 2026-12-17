@@ -5,6 +5,7 @@ Skills, plugins and MCP servers that Claude can load, worth knowing for building
 | Skill | Kind | For | License | Install |
 |---|---|---|---|---|
 | [C++ 3D Styles (Code to Video skill)](cpp-3d-styles.md) |  |  | none stated (no LICENSE file at b78f0a4). Read and learn from it; don't copy its code into public work without asking. |  |
+| [Clay Graph (animation software with a built-in MCP)](clay-graph.md) |  |  | proprietary. Free tier (free for commercial use); Pro is $349 once or $25/mo, and free during early access. Needs an account and an online check at least every 72 h. |  |
 | [Handcraft (64 reusable hand animations)](handcraft.md) |  |  | MIT (three.js notice in NOTICE) |  |
 | [Sierra Water (real-time river and lake for three.js)](sierra-water.md) |  |  | code MIT; original art CC BY 4.0; Poly Haven maps CC0 (keep CREDITS.md and licenses/) |  |
 | [Unreal MCP (chongdashu)](unreal-mcp.md) | mcp-server | Letting an AI assistant drive the Unreal Engine editor (spawn actors, edit blueprints) through MCP | none stated | see the repo README |

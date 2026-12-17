@@ -43,6 +43,7 @@ The top half is sorted by hand. The **Full catalog** at the bottom is regenerate
 - **One-line goal prompts for GPT Astra in persistence mode:** `studies/astra-persistence-goal-prompt.md`. It also has a section on what Claude can borrow. Covers the 24-hour racing-game prompt, why it works and a version with checks.
 - **Agent makes the assets in Blender, game ships in the browser:** `toolkits/ai-3d-game-stack.md`. Covers Codex/Astra, Blender plus Blender MCP or BlenderCLI (Windows), TreeGen plants and rocks, R3F, Rapier, postprocessing, three-mesh-bvh and glTF-Transform, all with checked licenses.
 - **Hand and grip animations (64 clips, MIT):** Handcraft, with retargeting to your rig, a weight and prop interaction rig, and Blender, Unreal and glTF versions. See `skills/handcraft.md`. Copy: `references/handcraft`.
+- **Agent-made keyframe animation:** Clay Graph (Windows, proprietary, built-in MCP, free in early access), plus the zeroed-rig, two-call loop. See `skills/clay-graph.md`.
 - **Godot or your own engine:** `toolkits/game-engine-building-blocks.md`.
 
 ## Films and motion made in code
@@ -86,6 +87,7 @@ When `/track` saves something new, it also adds a line under the right heading a
 
 **Skills**
 
+- [Clay Graph (animation software with a built-in MCP)](skills/clay-graph.md): 
 - [C++ 3D Styles (Code to Video skill)](skills/cpp-3d-styles.md): 
 - [Handcraft (64 reusable hand animations)](skills/handcraft.md): 
 - [image-blaster](skills/image-blaster.md): turning one image into an explorable 3D world (Gaussian splat environment, movable 3D objects, sound effects) with a local React viewer

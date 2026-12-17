@@ -250,3 +250,8 @@ For a model that runs for hours on its own (e.g. GPT Astra in persistence mode),
 - **Real textures, procedural shapes.** Use CC0 photo-scans with anti-tiling, plus a label atlas for small props.
 - **Close-up QA walk.** Inspect every corner up close. Replace fake shapes with simple physics (cloth sim, cable sag) or better optics (refraction).
 - **Finish with optics and sound.** MSAA, a soft multi-pass bloom, grain, and short ambient sounds placed in 3D with reverb.
+
+## Patterns from agent keyframe animation (`skills/clay-graph.md`)
+
+- **Zeroed control rig, not raw joints.** Give the agent clean controls with a neutral zero pose. It reasons about them like an animator does.
+- **Two-call loop.** One call edits the keys, one call evaluates (a render, playblast or pose check). Make the loop as cheap as possible so the agent can iterate many times.
