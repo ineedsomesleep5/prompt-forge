@@ -46,6 +46,12 @@ The top half is sorted by hand. The **Full catalog** at the bottom is regenerate
 - **Agent-made keyframe animation:** Clay Graph (Windows, proprietary, built-in MCP, free in early access), plus the zeroed-rig, two-call loop. See `skills/clay-graph.md`.
 - **Physics and destruction (baked):** Physika, built on Jolt. It plugs into Blender, works from Python or the command line, exports USD or Alembic, and has an agent skill. The engine is MIT or Apache. See `skills/physika.md`. Copy: `references/physika`.
 - **Godot or your own engine:** `toolkits/game-engine-building-blocks.md`.
+- **Character modeling, rigging and clothing fit:** `toolkits/character-rigging.md`. See the heading below.
+
+## Character modeling and rigging
+
+- **Toolkit:** `toolkits/character-rigging.md`. Modeling, clothing that fits, animation, and AI 3D tools (Tripo, Meshy) for Unity and other engines. Licenses checked in each repo.
+- **Already tracked, still useful here:** Meng To's image-to-rigged-character skills (`skills/mengto-skills.md`), Handcraft grips (`skills/handcraft.md`), Clay Graph keyframes (`skills/clay-graph.md`), and the Blender MCP route in `toolkits/ai-3d-game-stack.md`.
 
 ## Films and motion made in code
 
@@ -101,6 +107,7 @@ When `/track` saves something new, it also adds a line under the right heading a
 **Toolkits**
 
 - [AI 3D game stack (agent + Blender + browser)](toolkits/ai-3d-game-stack.md): Games and worlds where an agent (Astra via Codex, or Claude) makes every asset in Blender and ships a fast browser game in three.js
+- [Character modeling, rigging and clothing fit](toolkits/character-rigging.md): Rigged game characters for Unity and other engines: modeling, clothing that fits, animation, and AI 3D tools such as Meshy and Tripo
 - [Game engine building blocks](toolkits/game-engine-building-blocks.md): Adding AAA-style systems (physics, terrain, navigation, animation, effects) to a game with Claude Code or Codex
 - [Meng To's builds and repos](toolkits/mengto-builds.md): Studying finished three.js sites, walks and films, with the build prompts that made them (Kyoto walks, a moss landscape, a bookshelf, towers, a short film), plus ThreeUI components
 - [Nano Banana repos](toolkits/nano-banana-repos.md): Building with Google's Nano Banana image models (3D scenes from one image, moving characters, layered parallax, slides, image-generation skills and MCP servers for agents)
