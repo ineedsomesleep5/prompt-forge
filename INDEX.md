@@ -51,6 +51,7 @@ The top half is sorted by hand. The **Full catalog** at the bottom is regenerate
 ## Character modeling and rigging
 
 - **Toolkit:** `toolkits/character-rigging.md`. Modeling, clothing that fits, animation, and AI 3D tools (Tripo, Meshy) for Unity and other engines. Licenses checked in each repo.
+- **One hero character plus VFX, with Claude driving Blender:** `toolkits/blender-character-vfx.md`. Kensei's 13-repo "iron sorcerer" pipeline covers welding loose parts (PyMeshLab), auto-rig, spring-bone cloak, Ucupaint textures, Mantaflow / OpenVDB smoke and fire, geonodes lightning and glTF export. MeshLib is non-commercial only.
 - **Already tracked, still useful here:** Meng To's image-to-rigged-character skills (`skills/mengto-skills.md`), Handcraft grips (`skills/handcraft.md`), Clay Graph keyframes (`skills/clay-graph.md`), and the Blender MCP route in `toolkits/ai-3d-game-stack.md`.
 
 ## Films and motion made in code
@@ -107,6 +108,7 @@ When `/track` saves something new, it also adds a line under the right heading a
 **Toolkits**
 
 - [AI 3D game stack (agent + Blender + browser)](toolkits/ai-3d-game-stack.md): Games and worlds where an agent (Astra via Codex, or Claude) makes every asset in Blender and ships a fast browser game in three.js
+- [Blender character + VFX pipeline (Claude drives Blender)](toolkits/blender-character-vfx.md): One hero character taken from loose parts to a rigged, textured, game-ready model with cloak physics and smoke / fire / lightning, all set up by Claude in code
 - [Character modeling, rigging and clothing fit](toolkits/character-rigging.md): Rigged game characters for Unity and other engines: modeling, clothing that fits, animation, and AI 3D tools such as Meshy and Tripo
 - [Game engine building blocks](toolkits/game-engine-building-blocks.md): Adding AAA-style systems (physics, terrain, navigation, animation, effects) to a game with Claude Code or Codex
 - [Meng To's builds and repos](toolkits/mengto-builds.md): Studying finished three.js sites, walks and films, with the build prompts that made them (Kyoto walks, a moss landscape, a bookshelf, towers, a short film), plus ThreeUI components

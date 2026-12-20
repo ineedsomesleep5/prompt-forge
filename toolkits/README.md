@@ -5,6 +5,7 @@ Curated sets of repos for one kind of build, with licenses checked. Use `/track`
 | Toolkit | For | Repos |
 |---|---|---|
 | [AI 3D game stack (agent + Blender + browser)](ai-3d-game-stack.md) | Games and worlds where an agent (Astra via Codex, or Claude) makes every asset in Blender and ships a fast browser game in three.js | 10 |
+| [Blender character + VFX pipeline (Claude drives Blender)](blender-character-vfx.md) | One hero character taken from loose parts to a rigged, textured, game-ready model with cloak physics and smoke / fire / lightning, all set up by Claude in code | 13 |
 | [Character modeling, rigging and clothing fit](character-rigging.md) | Rigged game characters for Unity and other engines: modeling, clothing that fits, animation, and AI 3D tools such as Meshy and Tripo | 24 |
 | [Game engine building blocks](game-engine-building-blocks.md) | Adding AAA-style systems (physics, terrain, navigation, animation, effects) to a game with Claude Code or Codex | 10 |
 | [Meng To's builds and repos](mengto-builds.md) | Studying finished three.js sites, walks and films, with the build prompts that made them (Kyoto walks, a moss landscape, a bookshelf, towers, a short film), plus ThreeUI components | 10 |
