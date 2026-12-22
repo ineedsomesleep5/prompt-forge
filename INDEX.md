@@ -26,6 +26,7 @@ The top half is sorted by hand. The **Full catalog** at the bottom is regenerate
 - **What AI can make with three.js and plain JavaScript (benchmark):** Hogwarts After Dark. It's a whole castle, village, crowds and score in code, with no assets. Built by GPT Astra in 2 h 22 m. See `showcase/hogwarts-after-dark/` and `studies/hogwarts-after-dark.md`. Fan IP: study the methods only.
 - **Procedural trees, plants and rocks for any engine:** TreeGen Studio (MIT). See `toolkits/ai-3d-game-stack.md`.
 - **Making three.js look photoreal (5 tips):** `studies/realistic-threejs-room-tips.md`. Covers fixed-angle renders every pass, a baked lightmap with Embree, CC0 photo textures, a close-up QA walk, and optics plus 3D sound.
+- **Realistic WebGPU game, and the tools behind it:** Low Sun (author unknown, license unconfirmed). Baked light probes, capsule shade, a replay-and-picture tool and a leave-one-out cost test. See `studies/low-sun.md`.
 - **Water (rivers, lakes, wakes, caustics):** Sierra Water. A drop-in three.js block plus a standalone river solver. Code is MIT, art CC BY. See `skills/sierra-water.md`. Copy: `references/sierra-water`.
 - **Systems:** `toolkits/game-engine-building-blocks.md`. For the browser, meshoptimizer; the rest are reference implementations.
 
@@ -136,6 +137,7 @@ When `/track` saves something new, it also adds a line under the right heading a
 - [How to build FPS weapons, muzzle flash and sound with AI (workflow notes)](studies/fps-weapons-workflow.md): Leonis (@leozzz515)
 - [The Golden Line build brief](studies/golden-line-brief.md): Prasenjit (StarKnightt)
 - [Hogwarts After Dark - how GPT Astra built a whole three.js world](studies/hogwarts-after-dark.md): Call Me Sensei (@juminoz)
+- [Low Sun (downhill longboard game, raw WebGPU)](studies/low-sun.md): unknown (no name found in the files read)
 - [Five workflow tips for photoreal three.js rooms (no 3D assets)](studies/realistic-threejs-room-tips.md): @maxt3chno
 - [Sea Reel (agent's film pitch and proof folder)](studies/sea-reel.md): JimGHTB12 (run), Opus 5.5 (notes)
 - [Starglade build brief and Nano Banana 3 asset pipeline](studies/starglade.md): Kevin Ngo (@kevin_t_ngo)

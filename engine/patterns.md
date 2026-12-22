@@ -261,3 +261,11 @@ For a model that runs for hours on its own (e.g. GPT Astra in persistence mode),
 - **Bake the spectacle, simulate the gameplay.** Pre-bake huge or destructive physics offline (thousands of pieces) and play it back. Keep live physics for what the player touches.
 - **Tools that report in JSON.** A bake or build command that returns a machine-readable report ("what happened, what to fix") lets an agent close the loop without guessing.
 - **Tiny run first.** Try a few frames or a small slice before the full, expensive run.
+
+## Patterns from Low Sun (`studies/low-sun.md`)
+
+- **Replay tool before content.** An autopilot plays to a chosen second and returns a still or film, so every change is judged on the same picture.
+- **Leave-one-out cost test.** Time the frame at fixed places with one part removed at a time, and time the full frame again at the end to catch drift. Optimise only what the table shows.
+- **Ten finished seconds.** Take one short stretch, under one light, to final quality before widening the world.
+- **Place as data.** Everything that belongs to one level sits in one file with each field explained. The engine knows no level by name.
+- **Comment the flaw.** Record what looked wrong next to the code that fixed it, so the next agent doesn't undo it.
