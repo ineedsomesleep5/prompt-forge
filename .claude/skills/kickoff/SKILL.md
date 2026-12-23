@@ -7,7 +7,8 @@ description: Get a new project started from what's saved in this repo. Use when 
 
 The project: $ARGUMENTS
 
-1. Read `INDEX.md`. Find every heading that fits the project. Also scan the generated catalog for anything that fits but isn't under a heading.
+0. If the project already exists and is a game, use `/upgrade-game` instead.
+1. Read `INDEX.md` and search `catalog.json`. Look in `parts/` for tested code first. Find every heading that fits the project. Also scan the generated catalog for anything that fits but isn't under a heading.
 2. Open the entries that fit, not just their titles. For each one, note:
    - what it gives this project
    - how to install or use it
@@ -19,5 +20,5 @@ The project: $ARGUMENTS
    - **Watch out for:** licenses, costs, anything unverified.
    - **Missing:** anything the project needs that we haven't saved. Offer to look for it.
    - **Best model:** Claude or GPT Astra. If Astra fits better (long unattended build, or review that needs video or sound), say so and give an Astra goal prompt in place of the brief or alongside it. Rules: `CLAUDE.md`, under "Handing off to GPT Astra".
-5. Then forge the brief with `/forge` (house style). It should name the chosen skills and references, so the agent that runs it uses them.
+5. For a game, start from `library/coding/one-shot-game.md`. Then forge the brief with `/forge` (house style). It should name the chosen skills and references, so the agent that runs it uses them.
 6. Ask at most 3 questions, and only if the answers would change the brief (engine or tool, what counts as done, budget for paid APIs). Otherwise state your assumptions in one line and go.

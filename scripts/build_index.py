@@ -1,9 +1,14 @@
 #!/usr/bin/env python3
-"""Regenerate library/README.md, studies/README.md and projects/README.md from file frontmatter.
+"""Regenerate every folder's README.md, INDEX.md's catalog and catalog.json from file frontmatter.
+Then check for broken references and dead paths, and exit with 1 if there are any.
 
 Run from anywhere:  python3 scripts/build_index.py
 No dependencies beyond the Python standard library.
 """
+import json
+import re
+import subprocess
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -144,8 +149,86 @@ def main():
               "# Toolkits\n\nCurated sets of repos for one kind of build, with licenses checked. Use `/track` with a list to add one.",
               ["Toolkit", "For", "Repos"], rows, "_Nothing here yet._")
 
+    pt = ROOT / "parts"
+    rows = [[f"[{m.get('name', d.name)}]({d.name}/)", m.get("for", ""), m.get("engine", ""), m.get("license", ""), m.get("tested", "")]
+            for d, m in folders(pt)]
+    write(pt / "README.md",
+          "# Parts\n\nSmall pieces of tested code to drop into a game. Each folder has instructions, a license and a check you can run. "
+          "This repo is public, so only code we may share goes here.",
+          ["Part", "For", "Engine", "License", "Tested"], rows, "_Nothing here yet._")
+
     catalog()
-    print("Indexes rebuilt: library, studies, projects, briefs, showcase, skills, toolkits")
+    count = machine_catalog()
+    print(f"Indexes rebuilt: library, studies, projects, briefs, showcase, skills, toolkits, parts. {count} entries in catalog.json")
+    problems = check()
+    for p in problems:
+        print("PROBLEM: " + p, file=sys.stderr)
+    return 1 if problems else 0
+
+
+def folders(parent: Path):
+    """Entries that are a folder with a README.md, such as showcase/ and parts/."""
+    for d in sorted(p for p in parent.iterdir() if p.is_dir()) if parent.exists() else []:
+        m = frontmatter(d / "README.md") if (d / "README.md").exists() else {}
+        if m:
+            yield d, m
+
+
+def machine_catalog() -> int:
+    """catalog.json: one record for every entry, for agents to search."""
+    out = []
+
+    def add(kind, path, m, **more):
+        rec = {"type": kind, "name": m.get("name") or m.get("title") or path.stem, "path": path.relative_to(ROOT).as_posix()}
+        for key in ("for", "engine", "cost", "tested", "license"):
+            rec[key] = m.get(key, "unknown")
+        if rec["license"] == "unknown" and m.get("code"):
+            rec["license"] = m["code"]
+        rec["tags"] = [t.strip() for t in m.get("tags", "").split(",") if t.strip()]
+        rec["source"] = m.get("source") or m.get("url", "")
+        rec["added"] = m.get("added", "")
+        rec.update(more)
+        out.append(rec)
+
+    for d, m in folders(ROOT / "parts"):
+        add("part", d, m)
+    for kind, folder in (("skill", "skills"), ("toolkit", "toolkits"), ("study", "studies"), ("project", "projects"), ("prompt", "library")):
+        for path, m in entries(ROOT / folder):
+            add(kind, path, m)
+    for d, m in folders(ROOT / "showcase"):
+        add("showcase", d, m)
+    for d in sorted((ROOT / "briefs").iterdir()):
+        if (d / "prompt.md").exists():
+            title = (d / "README.md").read_text(encoding="utf-8").splitlines()[0].lstrip("# ").strip() if (d / "README.md").exists() else d.name
+            runs = len([g for g in (d / "generations").iterdir() if g.is_dir()]) if (d / "generations").exists() else 0
+            add("brief", d, {"title": title, "tested": f"{runs} recorded runs"})
+    (ROOT / "catalog.json").write_text(json.dumps(out, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    return len(out)
+
+
+def check() -> list:
+    problems = []
+    # Every reference needs its .gitmodules lines and its link in git. One without the other is an empty promise.
+    listed = set(re.findall(r"^\s*path = (\S+)", (ROOT / ".gitmodules").read_text(encoding="utf-8"), re.M))
+    staged = subprocess.run(["git", "ls-files", "-s"], cwd=ROOT, capture_output=True, text=True, encoding="utf-8").stdout
+    linked = {line.split("\t", 1)[1] for line in staged.splitlines() if line.startswith("160000 ")}
+    problems += [f"{p} is in .gitmodules but not linked in git" for p in sorted(listed - linked)]
+    problems += [f"{p} is linked in git but missing from .gitmodules" for p in sorted(linked - listed)]
+    # Paths in backticks that point into this repo must exist. Paths inside a reference can't be checked until it's fetched.
+    ours = r"(?:skills|toolkits|studies|showcase|projects|library|briefs|engine|references|templates|parts|scripts|prompts)"
+    docs = [ROOT / n for n in ("INDEX.md", "CLAUDE.md", "AGENTS.md")] + sorted((ROOT / ".claude").rglob("*.md"))
+    docs += sorted((ROOT / "toolkits").glob("*.md")) + sorted((ROOT / "engine").glob("*.md"))
+    for doc in docs:
+        if not doc.exists():
+            continue
+        for p in sorted(set(re.findall(rf"`({ours}/[A-Za-z0-9._/-]+)`", doc.read_text(encoding="utf-8")))):
+            if p.startswith("references/"):
+                if "/".join(p.split("/")[:2]) in linked or p == "references/README.md":
+                    continue
+            elif (ROOT / p).exists():
+                continue
+            problems.append(f"{doc.relative_to(ROOT).as_posix()} points to {p}, which doesn't exist")
+    return problems
 
 
 def catalog():
@@ -170,6 +253,9 @@ def catalog():
             rows.append(f"- [{m.get('title', d.name)}](showcase/{d.name}/): {m.get('kind', '')}")
     if rows:
         lines += ["**Showcase**", ""] + rows + [""]
+    rows = [f"- [{m.get('name', d.name)}](parts/{d.name}/): {m.get('for', '')}" for d, m in folders(ROOT / "parts")]
+    if rows:
+        lines[2:2] = ["**Parts (tested code)**", ""] + rows + [""]
     text = idx.read_text(encoding="utf-8")
     a, b = "<!-- CATALOG:START -->", "<!-- CATALOG:END -->"
     if a in text and b in text:
@@ -178,4 +264,4 @@ def catalog():
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())

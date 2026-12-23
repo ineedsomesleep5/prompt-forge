@@ -2,7 +2,7 @@
 name: Awesome ChatGPT Prompts
 url: https://github.com/f/awesome-chatgpt-prompts
 kind: prompt-library
-license: unknown
+license: MIT for code; prompt text dedicated to the public domain (see its LICENSE)
 tags: [role-prompts, collection]
 added: 2026-12-09
 ---

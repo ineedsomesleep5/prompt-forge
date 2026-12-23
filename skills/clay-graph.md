@@ -6,6 +6,11 @@ license: proprietary. Free tier (free for commercial use); Pro is $349 once or $
 target: any agent over MCP (shown with GPT-6.3 Astra in Codex); Windows 64-bit only
 tags: [animation, keyframe, rigging, openusd, mcp, windows, gpt-astra, csharp]
 added: 2026-12-17
+engine: Blender, Unity, Unreal (export)
+cost: offline tool
+tested: not run here
+for: Agent-made keyframe animation
+kind: mcp-server
 ---
 
 # Clay Graph: an agent animates a rig through MCP

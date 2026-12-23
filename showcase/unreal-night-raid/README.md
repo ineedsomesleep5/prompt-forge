@@ -6,6 +6,8 @@ made_with: Claude Code + Opus 5.5 (builder), Fable 5.2 (director), Unreal Engine
 kind: game
 code: not released
 added: 2026-12-10
+engine: Unreal
+tested: not run here
 ---
 
 # Unreal Night Raid

@@ -6,6 +6,9 @@ The top half is sorted by hand. The **Full catalog** at the bottom is regenerate
 
 ## Every project starts with
 
+- **Tested code:** `parts/`. Look here before writing something from scratch.
+- **Search:** `catalog.json` lists every entry with its engine, license, cost and whether we have tested it.
+- **Improving a game you already have:** run `/upgrade-game`.
 - **House style:** `engine/house-style.md`. It sets the voice, how long a brief should be, and the order of its sections.
 - **Patterns:** `engine/patterns.md`, the lessons from every study, in one place.
 - **Rubric:** `engine/quality-rubric.md`, to score a brief before you run it.
@@ -32,8 +35,19 @@ The top half is sorted by hand. The **Full catalog** at the bottom is regenerate
 - **Water (rivers, lakes, wakes, caustics):** Sierra Water. A drop-in three.js block plus a standalone river solver. Code is MIT, art CC BY. See `skills/sierra-water.md`. Copy: `references/sierra-water`.
 - **Systems:** `toolkits/game-engine-building-blocks.md`. For the browser, meshoptimizer; the rest are reference implementations.
 
+## Unity games
+
+- **Start here:** `toolkits/unity-web-game.md`. Which skill, part or entry to use for each job, and what we learned shipping Starved Games.
+- **Lightning every player sees the same:** `parts/unity-seeded-lightning/`.
+- **Graphics quality that settles by itself:** `parts/unity-quality-settler/`.
+- **Free sounds, characters and animals (CC0):** `toolkits/cc0-game-assets.md`.
+- **Hands and grips:** `skills/handcraft.md`. **Rivers and floods:** the solver in `skills/sierra-water.md`. Both are in Starved Games.
+- **Characters, clothing and rigs:** `toolkits/character-rigging.md`. **Weapons and recoil:** `studies/fps-weapons-workflow.md`.
+
 ## Games
 
+- **A whole small game from one prompt:** `library/coding/one-shot-game.md`. The worked example is `briefs/stormrunner/`, with its test run.
+- **Let the agent play and photograph its own browser game:** `parts/web-game-harness/`.
 - **Browser games:** start with the 3D worlds section above.
 - **Multiplayer browser games, with full source:** Too Close (`showcase/too-close/`, `studies/too-close.md`) and Spawnite's four example games (`projects/spawnite-examples.md`): survival, tycoon, car volleyball, farm. Their agent skills: `skills/spawnite-plugin.md`. Code is MIT-0, but the engine is closed and its public games go through Spawnite.
 - **Unreal:**
@@ -97,15 +111,21 @@ When `/track` saves something new, it also adds a line under the right heading a
 <!-- CATALOG:START -->
 ## Full catalog (generated)
 
+**Parts (tested code)**
+
+- [Quality settler for Unity](parts/unity-quality-settler/): Picking a graphics level the player's machine can hold, on the menu, without changing it mid-round
+- [Seeded lightning for Unity](parts/unity-seeded-lightning/): A lightning strike that looks the same for every player, with its flicker, light and delayed thunder
+- [Web game harness](parts/web-game-harness/): Building a browser game an agent can play and photograph by itself, at any second, the same way every time
+
 **Skills**
 
-- [Clay Graph (animation software with a built-in MCP)](skills/clay-graph.md): 
-- [C++ 3D Styles (Code to Video skill)](skills/cpp-3d-styles.md): 
-- [Handcraft (64 reusable hand animations)](skills/handcraft.md): 
+- [Clay Graph (animation software with a built-in MCP)](skills/clay-graph.md): Agent-made keyframe animation
+- [C++ 3D Styles (Code to Video skill)](skills/cpp-3d-styles.md): Films made in plain C++: 630 looks with recipes, and an agent workflow
+- [Handcraft (64 reusable hand animations)](skills/handcraft.md): 64 hand and grip animations, retargetable to your rig
 - [image-blaster](skills/image-blaster.md): turning one image into an explorable 3D world (Gaussian splat environment, movable 3D objects, sound effects) with a local React viewer
 - [Meng To's Skills](skills/mengto-skills.md): 3D scenes, procedural films, landing pages, browser games and illustration in three.js and HTML (285 skills, each a SKILL.md, many with a runnable demo and the prompt that made it)
-- [Physika (agent-friendly physics engine for Blender and USD)](skills/physika.md): 
-- [Sierra Water (real-time river and lake for three.js)](skills/sierra-water.md): 
+- [Physika (agent-friendly physics engine for Blender and USD)](skills/physika.md): Physics and destruction baked in Blender
+- [Sierra Water (real-time river and lake for three.js)](skills/sierra-water.md): Rivers, lakes, wakes and a flow solver
 - [Spawnite plugin (game-builder, model-builder, sprite-builder)](skills/spawnite-plugin.md): Building, testing and publishing multiplayer browser games on the Spawnite engine
 - [Unreal MCP (chongdashu)](skills/unreal-mcp.md): Letting an AI assistant drive the Unreal Engine editor (spawn actors, edit blueprints) through MCP
 - [world-taste](skills/world-taste.md): 3D worlds in three.js, react-three-fiber or WebGPU (scenes, browser games, dioramas, cinematic rides)
@@ -114,10 +134,12 @@ When `/track` saves something new, it also adds a line under the right heading a
 
 - [AI 3D game stack (agent + Blender + browser)](toolkits/ai-3d-game-stack.md): Games and worlds where an agent (Astra via Codex, or Claude) makes every asset in Blender and ships a fast browser game in three.js
 - [Blender character + VFX pipeline (Claude drives Blender)](toolkits/blender-character-vfx.md): One hero character taken from loose parts to a rigged, textured, game-ready model with cloak physics and smoke / fire / lightning, all set up by Claude in code
+- [Free game assets we have shipped (CC0)](toolkits/cc0-game-assets.md): Sound effects, music samples, characters, animals and motion clips that are free for commercial games
 - [Character modeling, rigging and clothing fit](toolkits/character-rigging.md): Rigged game characters for Unity and other engines: modeling, clothing that fits, animation, and AI 3D tools such as Meshy and Tripo
 - [Game engine building blocks](toolkits/game-engine-building-blocks.md): Adding AAA-style systems (physics, terrain, navigation, animation, effects) to a game with Claude Code or Codex
 - [Meng To's builds and repos](toolkits/mengto-builds.md): Studying finished three.js sites, walks and films, with the build prompts that made them (Kyoto walks, a moss landscape, a bookshelf, towers, a short film), plus ThreeUI components
 - [Nano Banana repos](toolkits/nano-banana-repos.md): Building with Google's Nano Banana image models (3D scenes from one image, moving characters, layered parallax, slides, image-generation skills and MCP servers for agents)
+- [Unity game toolkit (web and Windows)](toolkits/unity-web-game.md): Building or upgrading a Unity 6 game, especially one that runs in the browser with friends
 - [Unreal FPS game toolkit](toolkits/unreal-fps-game.md): Building a first-person shooter in Unreal Engine with Claude Code
 
 **Library prompts**
@@ -126,6 +148,7 @@ When `/track` saves something new, it also adds a line under the right heading a
 - [Goal + Critic Loop Build Brief](library/agents/goal-critic-loop.md): agents
 - [Open Request Wrapper](library/agents/open-request-wrapper.md): agents
 - [Code Reviewer](library/coding/code-reviewer.md): coding
+- [One-shot game brief](library/coding/one-shot-game.md): coding
 - [Code-Built Film Brief](library/image-video/code-film-brief.md): image-video
 - [Image Prompt Formula](library/image-video/image-prompt.md): image-video
 - [Video Shot Writer](library/image-video/video-shot-writer.md): image-video

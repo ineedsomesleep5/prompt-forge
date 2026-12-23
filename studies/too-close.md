@@ -5,6 +5,9 @@ author: David Zarinski / Spawnite (MIT-0)
 target: Claude Opus (version not stated)
 tags: [game, multiplayer, threejs, webgpu, volumetrics, performance, bots]
 added: 2026-12-23
+engine: three.js on Spawnite
+cost: medium; about 58 FPS on an RTX 2070 by the author
+tested: not run here
 ---
 
 # Study: Too Close

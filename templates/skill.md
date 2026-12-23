@@ -6,6 +6,9 @@ for: {{what kind of work it helps with}}
 works_with: {{Claude Code, Codex, Cursor...}}
 license: {{MIT | unknown | none stated}}
 install: {{the install command, or "see the repo README"}}
+engine: {{Unity | Unreal | three.js | WebGL2 | Blender | any}}
+cost: {{frame cost, or unknown}}
+tested: {{not run here | where, when and what ran}}
 added: {{YYYY-MM-DD}}
 ---
 

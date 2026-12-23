@@ -7,6 +7,8 @@ kind: game
 code: in repo (no license stated)
 prompt: https://github.com/kevintngo/starglade/blob/main/BRIEF.md
 added: 2026-12-11
+engine: WebGL2
+tested: not run here
 ---
 
 # Starglade

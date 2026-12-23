@@ -28,6 +28,10 @@ To keep a full copy of a smallish repo (videos included), link it as a submodule
 
 Use "Read with care" or "Notes" for anything unverified: unreleased code, prompts summarised after the fact, claims about tools you couldn't check, missing or restrictive licenses.
 
+Label every game, world or tool entry in its frontmatter, so agents can search it: `engine` (Unity, Unreal, three.js, WebGL2, Blender, any), `cost` (frame cost, or unknown) and `tested` (`not run here` unless we ran it; say where).
+
+Linking a repo under `references/` takes two things: the lines in `.gitmodules` **and** the link itself (`git submodule add`, or `git update-index --add --cacheinfo 160000,<commit>,references/<name>` to skip the download). With only the first, the folder is missing on GitHub.
+
 ## 4. Finish
 
 Add a line for it under the right heading in `INDEX.md` (add a heading if none fits). Run `python3 scripts/build_index.py`, commit, push, and reply with what was added where, plus your honest take in a few lines.

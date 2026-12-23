@@ -3,6 +3,9 @@ title: Unreal FPS game toolkit
 for: Building a first-person shooter in Unreal Engine with Claude Code
 source: https://x.com/0xKense1/status/2130676295730155525
 added: 2026-12-10
+engine: Unreal
+cost: varies
+tested: list only
 ---
 
 # Unreal FPS game toolkit

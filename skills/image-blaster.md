@@ -7,6 +7,9 @@ works_with: Claude Code (a whole Claude Code project: skills, agents, hooks, rul
 license: MIT
 install: git clone https://github.com/neilsonnn/image-blaster && cd image-blaster && claude   # then put an image in input/ and say "blast it and confirm each step with me"
 added: 2026-12-10
+engine: three.js
+cost: high; paid APIs
+tested: not run here
 ---
 
 # image-blaster

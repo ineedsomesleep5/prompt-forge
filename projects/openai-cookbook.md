@@ -2,7 +2,7 @@
 name: OpenAI Cookbook
 url: https://github.com/openai/openai-cookbook
 kind: course
-license: unknown
+license: MIT
 tags: [gpt, recipes, guides]
 added: 2026-12-09
 ---

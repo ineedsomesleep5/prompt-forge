@@ -5,6 +5,9 @@ author: Kevin Ngo (@kevin_t_ngo)
 target: claude (multi-agent build) + nano-banana-3
 tags: [game, pixel-art, nano-banana, multi-agent, audio, pipeline]
 added: 2026-12-11
+engine: WebGL2
+cost: unknown
+tested: not run here
 ---
 
 # Study: Starglade's brief and asset pipeline

@@ -5,6 +5,9 @@ author: Call Me Sensei (@juminoz)
 target: gpt (GPT-6.3 Astra, Ultra effort); lessons for claude too
 tags: [world, threejs, javascript, procedural, gpt-astra, steering, benchmark]
 added: 2026-12-12
+engine: three.js
+cost: unknown
+tested: not run here
 ---
 
 # Study: Hogwarts After Dark

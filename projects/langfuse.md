@@ -2,7 +2,7 @@
 name: Langfuse
 url: https://github.com/langfuse/langfuse
 kind: tool
-license: unknown
+license: MIT, except its ee/ folders (separate license)
 tags: [observability, prompt-management, tracing]
 added: 2026-12-09
 ---

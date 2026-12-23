@@ -5,6 +5,9 @@ author: Pietro Schirano (@skirano)
 target: gpt (Astra 6.3, persistence mode)
 tags: [game, racing, blender, gpt-astra, persistence, goal-prompt, long-run]
 added: 2026-12-11
+engine: any
+cost: none (guidance)
+tested: not run here
 ---
 
 # Study: a one-line goal prompt for GPT Astra in persistence mode

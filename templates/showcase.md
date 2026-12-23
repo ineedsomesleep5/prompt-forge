@@ -6,6 +6,8 @@ made_with: {{harness + model(s) + engine}}
 kind: {{film | game | interactive | site}}
 code: {{in repo (license) | not released}}
 prompt: {{URL of the published prompt, if it lives elsewhere; leave out if you add prompt.md}}
+engine: {{Unity | Unreal | three.js | WebGL2 | Blender | any}}
+tested: {{not run here | where, when and what ran}}
 added: {{YYYY-MM-DD}}
 ---
 

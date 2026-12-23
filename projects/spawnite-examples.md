@@ -5,6 +5,9 @@ kind: app
 license: MIT-0 (code); assets vary by catalog.json; engine is closed (Spawnite License 1.0)
 tags: [games, multiplayer, threejs, react, typescript, templates]
 added: 2026-12-23
+engine: Spawnite (three.js)
+cost: unknown
+tested: not run here
 ---
 
 # Spawnite examples and templates

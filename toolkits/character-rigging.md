@@ -3,6 +3,9 @@ title: Character modeling, rigging and clothing fit
 for: Rigged game characters for Unity and other engines: modeling, clothing that fits, animation, and AI 3D tools such as Meshy and Tripo
 source: Candidate list for starved-games, plus Kensei (@0xKense1) character-pipeline threads and Ryan Fitzpatrick's avatar post
 added: 2026-12-18
+engine: Unity, any engine
+cost: offline tool
+tested: list only
 ---
 
 # Character modeling, rigging and clothing fit

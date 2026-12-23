@@ -1,0 +1,32 @@
+<!doctype html><meta charset="utf-8"><title>Catch</title>
+<style>body{margin:0;background:#123;overflow:hidden}canvas{display:block;width:100vw;height:100vh}</style>
+<canvas width="960" height="540"></canvas>
+<script type="module">
+import { startGame } from './game-loop.js';
+// Smallest complete game: slide to catch falling lights. Three misses end it.
+const g = document.querySelector('canvas').getContext('2d');
+const keys = new Set();
+addEventListener('keydown', e => keys.add(e.key)); addEventListener('keyup', e => keys.delete(e.key));
+startGame({
+  create: rng => ({ x: 480, score: 0, misses: 0, drop: { x: 60 + rng() * 840, y: 0, hue: rng() * 360 } }),
+  step(s, input, dt, rng) {
+    if (s.misses >= 3) return;
+    s.x = Math.max(50, Math.min(910, s.x + input.move * 520 * dt));
+    s.drop.y += (220 + s.score * 12) * dt;
+    if (s.drop.y > 500) {
+      if (Math.abs(s.drop.x - s.x) < 60) s.score++; else s.misses++;
+      s.drop = { x: 60 + rng() * 840, y: 0, hue: rng() * 360 };
+    }
+  },
+  render(s) {
+    const sky = g.createLinearGradient(0, 0, 0, 540); sky.addColorStop(0, '#102040'); sky.addColorStop(1, '#406080');
+    g.fillStyle = sky; g.fillRect(0, 0, 960, 540);
+    g.fillStyle = `hsl(${s.drop.hue} 90% 65%)`; g.beginPath(); g.arc(s.drop.x, s.drop.y, 16, 0, 7); g.fill();
+    g.fillStyle = '#fff'; g.fillRect(s.x - 50, 505, 100, 14);
+    g.font = '24px sans-serif'; g.fillText(s.misses >= 3 ? `Over. Score ${s.score}` : `Score ${s.score}`, 20, 36);
+  },
+  readInput: () => ({ move: (keys.has('ArrowRight') ? 1 : 0) - (keys.has('ArrowLeft') ? 1 : 0) }),
+  autopilot: s => ({ move: Math.sign(Math.round((s.drop.x - s.x) / 10)) }),
+  summary: s => ({ phase: s.misses >= 3 ? 'over' : 'playing', score: s.score, misses: s.misses }),
+});
+</script>

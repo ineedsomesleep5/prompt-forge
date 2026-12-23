@@ -7,6 +7,9 @@ works_with: Codex, Claude Code, Cursor (plain Markdown SKILL.md files)
 license: MIT
 install: git submodule update --init references/mengto-skills   # or give the agent the SKILL.md link directly
 added: 2026-12-11
+engine: three.js
+cost: varies by skill
+tested: not run here
 ---
 
 # Meng To's Skills

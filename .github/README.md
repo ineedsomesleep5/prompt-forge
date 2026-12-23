@@ -8,6 +8,7 @@ Use it to:
 - **Forge** prompts: describe what you need and get a finished, tested-quality prompt back
 - **Improve** prompts: paste one and get a critique plus a stronger rewrite
 - **Study** prompts: break down great prompts other people wrote and save what we learn
+- **Upgrade** a game you already have: point an agent at it and pick from what the library offers
 - **Track** what's worth keeping: AI-made demos (the showcase), useful repos, skills and MCP servers, and toolkits of repos for a kind of build
 
 ## How to use it
@@ -22,11 +23,15 @@ You can also call a mode directly:
 | `/study <paste a prompt or link>` | Dissect someone else's prompt into a study note |
 | `/track <link>` | Add a demo, repo, skill or list of repos (works with X posts) |
 | `/kickoff <your project>` | Get a starter pack of skills, repos, demos and patterns from `INDEX.md`, then a ready-to-run brief |
+| `/upgrade-game <game folder>` | Run the game, find its weakest points, offer 3 to 5 upgrades, then build and prove the ones you pick |
 | `/log-run <brief + results>` | Record what a model built from one of our briefs |
 
 ## Layout
 
 ```
+parts/         Tested code to drop into a game, each with a check (index: parts/README.md)
+catalog.json   Every entry in one searchable file, with engine, license, cost and whether it's tested
+AGENTS.md      The short version of this page for Codex and other agents
 engine/        How we build prompts: the house style, the method, the quality rubric, reusable patterns
 briefs/        Ready-to-run agent briefs, each with its recorded runs (index: briefs/README.md)
 library/       Reusable prompts and templates, by category (index: library/README.md)
@@ -36,10 +41,10 @@ projects/      Single repos worth reading or borrowing from (index: projects/REA
 skills/        Skills, plugins and MCP servers Claude can load (index: skills/README.md)
 toolkits/      Curated sets of repos for one kind of build, licenses checked (index: toolkits/README.md)
 prompts/       Upstream Agent Demos briefs and every model's results (don't edit: synced from upstream)
-references/    Other repos we study, linked in as submodules (golden-line, sea-reel)
+references/    Other repos we study, linked in as submodules (list: references/README.md)
 templates/     Blank templates for every kind of entry
 scripts/       build_index.py regenerates every index
-.claude/skills Slash commands: kickoff, forge, improve, study, track, log-run
+.claude/skills Slash commands: kickoff, upgrade-game, forge, improve, study, track, log-run
 ```
 
 ## Rules of the house

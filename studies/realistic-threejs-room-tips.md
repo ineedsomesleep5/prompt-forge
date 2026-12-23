@@ -5,6 +5,9 @@ author: @maxt3chno
 target: any coding agent (made with GPT-6.3 Astra, High effort, 6 stages); applies to claude
 tags: [threejs, realism, lighting, lightmap-bake, textures, qa, sound, workflow]
 added: 2026-12-14
+engine: three.js
+cost: unknown
+tested: not run here
 ---
 
 # Study: five tips for photoreal three.js rooms

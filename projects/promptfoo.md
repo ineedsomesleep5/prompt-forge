@@ -2,7 +2,7 @@
 name: promptfoo
 url: https://github.com/promptfoo/promptfoo
 kind: eval
-license: unknown
+license: MIT
 tags: [testing, evals, red-teaming]
 added: 2026-12-09
 ---

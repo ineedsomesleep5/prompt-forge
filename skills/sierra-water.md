@@ -6,6 +6,12 @@ license: code MIT; original art CC BY 4.0; Poly Haven maps CC0 (keep CREDITS.md 
 target: any agent; three.js r180 + Vite, WebGL2
 tags: [water, river, lake, fluid, simulation, threejs, block, patch, gpt-astra]
 added: 2026-12-17
+engine: three.js; solver ports to any engine
+cost: high for the full scene, low for the solver idea
+tested: used in Starved Games (flow solver ported to C#)
+for: Rivers, lakes, wakes and a flow solver
+kind: library
+install: git submodule update --init references/sierra-water
 ---
 
 # Sierra Water: a river and lake you can drop into three.js

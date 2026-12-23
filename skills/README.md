@@ -4,13 +4,13 @@ Skills, plugins and MCP servers that Claude can load, worth knowing for building
 
 | Skill | Kind | For | License | Install |
 |---|---|---|---|---|
-| [C++ 3D Styles (Code to Video skill)](cpp-3d-styles.md) |  |  | none stated (no LICENSE file at b78f0a4). Read and learn from it; don't copy its code into public work without asking. |  |
-| [Clay Graph (animation software with a built-in MCP)](clay-graph.md) |  |  | proprietary. Free tier (free for commercial use); Pro is $349 once or $25/mo, and free during early access. Needs an account and an online check at least every 72 h. |  |
-| [Handcraft (64 reusable hand animations)](handcraft.md) |  |  | MIT (three.js notice in NOTICE) |  |
-| [Physika (agent-friendly physics engine for Blender and USD)](physika.md) |  |  | engine MIT or Apache-2.0 (your choice); Blender add-on GPL-3.0 |  |
-| [Sierra Water (real-time river and lake for three.js)](sierra-water.md) |  |  | code MIT; original art CC BY 4.0; Poly Haven maps CC0 (keep CREDITS.md and licenses/) |  |
+| [Handcraft (64 reusable hand animations)](handcraft.md) | library | 64 hand and grip animations, retargetable to your rig | MIT (three.js notice in NOTICE) | git submodule update --init references/handcraft |
+| [Physika (agent-friendly physics engine for Blender and USD)](physika.md) | library | Physics and destruction baked in Blender | engine MIT or Apache-2.0 (your choice); Blender add-on GPL-3.0 | git submodule update --init references/physika |
+| [Sierra Water (real-time river and lake for three.js)](sierra-water.md) | library | Rivers, lakes, wakes and a flow solver | code MIT; original art CC BY 4.0; Poly Haven maps CC0 (keep CREDITS.md and licenses/) | git submodule update --init references/sierra-water |
+| [Clay Graph (animation software with a built-in MCP)](clay-graph.md) | mcp-server | Agent-made keyframe animation | proprietary. Free tier (free for commercial use); Pro is $349 once or $25/mo, and free during early access. Needs an account and an online check at least every 72 h. |  |
 | [Unreal MCP (chongdashu)](unreal-mcp.md) | mcp-server | Letting an AI assistant drive the Unreal Engine editor (spawn actors, edit blueprints) through MCP | none stated | see the repo README |
 | [Spawnite plugin (game-builder, model-builder, sprite-builder)](spawnite-plugin.md) | plugin | Building, testing and publishing multiplayer browser games on the Spawnite engine | MIT-0 (plugin and skills); the MCP server it runs is under the Spawnite License 1.0 | claude plugin marketplace add spawnite/plugin && claude plugin install spawnite@spawnite |
+| [C++ 3D Styles (Code to Video skill)](cpp-3d-styles.md) | skill | Films made in plain C++: 630 looks with recipes, and an agent workflow | MIT (added since our first look; confirmed 2026-12-23 at 21d98c1) | git submodule update --init references/cpp-3d-styles |
 | [image-blaster](image-blaster.md) | skill | turning one image into an explorable 3D world (Gaussian splat environment, movable 3D objects, sound effects) with a local React viewer | MIT | git clone https://github.com/neilsonnn/image-blaster && cd image-blaster && claude   # then put an image in input/ and say "blast it and confirm each step with me" |
 | [Meng To's Skills](mengto-skills.md) | skill | 3D scenes, procedural films, landing pages, browser games and illustration in three.js and HTML (285 skills, each a SKILL.md, many with a runnable demo and the prompt that made it) | MIT | git submodule update --init references/mengto-skills   # or give the agent the SKILL.md link directly |
 | [world-taste](world-taste.md) | skill | 3D worlds in three.js, react-three-fiber or WebGPU (scenes, browser games, dioramas, cinematic rides) | MIT | `npx skills add StarKnightt/world-taste` |

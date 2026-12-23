@@ -2,7 +2,7 @@
 name: DSPy
 url: https://github.com/stanfordnlp/dspy
 kind: framework
-license: unknown
+license: MIT
 tags: [optimization, pipelines, python]
 added: 2026-12-09
 ---

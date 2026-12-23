@@ -3,6 +3,9 @@ title: Game engine building blocks
 for: Adding AAA-style systems (physics, terrain, navigation, animation, effects) to a game with Claude Code or Codex
 source: https://x.com/liyana_coder/status/2130342998986850728
 added: 2026-12-10
+engine: Godot, custom, three.js
+cost: varies
+tested: list only
 ---
 
 # Game engine building blocks

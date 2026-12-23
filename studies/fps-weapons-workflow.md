@@ -5,6 +5,9 @@ author: Leonis (@leozzz515)
 target: claude (Opus 5.5, Fable 5.2) with Unity URP
 tags: [game, fps, unity, vfx, procedural-modelling, sound, workflow, ideas]
 added: 2026-12-10
+engine: Unity
+cost: low
+tested: not run here
 ---
 
 # Study: FPS weapons, muzzle flash and sound with AI

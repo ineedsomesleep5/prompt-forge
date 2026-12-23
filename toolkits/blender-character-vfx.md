@@ -3,6 +3,9 @@ title: Blender character + VFX pipeline (Claude drives Blender)
 for: One hero character taken from loose parts to a rigged, textured, game-ready model with cloak physics and smoke / fire / lightning, all set up by Claude in code
 source: Kensei (@0xKense1) "iron sorcerer" post, https://x.com/0xKense1/status/2134300535754805653 (2026-12-19, 13 repos)
 added: 2026-12-20
+engine: Blender, any engine
+cost: offline tool
+tested: list only
 ---
 
 # Blender character + VFX pipeline (Claude drives Blender)

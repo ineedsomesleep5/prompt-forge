@@ -2,6 +2,9 @@
 title: {{Toolkit name}}
 for: {{the kind of build it supports}}
 source: {{where the list came from, or "ours"}}
+engine: {{Unity | Unreal | three.js | WebGL2 | Blender | any}}
+cost: {{frame cost, or unknown}}
+tested: {{not run here | where, when and what ran}}
 added: {{YYYY-MM-DD}}
 ---
 

@@ -3,6 +3,9 @@ title: Meng To's builds and repos
 for: Studying finished three.js sites, walks and films, with the build prompts that made them (Kyoto walks, a moss landscape, a bookshelf, towers, a short film), plus ThreeUI components
 source: https://github.com/MengTo?tab=repositories
 added: 2026-12-11
+engine: three.js
+cost: varies
+tested: list only
 ---
 
 # Meng To's builds and repos

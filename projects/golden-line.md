@@ -5,6 +5,9 @@ kind: app
 license: MIT
 tags: [three-js, webgpu, procedural, code-film, cinematic-cameras, claude-code]
 added: 2026-12-09
+engine: three.js
+cost: unknown
+tested: not run here
 ---
 
 # The Golden Line

@@ -9,7 +9,7 @@ added: 2026-12-11
 
 # Study: C++ 3D Styles and what Claude can take from Astra workflows
 
-Tracked in `skills/cpp-3d-styles.md`. The repo has no license, so it's quoted briefly and linked, not copied.
+Tracked in `skills/cpp-3d-styles.md`. The repo had no license when we studied it. It has since added MIT.
 
 ## How it's built
 

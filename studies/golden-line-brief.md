@@ -5,6 +5,9 @@ author: Prasenjit (StarKnightt)
 target: claude (Claude Code)
 tags: [short-brief, goal, critic-loop, three-js, cinematic-cameras]
 added: 2026-12-09
+engine: three.js
+cost: unknown
+tested: not run here
 ---
 
 # Study: The Golden Line build brief

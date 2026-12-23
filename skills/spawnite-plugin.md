@@ -7,6 +7,9 @@ works_with: Claude Code; Codex through its MCP server
 license: MIT-0 (plugin and skills); the MCP server it runs is under the Spawnite License 1.0
 install: claude plugin marketplace add spawnite/plugin && claude plugin install spawnite@spawnite
 added: 2026-12-23
+engine: Spawnite (three.js)
+cost: unknown
+tested: not run here
 ---
 
 # Spawnite plugin

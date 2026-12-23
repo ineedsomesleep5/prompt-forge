@@ -7,6 +7,9 @@ works_with: Claude Code, Codex, Cursor, Gemini CLI, OpenCode (any Agent Skills a
 license: MIT
 install: npx skills add StarKnightt/world-taste
 added: 2026-12-10
+engine: three.js
+cost: none (guidance)
+tested: not run here
 ---
 
 # world-taste

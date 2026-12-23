@@ -5,6 +5,9 @@ author: Kensei (@0xKense1)
 target: claude (Claude Code, Opus 5.5 builder, Fable 5.2 director, Unreal Engine 5.8)
 tags: [unreal, game, step-gated, numbers, subagents, workflow]
 added: 2026-12-10
+engine: Unreal
+cost: unknown
+tested: not run here
 ---
 
 # Study: Unreal Night Raid prompt and the "AI game studio" workflow

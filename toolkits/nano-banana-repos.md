@@ -3,6 +3,9 @@ title: Nano Banana repos
 for: Building with Google's Nano Banana image models (3D scenes from one image, moving characters, layered parallax, slides, image-generation skills and MCP servers for agents)
 source: https://x.com/anstapnever/status/2130772189129662635
 added: 2026-12-10
+engine: any
+cost: offline tool; paid APIs
+tested: list only
 ---
 
 # Nano Banana repos

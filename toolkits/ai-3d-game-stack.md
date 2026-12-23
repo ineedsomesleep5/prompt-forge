@@ -3,6 +3,9 @@ title: AI 3D game stack (agent + Blender + browser)
 for: Games and worlds where an agent (Astra via Codex, or Claude) makes every asset in Blender and ships a fast browser game in three.js
 source: https://x.com/gal1an0/status/2132191656073974269 and https://x.com/samgcoder/status/2131849805936898365
 added: 2026-12-14
+engine: three.js, Blender
+cost: varies
+tested: list only
 ---
 
 # AI 3D game stack

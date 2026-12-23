@@ -2,10 +2,16 @@
 name: C++ 3D Styles (Code to Video skill)
 source: https://github.com/petergpt/cpp-3d-styles
 author: Peter Gostev (@petergostev)
-license: none stated (no LICENSE file at b78f0a4). Read and learn from it; don't copy its code into public work without asking.
+license: MIT (added since our first look; confirmed 2026-12-23 at 21d98c1)
 target: written for GPT-6.3-Astra (Codex skill format); works as reference for Claude
 tags: [film, cpp, procedural, 3d, style-library, review, skill]
 added: 2026-12-11
+engine: film
+cost: offline tool
+tested: not run here
+install: git submodule update --init references/cpp-3d-styles
+for: Films made in plain C++: 630 looks with recipes, and an agent workflow
+kind: skill
 ---
 
 # C++ 3D Styles: 630 looks for films made in code

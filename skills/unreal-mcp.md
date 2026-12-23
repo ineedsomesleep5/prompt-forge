@@ -7,6 +7,9 @@ works_with: Claude Desktop, Cursor, Windsurf, other MCP clients
 license: none stated
 install: see the repo README
 added: 2026-12-10
+engine: Unreal
+cost: offline tool
+tested: not run here
 ---
 
 # Unreal MCP (chongdashu)

@@ -7,6 +7,8 @@ kind: world
 code: in repo (no license for its own code; three.js is MIT)
 prompt: not published (3,140 requests across 42 threads, heavily steered)
 added: 2026-12-12
+engine: three.js
+tested: not run here
 ---
 
 # Hogwarts After Dark

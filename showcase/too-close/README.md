@@ -6,6 +6,8 @@ made_with: Claude Opus (version not stated) + three.js (WebGPU/TSL) on the Spawn
 kind: game
 code: https://github.com/spawnite/arcade/tree/main/too-close (code MIT-0; engine closed; art and sounds vary)
 added: 2026-12-23
+engine: three.js on Spawnite
+tested: not run here
 ---
 
 # Too Close

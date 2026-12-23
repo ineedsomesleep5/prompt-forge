@@ -7,6 +7,8 @@ kind: interactive
 code: in repo (MIT)
 prompt: https://github.com/StarKnightt/golden-line/blob/master/PROMPT.md
 added: 2026-12-09
+engine: three.js
+tested: not run here
 ---
 
 # The Golden Line

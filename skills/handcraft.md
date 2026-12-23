@@ -6,6 +6,12 @@ license: MIT (three.js notice in NOTICE)
 target: any agent and engine (three.js/glTF, Blender 5.2, Unreal Engine 5.9)
 tags: [animation, hands, retarget, grips, interaction, threejs, blender, unreal, gpt-astra]
 added: 2026-12-17
+engine: Unity, Unreal, Blender, three.js
+cost: low
+tested: used in Starved Games (grip layer)
+for: 64 hand and grip animations, retargetable to your rig
+kind: library
+install: git submodule update --init references/handcraft
 ---
 
 # Handcraft: 64 hand animations you can retarget

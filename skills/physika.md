@@ -6,6 +6,12 @@ license: engine MIT or Apache-2.0 (your choice); Blender add-on GPL-3.0
 target: any coding agent (Claude Code, Codex, Cursor); Blender 4.5+; macOS, Linux, Windows
 tags: [physics, rigid-body, destruction, fracture, blender, usd, alembic, jolt, skill, gpt-astra]
 added: 2026-12-17
+engine: Blender, any engine (baked export)
+cost: offline tool
+tested: not run here
+for: Physics and destruction baked in Blender
+kind: library
+install: git submodule update --init references/physika
 ---
 
 # Physika: rigid-body physics and destruction an agent can bake

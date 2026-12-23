@@ -2,7 +2,7 @@
 name: Anthropic Skills
 url: https://github.com/anthropics/skills
 kind: prompt-library
-license: unknown
+license: mostly Apache-2.0 per its README; check the LICENSE.txt in each skill folder
 tags: [claude, skills, agents]
 added: 2026-12-09
 ---

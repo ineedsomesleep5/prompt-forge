@@ -6,6 +6,8 @@ made_with: Claude Opus 5.6 + hand-written WebGL2 / GLSL, no libraries; sound eff
 kind: interactive
 code: https://github.com/kevintngo/vfx-forge (MIT)
 added: 2026-12-23
+engine: WebGL2
+tested: not run here
 ---
 
 # VFX Forge

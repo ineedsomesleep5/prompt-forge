@@ -2,7 +2,7 @@
 name: Prompt Engineering Guide
 url: https://github.com/dair-ai/Prompt-Engineering-Guide
 kind: prompt-library
-license: unknown
+license: MIT
 tags: [guide, techniques, papers]
 added: 2026-12-09
 ---

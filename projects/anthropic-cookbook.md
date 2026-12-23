@@ -2,7 +2,7 @@
 name: Claude Cookbook
 url: https://github.com/anthropics/anthropic-cookbook
 kind: course
-license: unknown
+license: MIT
 tags: [claude, recipes, tool-use, rag]
 added: 2026-12-09
 ---

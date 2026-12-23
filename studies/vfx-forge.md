@@ -5,6 +5,9 @@ author: Kevin Ngo (MIT)
 target: Claude Opus 5.6
 tags: [vfx, webgl2, glsl, fluid, volumetrics, lightning, water, fire, unity]
 added: 2026-12-23
+engine: WebGL2
+cost: high; 8 to 13 ms a frame on an M5 Max by the author
+tested: not run here
 ---
 
 # Study: VFX Forge

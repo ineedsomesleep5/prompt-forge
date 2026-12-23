@@ -5,6 +5,9 @@ author: unknown (no name found in the files read)
 target: unknown (no prompt or model published)
 tags: [webgpu, game, realism, lighting, tooling, qa]
 added: 2026-12-21
+engine: WebGPU
+cost: unknown
+tested: not run here
 ---
 
 # Study: Low Sun
