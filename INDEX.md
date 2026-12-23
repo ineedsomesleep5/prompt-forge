@@ -28,6 +28,7 @@ The top half is sorted by hand. The **Full catalog** at the bottom is regenerate
 - **Making three.js look photoreal (5 tips):** `studies/realistic-threejs-room-tips.md`. Covers fixed-angle renders every pass, a baked lightmap with Embree, CC0 photo textures, a close-up QA walk, and optics plus 3D sound.
 - **Realistic WebGPU game, and the tools behind it:** Low Sun (author unknown, license unconfirmed). Baked light probes, capsule shade, a replay-and-picture tool and a leave-one-out cost test. See `studies/low-sun.md`.
 - **Tornado, storm sky and flying debris (three.js TSL, MIT-0 code):** Too Close. See `studies/too-close.md`. Copy: `references/spawnite-arcade`.
+- **Lightning, fire, explosions, smoke, water bursts, portals and shields (plain WebGL2 shaders, MIT):** VFX Forge, fifteen effects with full landscapes. See `showcase/vfx-forge/` and `studies/vfx-forge.md`. Copy: `references/vfx-forge`.
 - **Water (rivers, lakes, wakes, caustics):** Sierra Water. A drop-in three.js block plus a standalone river solver. Code is MIT, art CC BY. See `skills/sierra-water.md`. Copy: `references/sierra-water`.
 - **Systems:** `toolkits/game-engine-building-blocks.md`. For the browser, meshoptimizer; the rest are reference implementations.
 
@@ -146,6 +147,7 @@ When `/track` saves something new, it also adds a line under the right heading a
 - [Starglade build brief and Nano Banana 3 asset pipeline](studies/starglade.md): Kevin Ngo (@kevin_t_ngo)
 - [Too Close, a multiplayer tornado game (code study)](studies/too-close.md): David Zarinski / Spawnite (MIT-0)
 - [Unreal Night Raid prompt and the "AI game studio" workflow](studies/unreal-night-raid.md): Kensei (@0xKense1)
+- [VFX Forge, fifteen shader effects (code study)](studies/vfx-forge.md): Kevin Ngo (MIT)
 
 **Projects**
 
@@ -172,4 +174,5 @@ When `/track` saves something new, it also adds a line under the right heading a
 - [Starglade](showcase/starglade/): game
 - [Too Close](showcase/too-close/): game
 - [Unreal Night Raid (special forces mission)](showcase/unreal-night-raid/): game
+- [VFX Forge](showcase/vfx-forge/): interactive
 <!-- CATALOG:END -->

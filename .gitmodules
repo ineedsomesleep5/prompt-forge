@@ -25,3 +25,6 @@
 [submodule "references/spawnite-plugin"]
 	path = references/spawnite-plugin
 	url = https://github.com/spawnite/plugin
+[submodule "references/vfx-forge"]
+	path = references/vfx-forge
+	url = https://github.com/kevintngo/vfx-forge

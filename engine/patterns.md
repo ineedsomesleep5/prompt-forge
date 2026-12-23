@@ -280,3 +280,13 @@ For a model that runs for hours on its own (e.g. GPT Astra in persistence mode),
 - **Cheap volume, sharp skin.** Ray-march at about a third of the screen's size, hide it with jitter and history, then add fine detail at full size.
 - **Size the event first.** Call each event small, medium or heavy, then scale shake, particles and sound. If everything is heavy, nothing is. (Spawnite's `feel.md`)
 - **Three tries, then ask.** After three attempts that get no closer, stop and show the user the shots and the options.
+
+## Patterns from VFX Forge (`studies/vfx-forge.md`)
+
+- **Any second, same picture.** Fixed time steps, seeded randomness, and a draw function that never advances the simulation. Then one moment can be rendered before and after a change.
+- **Contact sheet over single still.** Judge an effect on four or more moments in one image, because the timing is half the effect.
+- **Flicker from a table.** Write flash brightness by hand, frame by frame, and drive the bolt, clouds, rain and lights from the same numbers.
+- **Glow follows thickness.** In fire and smoke, scale emitted light by opacity, or it turns invisible or white.
+- **Hide the box.** Fade a simulated volume, and its ground shadow, before the edge of its grid. Check from a second camera angle.
+- **Replay a little history.** For foam or trails on top of clock-driven motion, re-run the last few seconds after a jump instead of saving or syncing it.
+- **Write the guide for the next effect.** One API page, one good example named as the place to start, and the mistakes already made.
