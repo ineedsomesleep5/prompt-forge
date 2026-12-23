@@ -2,6 +2,17 @@
 
 A library for building and improving games, worlds and films with AI: tested code, skills, studies and briefs. This page is for agents that don't read `CLAUDE.md`, such as GPT Astra in Codex. If you were sent here from a game, **treat this repo as read-only.**
 
+## Get a light copy
+
+The full repo is over 11 GB, nearly all of it videos in `prompts/`. This takes only the rest, in Git Bash or any Unix shell:
+
+```bash
+git clone --filter=blob:none --no-checkout --depth 1 https://github.com/ineedsomesleep5/prompt-forge
+cd prompt-forge
+git sparse-checkout set --no-cone '/*' '!/prompts/'
+git checkout main
+```
+
 ## Find what you need
 
 1. **`catalog.json`** lists every entry with its engine, license, cost and whether we have tested it. Search it first.

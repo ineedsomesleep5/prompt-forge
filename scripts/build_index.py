@@ -225,6 +225,8 @@ def check() -> list:
             if p.startswith("references/"):
                 if "/".join(p.split("/")[:2]) in linked or p == "references/README.md":
                     continue
+            elif p.startswith("prompts/") and not (ROOT / "prompts").exists():
+                continue  # a light copy without the videos, see AGENTS.md
             elif (ROOT / p).exists():
                 continue
             problems.append(f"{doc.relative_to(ROOT).as_posix()} points to {p}, which doesn't exist")

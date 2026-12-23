@@ -1,0 +1,3 @@
+# Keep line endings the same everywhere, so files that are compared byte for byte still match on Windows.
+parts/** text=auto eol=lf
+briefs/stormrunner/** text=auto eol=lf

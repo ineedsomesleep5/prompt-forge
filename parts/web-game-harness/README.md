@@ -5,7 +5,7 @@ for: Building a browser game an agent can play and photograph by itself, at any 
 engine: any browser game (canvas, three.js, WebGL2, WebGPU)
 license: MIT (our own)
 cost: none
-tested: 3 test groups pass in Edge on Windows, 2026-12-23
+tested: 3 test groups pass in Chrome on Windows, 2026-12-23; used for the whole Stormrunner test run
 tags: [testing, autopilot, screenshots, contact-sheet, threejs, browser, game-loop]
 added: 2026-12-23
 ---

@@ -47,6 +47,8 @@ scripts/       build_index.py regenerates every index
 .claude/skills Slash commands: kickoff, upgrade-game, forge, improve, study, track, log-run
 ```
 
+**Copying this repo?** The full one is over 11 GB of mostly video. `AGENTS.md` has a short command for a light copy.
+
 ## Rules of the house
 
 1. Write in the house style (`engine/house-style.md`).

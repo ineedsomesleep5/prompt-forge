@@ -47,7 +47,7 @@
   "for": "Building a browser game an agent can play and photograph by itself, at any second, the same way every time",
   "engine": "any browser game (canvas, three.js, WebGL2, WebGPU)",
   "cost": "none",
-  "tested": "3 test groups pass in Edge on Windows, 2026-12-23",
+  "tested": "3 test groups pass in Chrome on Windows, 2026-12-23; used for the whole Stormrunner test run",
   "license": "MIT (our own)",
   "tags": [
    "testing",
@@ -1183,7 +1183,7 @@
   "for": "unknown",
   "engine": "unknown",
   "cost": "unknown",
-  "tested": "0 recorded runs",
+  "tested": "1 recorded runs",
   "license": "unknown",
   "tags": [],
   "source": "",

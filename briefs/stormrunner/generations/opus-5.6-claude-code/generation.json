@@ -1,0 +1,12 @@
+{
+  "label": "Opus 5.6 (Claude Code)",
+  "date": "2026-12-23",
+  "harness": "Claude Code, as a subagent",
+  "model": "claude-opus-5-6",
+  "reasoning_effort": "unknown",
+  "build_time_minutes": 28,
+  "follow_up_messages": 0,
+  "gpu": "RTX 2070 SUPER",
+  "renderer": "three.js 0.188.0, WebGL 2",
+  "notes": "Used the first version of the brief. The brief was improved afterwards and hasn't been rerun. A few test tools were removed from this copy, and one test path was changed to a relative one."
+}
