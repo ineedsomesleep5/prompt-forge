@@ -5,6 +5,7 @@ Open-source projects and builds worth referencing. Use `/track` to add one.
 | Project | Kind | Link | License | Tags |
 |---|---|---|---|---|
 | [Sea Reel](sea-reel.md) | app | [repo](https://github.com/JimGHTB12/sea-reel) | none stated | code-film, cuda, fluid-simulation, path-tracing, synthesized-audio, opus, proof |
+| [Spawnite examples and templates](spawnite-examples.md) | app | [repo](https://github.com/spawnite/examples) | MIT-0 (code); assets vary by catalog.json; engine is closed (Spawnite License 1.0) | games, multiplayer, threejs, react, typescript, templates |
 | [The Golden Line](golden-line.md) | app | [repo](https://github.com/StarKnightt/golden-line) | MIT | three-js, webgpu, procedural, code-film, cinematic-cameras, claude-code |
 | [Anthropic Prompt Engineering Interactive Tutorial](anthropic-prompt-tutorial.md) | course | [repo](https://github.com/anthropics/prompt-eng-interactive-tutorial) | unknown | claude, tutorial, fundamentals |
 | [Claude Cookbook](anthropic-cookbook.md) | course | [repo](https://github.com/anthropics/anthropic-cookbook) | unknown | claude, recipes, tool-use, rag |

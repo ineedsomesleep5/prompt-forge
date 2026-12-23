@@ -269,3 +269,14 @@ For a model that runs for hours on its own (e.g. GPT Astra in persistence mode),
 - **Ten finished seconds.** Take one short stretch, under one light, to final quality before widening the world.
 - **Place as data.** Everything that belongs to one level sits in one file with each field explained. The engine knows no level by name.
 - **Comment the flaw.** Record what looked wrong next to the code that fixed it, so the next agent doesn't undo it.
+
+## Patterns from Too Close (`studies/too-close.md`)
+
+- **Seed and clock, not sync.** Make a shared hazard a pure function of the round's seed and time. Every player computes the same storm and nothing is sent.
+- **Audition the seed.** Generate many random layouts and keep the first that hits the required beats, so random rounds still have set pieces.
+- **Bots hold seats.** Start with one player, fill with bots, let people replace them, and stop late joins near the end.
+- **Margin plus hold.** Whoever holds a contested title keeps it unless beaten by a clear margin, with a larger one for the first second.
+- **Measure, then settle.** Choose graphics quality from GPU time on the start screen, never from the device's name and never mid-round.
+- **Cheap volume, sharp skin.** Ray-march at about a third of the screen's size, hide it with jitter and history, then add fine detail at full size.
+- **Size the event first.** Call each event small, medium or heavy, then scale shake, particles and sound. If everything is heavy, nothing is. (Spawnite's `feel.md`)
+- **Three tries, then ask.** After three attempts that get no closer, stop and show the user the shots and the options.

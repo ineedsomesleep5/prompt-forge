@@ -19,3 +19,9 @@
 [submodule "references/physika"]
 	path = references/physika
 	url = https://github.com/voyager-so/physika
+[submodule "references/spawnite-arcade"]
+	path = references/spawnite-arcade
+	url = https://github.com/spawnite/arcade
+[submodule "references/spawnite-plugin"]
+	path = references/spawnite-plugin
+	url = https://github.com/spawnite/plugin

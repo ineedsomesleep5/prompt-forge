@@ -14,6 +14,8 @@ The files aren't copied into this repo, so it stays small and fast to clone.
 | `handcraft/` | [kevintngo/handcraft](https://github.com/kevintngo/handcraft) | 64 retargetable hand animations with an interaction rig, for glTF, Blender and Unreal (MIT). Our guide: `skills/handcraft.md` |
 | `sierra-water/` | [rehan/sierra-water](https://patch.gg/rehan/sierra-water) | Real-time river and lake for three.js: river solver, wakes, caustics (code MIT, art CC BY 4.0). Our guide: `skills/sierra-water.md` |
 | `physika/` | [voyager-so/physika](https://github.com/voyager-so/physika) | Jolt-based physics and destruction for Blender, Python and USD, with an agent skill (engine MIT/Apache-2.0; add-on GPL-3.0). Our guide: `skills/physika.md` |
+| `spawnite-arcade/` | [spawnite/arcade](https://github.com/spawnite/arcade) | Too Close, a multiplayer tornado-chasing game in three.js (code MIT-0; some assets only for Spawnite games; engine closed). About 14 MB. Our study: `studies/too-close.md` |
+| `spawnite-plugin/` | [spawnite/plugin](https://github.com/spawnite/plugin) | Spawnite's agent skills for building games, models and sprites (MIT-0). Our guide: `skills/spawnite-plugin.md` |
 
 ## Downloading them locally
 

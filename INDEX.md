@@ -27,12 +27,14 @@ The top half is sorted by hand. The **Full catalog** at the bottom is regenerate
 - **Procedural trees, plants and rocks for any engine:** TreeGen Studio (MIT). See `toolkits/ai-3d-game-stack.md`.
 - **Making three.js look photoreal (5 tips):** `studies/realistic-threejs-room-tips.md`. Covers fixed-angle renders every pass, a baked lightmap with Embree, CC0 photo textures, a close-up QA walk, and optics plus 3D sound.
 - **Realistic WebGPU game, and the tools behind it:** Low Sun (author unknown, license unconfirmed). Baked light probes, capsule shade, a replay-and-picture tool and a leave-one-out cost test. See `studies/low-sun.md`.
+- **Tornado, storm sky and flying debris (three.js TSL, MIT-0 code):** Too Close. See `studies/too-close.md`. Copy: `references/spawnite-arcade`.
 - **Water (rivers, lakes, wakes, caustics):** Sierra Water. A drop-in three.js block plus a standalone river solver. Code is MIT, art CC BY. See `skills/sierra-water.md`. Copy: `references/sierra-water`.
 - **Systems:** `toolkits/game-engine-building-blocks.md`. For the browser, meshoptimizer; the rest are reference implementations.
 
 ## Games
 
 - **Browser games:** start with the 3D worlds section above.
+- **Multiplayer browser games, with full source:** Too Close (`showcase/too-close/`, `studies/too-close.md`) and Spawnite's four example games (`projects/spawnite-examples.md`): survival, tycoon, car volleyball, farm. Their agent skills: `skills/spawnite-plugin.md`. Code is MIT-0, but the engine is closed and its public games go through Spawnite.
 - **Unreal:**
   - `toolkits/unreal-fps-game.md`
   - `skills/unreal-mcp.md`
@@ -103,6 +105,7 @@ When `/track` saves something new, it also adds a line under the right heading a
 - [Meng To's Skills](skills/mengto-skills.md): 3D scenes, procedural films, landing pages, browser games and illustration in three.js and HTML (285 skills, each a SKILL.md, many with a runnable demo and the prompt that made it)
 - [Physika (agent-friendly physics engine for Blender and USD)](skills/physika.md): 
 - [Sierra Water (real-time river and lake for three.js)](skills/sierra-water.md): 
+- [Spawnite plugin (game-builder, model-builder, sprite-builder)](skills/spawnite-plugin.md): Building, testing and publishing multiplayer browser games on the Spawnite engine
 - [Unreal MCP (chongdashu)](skills/unreal-mcp.md): Letting an AI assistant drive the Unreal Engine editor (spawn actors, edit blueprints) through MCP
 - [world-taste](skills/world-taste.md): 3D worlds in three.js, react-three-fiber or WebGPU (scenes, browser games, dioramas, cinematic rides)
 
@@ -141,6 +144,7 @@ When `/track` saves something new, it also adds a line under the right heading a
 - [Five workflow tips for photoreal three.js rooms (no 3D assets)](studies/realistic-threejs-room-tips.md): @maxt3chno
 - [Sea Reel (agent's film pitch and proof folder)](studies/sea-reel.md): JimGHTB12 (run), Opus 5.5 (notes)
 - [Starglade build brief and Nano Banana 3 asset pipeline](studies/starglade.md): Kevin Ngo (@kevin_t_ngo)
+- [Too Close, a multiplayer tornado game (code study)](studies/too-close.md): David Zarinski / Spawnite (MIT-0)
 - [Unreal Night Raid prompt and the "AI game studio" workflow](studies/unreal-night-raid.md): Kensei (@0xKense1)
 
 **Projects**
@@ -157,6 +161,7 @@ When `/track` saves something new, it also adds a line under the right heading a
 - [Prompt Engineering Guide](projects/prompt-engineering-guide.md): prompt-library
 - [promptfoo](projects/promptfoo.md): eval
 - [Sea Reel](projects/sea-reel.md): app
+- [Spawnite examples and templates](projects/spawnite-examples.md): app
 - [System Prompts and Models of AI Tools](projects/system-prompts-collection.md): prompt-library
 
 **Showcase**
@@ -165,5 +170,6 @@ When `/track` saves something new, it also adds a line under the right heading a
 - [Hogwarts After Dark](showcase/hogwarts-after-dark/): world
 - [Sea Reel (humpback breaching a breaking wave)](showcase/sea-reel/): film
 - [Starglade](showcase/starglade/): game
+- [Too Close](showcase/too-close/): game
 - [Unreal Night Raid (special forces mission)](showcase/unreal-night-raid/): game
 <!-- CATALOG:END -->

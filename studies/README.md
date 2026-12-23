@@ -4,6 +4,7 @@ Breakdowns of prompts other people wrote, and what we learned. Use `/study` to a
 
 | Study | Author | Target | Source | Added |
 |---|---|---|---|---|
+| [Too Close, a multiplayer tornado game (code study)](too-close.md) | David Zarinski / Spawnite (MIT-0) | Claude Opus (version not stated) | [link](https://github.com/spawnite/arcade/tree/main/too-close) | 2026-12-23 |
 | [Low Sun (downhill longboard game, raw WebGPU)](low-sun.md) | unknown (no name found in the files read) | unknown (no prompt or model published) | Claude artifact "Low Sun", read from a private copy; original link unknown | 2026-12-21 |
 | [Five workflow tips for photoreal three.js rooms (no 3D assets)](realistic-threejs-room-tips.md) | @maxt3chno | any coding agent (made with GPT-6.3 Astra, High effort, 6 stages); applies to claude | [link](https://x.com/maxt3chno/status/2132245939792605261) | 2026-12-14 |
 | [Hogwarts After Dark - how GPT Astra built a whole three.js world](hogwarts-after-dark.md) | Call Me Sensei (@juminoz) | gpt (GPT-6.3 Astra, Ultra effort); lessons for claude too | [link](https://www.callmesensei.app/experiments/hogwarts-after-dark) | 2026-12-12 |
