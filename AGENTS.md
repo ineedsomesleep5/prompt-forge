@@ -4,12 +4,12 @@ A library for building and improving games, worlds and films with AI: tested cod
 
 ## Get a light copy
 
-The full repo is over 11 GB, nearly all of it videos in `prompts/`. This takes only the rest, in Git Bash or any Unix shell:
+The full repo is over 11 GB, nearly all of it videos in `prompts/`. This takes everything else, about 11 MB:
 
 ```bash
 git clone --filter=blob:none --no-checkout --depth 1 https://github.com/ineedsomesleep5/prompt-forge
 cd prompt-forge
-git sparse-checkout set --no-cone '/*' '!/prompts/'
+git sparse-checkout set .claude .github briefs engine library parts projects references scripts showcase skills studies templates toolkits
 git checkout main
 ```
 
