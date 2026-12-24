@@ -4,6 +4,7 @@ Impressive builds made with AI agents, from outside Agent Demos (those are in `p
 
 | Demo | Kind | By | Made with | Prompt | Code |
 |---|---|---|---|---|---|
+| [Backyard POV](backyard-pov/) | film | Rez (@RezAIT00), shared by Mirza (@b1rkh0ff) | Claude Code + 20 Opus 5.6 agents (xhigh) and one orchestrating agent, Blender 5.2 Cycles, Python | [yes](https://github.com/RezAIT00/agent-demos/blob/main/prompts/backyard-pov/prompt.md) | https://github.com/RezAIT00/agent-demos/tree/main/prompts/backyard-pov (no license stated) |
 | [The Golden Line (endless train ride)](golden-line/) | interactive | Prasenjit (StarKnightt) | Claude Code + Sonnet (next), with the world-taste skill | [yes](https://github.com/StarKnightt/golden-line/blob/master/PROMPT.md) | in repo (MIT) |
 | [Hogwarts After Dark](hogwarts-after-dark/) | world | Call Me Sensei / Hyperbond Studio (@juminoz, co-founder) | GPT-6.3 Astra (Ultra effort). three.js r187, WebGL2, Web Audio, plain JavaScript, Vite | not published | in repo (no license for its own code; three.js is MIT) |
 | [Sea Reel (humpback breaching a breaking wave)](sea-reel/) | film | JimGHTB12 | Claude Code + Opus 5.5 (xhigh), one 6 h 20 min run, no follow-ups | not published | in repo (no license) |

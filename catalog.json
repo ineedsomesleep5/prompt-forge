@@ -398,6 +398,30 @@
  },
  {
   "type": "study",
+  "name": "Backyard POV, a photoreal Blender film by 20 agents (prompt and code study)",
+  "path": "studies/backyard-pov.md",
+  "for": "unknown",
+  "engine": "Blender",
+  "cost": "offline; about 9 s a frame on an RTX 3090 by the author",
+  "tested": "not run here",
+  "license": "unknown",
+  "tags": [
+   "blender",
+   "photoreal",
+   "agent-team",
+   "grass",
+   "trees",
+   "wind",
+   "exposure",
+   "first-person",
+   "film",
+   "unity"
+  ],
+  "source": "https://github.com/RezAIT00/agent-demos/tree/main/prompts/backyard-pov",
+  "added": "2026-12-23"
+ },
+ {
+  "type": "study",
   "name": "C++ 3D Styles - style atlas, film workflow and independent review",
   "path": "studies/cpp-3d-styles.md",
   "for": "unknown",
@@ -1071,6 +1095,19 @@
   ],
   "source": "",
   "added": "2026-12-09"
+ },
+ {
+  "type": "showcase",
+  "name": "Backyard POV",
+  "path": "showcase/backyard-pov",
+  "for": "unknown",
+  "engine": "Blender",
+  "cost": "unknown",
+  "tested": "not run here; we watched sampled frames of the video",
+  "license": "https://github.com/RezAIT00/agent-demos/tree/main/prompts/backyard-pov (no license stated)",
+  "tags": [],
+  "source": "https://x.com/RezAIT00/status/2135379666839933154",
+  "added": "2026-12-23"
  },
  {
   "type": "showcase",

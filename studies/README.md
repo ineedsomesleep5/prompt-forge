@@ -4,6 +4,7 @@ Breakdowns of prompts other people wrote, and what we learned. Use `/study` to a
 
 | Study | Author | Target | Source | Added |
 |---|---|---|---|---|
+| [Backyard POV, a photoreal Blender film by 20 agents (prompt and code study)](backyard-pov.md) | Rez (RezAIT00), no license stated | claude (Claude Code, 20 Opus 5.6 agents, xhigh) | [link](https://github.com/RezAIT00/agent-demos/tree/main/prompts/backyard-pov) | 2026-12-23 |
 | [Too Close, a multiplayer tornado game (code study)](too-close.md) | David Zarinski / Spawnite (MIT-0) | Claude Opus (version not stated) | [link](https://github.com/spawnite/arcade/tree/main/too-close) | 2026-12-23 |
 | [VFX Forge, fifteen shader effects (code study)](vfx-forge.md) | Kevin Ngo (MIT) | Claude Opus 5.6 | [link](https://github.com/kevintngo/vfx-forge) | 2026-12-23 |
 | [Low Sun (downhill longboard game, raw WebGPU)](low-sun.md) | unknown (no name found in the files read) | unknown (no prompt or model published) | Claude artifact "Low Sun", read from a private copy; original link unknown | 2026-12-21 |

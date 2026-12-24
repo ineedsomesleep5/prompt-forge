@@ -47,6 +47,7 @@ These are Unity's and the Blender skills. On this PC they are installed for both
 | Weapons, recoil, muzzle flash | `studies/fps-weapons-workflow.md` | not tried |
 | Characters, clothing and rigs | `toolkits/character-rigging.md` | not tried as a whole |
 | Shared storms, bots that hold seats, stable leaders | `studies/too-close.md` | ideas only |
+| Ground, grass, wind and light that look natural | `studies/backyard-pov.md` | ideas only; no license, so write our own |
 | Fire, explosion and portal looks | `studies/vfx-forge.md` | ideas only; far too heavy to port whole |
 
 Browser code (three.js, GLSL) never drops into Unity. Take the idea, rewrite it in C# or HLSL, and keep the credit.

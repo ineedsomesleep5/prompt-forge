@@ -27,6 +27,7 @@ The top half is sorted by hand. The **Full catalog** at the bottom is regenerate
 - **Turning an image into a splat on your own computer:** brief `briefs/image-to-splat-garden/`.
 - **Meng To's skills:** `skills/mengto-skills.md`. Code: `references/mengto-skills`. For example: 3D Sky Background, Scroll 3D Scene Tour, 3D Floorplan Intro, Light Shallow-Focus Groves.
 - **What AI can make with three.js and plain JavaScript (benchmark):** Hogwarts After Dark. It's a whole castle, village, crowds and score in code, with no assets. Built by GPT Astra in 2 h 22 m. See `showcase/hogwarts-after-dark/` and `studies/hogwarts-after-dark.md`. Fan IP: study the methods only.
+- **Natural-looking grass, trees and wind (rules that fit any engine):** what makes a lawn look real, one wind for everything, and eyes adapting to light. See `studies/backyard-pov.md`.
 - **Procedural trees, plants and rocks for any engine:** TreeGen Studio (MIT). See `toolkits/ai-3d-game-stack.md`.
 - **Making three.js look photoreal (5 tips):** `studies/realistic-threejs-room-tips.md`. Covers fixed-angle renders every pass, a baked lightmap with Embree, CC0 photo textures, a close-up QA walk, and optics plus 3D sound.
 - **Realistic WebGPU game, and the tools behind it:** Low Sun (author unknown, license unconfirmed). Baked light probes, capsule shade, a replay-and-picture tool and a leave-one-out cost test. See `studies/low-sun.md`.
@@ -75,6 +76,7 @@ The top half is sorted by hand. The **Full catalog** at the bottom is regenerate
 ## Films and motion made in code
 
 - **Demo to copy:** `showcase/sea-reel/`. Study: `studies/sea-reel.md`. Code: `references/sea-reel`.
+- **Photoreal film in Blender, by a team of agents:** Backyard POV. One minute through a man's eyes, by 20 Opus 5.6 agents, with the prompt, all 20 briefs and the code. No license stated: learn from it, don't copy. See `showcase/backyard-pov/` and `studies/backyard-pov.md`.
 - **Meng To's "What the Hand Remembers":** 8 procedural-film skills (direction, camera, transitions, hands, realism). See `skills/mengto-skills.md`.
 - **Prompts:** `library/image-video/code-film-brief.md` and `library/image-video/video-shot-writer.md`.
 - **Patterns:** "Pitch in physical events", "Beat order that can't be shuffled", "Proof for skeptics".
@@ -102,6 +104,7 @@ The top half is sorted by hand. The **Full catalog** at the bottom is regenerate
   - `library/coding/code-reviewer.md`
 - **Research:** `library/research/research-brief.md`.
 - **Improving a prompt:** `library/meta/prompt-improver.md`, or `/improve`.
+- **Running a team of agents on one build:** contract, one brief each, one published file each, a checker and a critic. See `studies/backyard-pov.md`; the prompts are in `prompts/backyard-pov/`.
 - **Learning and evals:** `projects/`. For example promptfoo, DSPy, Langfuse, and Anthropic's tutorial and cookbook.
 
 ## Keeping this up to date
@@ -160,6 +163,7 @@ When `/track` saves something new, it also adds a line under the right heading a
 
 - [The Clockmaker (and the Agent Demos brief style)](studies/agent-demos-the-clockmaker.md): RezAIT00
 - [One-line goal prompt for GPT Astra 6.3 in persistence mode](studies/astra-persistence-goal-prompt.md): Pietro Schirano (@skirano)
+- [Backyard POV, a photoreal Blender film by 20 agents (prompt and code study)](studies/backyard-pov.md): Rez (RezAIT00), no license stated
 - [C++ 3D Styles - style atlas, film workflow and independent review](studies/cpp-3d-styles.md): Peter Gostev (@petergostev)
 - [How to build FPS weapons, muzzle flash and sound with AI (workflow notes)](studies/fps-weapons-workflow.md): Leonis (@leozzz515)
 - [The Golden Line build brief](studies/golden-line-brief.md): Prasenjit (StarKnightt)
@@ -191,6 +195,7 @@ When `/track` saves something new, it also adds a line under the right heading a
 
 **Showcase**
 
+- [Backyard POV](showcase/backyard-pov/): film
 - [The Golden Line (endless train ride)](showcase/golden-line/): interactive
 - [Hogwarts After Dark](showcase/hogwarts-after-dark/): world
 - [Sea Reel (humpback breaching a breaking wave)](showcase/sea-reel/): film

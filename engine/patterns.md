@@ -290,3 +290,14 @@ For a model that runs for hours on its own (e.g. GPT Astra in persistence mode),
 - **Hide the box.** Fade a simulated volume, and its ground shadow, before the edge of its grid. Check from a second camera angle.
 - **Replay a little history.** For foam or trails on top of clock-driven motion, re-run the last few seconds after a jump instead of saving or syncing it.
 - **Write the guide for the next effect.** One API page, one good example named as the place to start, and the mistakes already made.
+
+## Patterns from Backyard POV (`studies/backyard-pov.md`)
+
+- **Name the giveaways.** List what makes this kind of work look fake. After every render, the agent writes down the three worst and fixes those.
+- **Grey boxes until published.** Each agent publishes one file, and a shared assembler fills the gaps with boxes. The whole thing can be judged at any time.
+- **Shared facts are code.** Put the layout, ground height, wind and event times in files everyone imports, never in numbers they retype.
+- **A hard rule gets a script.** Turn "never show X" into a check over every frame that passes or fails.
+- **The critic builds nothing.** It gathers references first, scores each area, and sends at most five ranked notes with a picture and a fix.
+- **Spend detail by screen time.** Measure how long and how close each thing is seen before modelling it.
+- **One wind.** Everything that moves, and the sound, reads one function of time and place. Change how far things sway, never how fast.
+- **Expose for the place, not the glance.** Automatic brightness should follow where the player is, with a quick part, a slow part and a cap.
