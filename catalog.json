@@ -332,6 +332,19 @@
  },
  {
   "type": "toolkit",
+  "name": "Prasenjit's open worlds and games",
+  "path": "toolkits/prasenjit-builds.md",
+  "for": "Finished three.js worlds with the exact prompts that made them (wave, sword fight with a mountain, jungle, Miami drive, steampunk city, sea in a bottle, cycling), most of them MIT",
+  "engine": "three.js",
+  "cost": "varies",
+  "tested": "Wave Ride only",
+  "license": "mostly MIT, three with none stated",
+  "tags": [],
+  "source": "https://github.com/StarKnightt?tab=repositories",
+  "added": "2026-12-23"
+ },
+ {
+  "type": "toolkit",
   "name": "Unity game toolkit (web and Windows)",
   "path": "toolkits/unity-web-game.md",
   "for": "Building or upgrading a Unity 6 game, especially one that runs in the browser with friends",
@@ -645,6 +658,32 @@
    "unity"
   ],
   "source": "https://github.com/kevintngo/vfx-forge",
+  "added": "2026-12-23"
+ },
+ {
+  "type": "study",
+  "name": "Wave Ride, a breaking wave made in code (prompt and code study)",
+  "path": "studies/wave-ride.md",
+  "for": "unknown",
+  "engine": "three.js",
+  "cost": "about 15 ms a frame at 1080p on an RTX 2070 SUPER, whole scene",
+  "tested": "ran and rode the built page; code read, not reused yet",
+  "license": "MIT",
+  "tags": [
+   "water",
+   "ocean",
+   "wave",
+   "flood",
+   "spray",
+   "foam",
+   "light-through-water",
+   "webgpu",
+   "critic-loop",
+   "reference-photos",
+   "three-js",
+   "unity"
+  ],
+  "source": "https://github.com/StarKnightt/wave-ride",
   "added": "2026-12-23"
  },
  {
@@ -1198,6 +1237,19 @@
   "license": "https://github.com/kevintngo/vfx-forge (MIT)",
   "tags": [],
   "source": "https://x.com/kevin_t_ngo/status/2135360835937772021",
+  "added": "2026-12-23"
+ },
+ {
+  "type": "showcase",
+  "name": "Wave Ride (surf inside a giant wave)",
+  "path": "showcase/wave-ride",
+  "for": "unknown",
+  "engine": "three.js",
+  "cost": "unknown",
+  "tested": "yes, on an RTX 2070 SUPER at 1080p (about 67 fps while riding)",
+  "license": "in repo (MIT)",
+  "tags": [],
+  "source": "https://x.com/prasenx/status/2135795913511837700",
   "added": "2026-12-23"
  },
  {

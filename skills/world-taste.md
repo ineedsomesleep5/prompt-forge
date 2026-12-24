@@ -30,7 +30,13 @@ It also ships a starter kit of WebGPU modules taken from The Golden Line.
 
 - It's the "taste" part of a brief, packaged once and reused across builds. A brief can say "use the world-taste skill" instead of repeating art-direction rules.
 - "It looks fine to you because you wrote it": the skill is built around not trusting the agent's own eye.
-- Proven: The Golden Line was built with it (`showcase/golden-line/`).
+- Proven: The Golden Line (`showcase/golden-line/`) and Wave Ride (`showcase/wave-ride/`) were built with it.
+
+## Worth knowing (checked 2026-12-23, version 1.2.0)
+
+- **How the author runs it:** set a `/goal` as its own command first, then paste the brief. He says a goal written inside the brief doesn't start.
+- It also works with PlayCanvas and other engines, not only three.js: you place the camera yourself.
+- A second example world, an old Japanese street at blue hour, with notes on what the check caught.
 
 ## Notes
 

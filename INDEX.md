@@ -33,6 +33,8 @@ The top half is sorted by hand. The **Full catalog** at the bottom is regenerate
 - **Realistic WebGPU game, and the tools behind it:** Low Sun (author unknown, license unconfirmed). Baked light probes, capsule shade, a replay-and-picture tool and a leave-one-out cost test. See `studies/low-sun.md`.
 - **Tornado, storm sky and flying debris (three.js TSL, MIT-0 code):** Too Close. See `studies/too-close.md`. Copy: `references/spawnite-arcade`.
 - **Lightning, fire, explosions, smoke, water bursts, portals and shields (plain WebGL2 shaders, MIT):** VFX Forge, fifteen effects with full landscapes. See `showcase/vfx-forge/` and `studies/vfx-forge.md`. Copy: `references/vfx-forge`.
+- **Water that glows, breaks and sprays (three.js WebGPU, MIT):** Wave Ride, a giant wave you surf inside, with its full prompt. We ran it. See `showcase/wave-ride/` and `studies/wave-ride.md`. Copy: `references/wave-ride`.
+- **Finished worlds with the prompts that made them:** eleven builds by the author of world-taste, most of them MIT. See `toolkits/prasenjit-builds.md`.
 - **Water (rivers, lakes, wakes, caustics):** Sierra Water. A drop-in three.js block plus a standalone river solver. Code is MIT, art CC BY. See `skills/sierra-water.md`. Copy: `references/sierra-water`.
 - **Systems:** `toolkits/game-engine-building-blocks.md`. For the browser, meshoptimizer; the rest are reference implementations.
 
@@ -42,7 +44,7 @@ The top half is sorted by hand. The **Full catalog** at the bottom is regenerate
 - **Lightning every player sees the same:** `parts/unity-seeded-lightning/`.
 - **Graphics quality that settles by itself:** `parts/unity-quality-settler/`.
 - **Free sounds, characters and animals (CC0):** `toolkits/cc0-game-assets.md`.
-- **Hands and grips:** `skills/handcraft.md`. **Rivers and floods:** the solver in `skills/sierra-water.md`. Both are in Starved Games.
+- **Hands and grips:** `skills/handcraft.md`. **Rivers and floods:** the solver in `skills/sierra-water.md`. Both are in Starved Games. **How water looks (depth colour, foam, spray):** `studies/wave-ride.md`.
 - **Characters, clothing and rigs:** `toolkits/character-rigging.md`. **Weapons and recoil:** `studies/fps-weapons-workflow.md`.
 
 ## Games
@@ -142,6 +144,7 @@ When `/track` saves something new, it also adds a line under the right heading a
 - [Game engine building blocks](toolkits/game-engine-building-blocks.md): Adding AAA-style systems (physics, terrain, navigation, animation, effects) to a game with Claude Code or Codex
 - [Meng To's builds and repos](toolkits/mengto-builds.md): Studying finished three.js sites, walks and films, with the build prompts that made them (Kyoto walks, a moss landscape, a bookshelf, towers, a short film), plus ThreeUI components
 - [Nano Banana repos](toolkits/nano-banana-repos.md): Building with Google's Nano Banana image models (3D scenes from one image, moving characters, layered parallax, slides, image-generation skills and MCP servers for agents)
+- [Prasenjit's open worlds and games](toolkits/prasenjit-builds.md): Finished three.js worlds with the exact prompts that made them (wave, sword fight with a mountain, jungle, Miami drive, steampunk city, sea in a bottle, cycling), most of them MIT
 - [Unity game toolkit (web and Windows)](toolkits/unity-web-game.md): Building or upgrading a Unity 6 game, especially one that runs in the browser with friends
 - [Unreal FPS game toolkit](toolkits/unreal-fps-game.md): Building a first-person shooter in Unreal Engine with Claude Code
 
@@ -175,6 +178,7 @@ When `/track` saves something new, it also adds a line under the right heading a
 - [Too Close, a multiplayer tornado game (code study)](studies/too-close.md): David Zarinski / Spawnite (MIT-0)
 - [Unreal Night Raid prompt and the "AI game studio" workflow](studies/unreal-night-raid.md): Kensei (@0xKense1)
 - [VFX Forge, fifteen shader effects (code study)](studies/vfx-forge.md): Kevin Ngo (MIT)
+- [Wave Ride, a breaking wave made in code (prompt and code study)](studies/wave-ride.md): Prasenjit Nayak (StarKnightt), MIT
 
 **Projects**
 
@@ -203,4 +207,5 @@ When `/track` saves something new, it also adds a line under the right heading a
 - [Too Close](showcase/too-close/): game
 - [Unreal Night Raid (special forces mission)](showcase/unreal-night-raid/): game
 - [VFX Forge](showcase/vfx-forge/): interactive
+- [Wave Ride (surf inside a giant wave)](showcase/wave-ride/): interactive
 <!-- CATALOG:END -->

@@ -28,3 +28,6 @@
 [submodule "references/vfx-forge"]
 	path = references/vfx-forge
 	url = https://github.com/kevintngo/vfx-forge
+[submodule "references/wave-ride"]
+	path = references/wave-ride
+	url = https://github.com/StarKnightt/wave-ride

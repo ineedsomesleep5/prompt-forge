@@ -301,3 +301,13 @@ For a model that runs for hours on its own (e.g. GPT Astra in persistence mode),
 - **Spend detail by screen time.** Measure how long and how close each thing is seen before modelling it.
 - **One wind.** Everything that moves, and the sound, reads one function of time and place. Change how far things sway, never how fast.
 - **Expose for the place, not the glance.** Automatic brightness should follow where the player is, with a quick part, a slow part and a cap.
+
+## Patterns from Wave Ride (`studies/wave-ride.md`)
+
+- **Hardest part first, alone.** Build only the thing the whole project depends on. Add nothing else until it holds up beside real photos.
+- **Stop at a go file.** The agent writes an honest check with pictures, then waits until a named file appears. Notes inside that file are instructions.
+- **Name the moment people will share,** and say to make it perfect.
+- **Say what wasn't checked.** The final note lists what nobody has looked at, heard or run, beside what passed.
+- **Expect the count to go up.** New parts bring new faults, so save critic rounds for after the big additions.
+- **Make effects a formula of time.** If place, size and light come only from a number and the clock, any moment can be drawn, filmed or shown the same to every player.
+- **Shine and see-through need different ripples.** Fine detail for reflections, broad shapes for what is seen through the water.

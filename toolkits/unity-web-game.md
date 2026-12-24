@@ -47,6 +47,7 @@ These are Unity's and the Blender skills. On this PC they are installed for both
 | Weapons, recoil, muzzle flash | `studies/fps-weapons-workflow.md` | not tried |
 | Characters, clothing and rigs | `toolkits/character-rigging.md` | not tried as a whole |
 | Shared storms, bots that hold seats, stable leaders | `studies/too-close.md` | ideas only |
+| Water colour by depth, spray and a breaking flood front | `studies/wave-ride.md` | MIT; needs rewriting for Unity, not tried yet |
 | Ground, grass, wind and light that look natural | `studies/backyard-pov.md` | ideas only; no license, so write our own |
 | Fire, explosion and portal looks | `studies/vfx-forge.md` | ideas only; far too heavy to port whole |
 

@@ -11,6 +11,7 @@ Curated sets of repos for one kind of build, with licenses checked. Use `/track`
 | [Game engine building blocks](game-engine-building-blocks.md) | Adding AAA-style systems (physics, terrain, navigation, animation, effects) to a game with Claude Code or Codex | 10 |
 | [Meng To's builds and repos](mengto-builds.md) | Studying finished three.js sites, walks and films, with the build prompts that made them (Kyoto walks, a moss landscape, a bookshelf, towers, a short film), plus ThreeUI components | 10 |
 | [Nano Banana repos](nano-banana-repos.md) | Building with Google's Nano Banana image models (3D scenes from one image, moving characters, layered parallax, slides, image-generation skills and MCP servers for agents) | 20 |
+| [Prasenjit's open worlds and games](prasenjit-builds.md) | Finished three.js worlds with the exact prompts that made them (wave, sword fight with a mountain, jungle, Miami drive, steampunk city, sea in a bottle, cycling), most of them MIT | 11 |
 | [Unity game toolkit (web and Windows)](unity-web-game.md) | Building or upgrading a Unity 6 game, especially one that runs in the browser with friends | 0 |
 | [Unreal FPS game toolkit](unreal-fps-game.md) | Building a first-person shooter in Unreal Engine with Claude Code | 12 |
 
