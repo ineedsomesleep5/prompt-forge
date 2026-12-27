@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#14100f">
+<title>Chess War · Agent Demos</title>
+<meta name="description" content="A real chess game from 1858 as one minute of war in one unbroken move, made in Blender by a team of AI agents.">
+<meta property="og:title" content="Chess War">
+<meta property="og:image" content="https://rezait00.github.io/agent-demos/prompts/chess-war/generations/opus-5.6-gpt-6.3-astra-team/stills/01-the-board-of-lands-00.0s.jpg">
+<style>
+  * { box-sizing: border-box }
+  :root { color-scheme: dark; background: #14100f; color: #f6f1ec; font-family: system-ui, sans-serif }
+  body { margin: 0; min-height: 100svh; display: grid; place-items: center }
+  main { width: min(100%, calc((100svh - 150px) * .8 + 32px)); min-width: min(100%, 340px); padding: 16px }
+  header, footer { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: 6px 18px }
+  h1 { font-size: 1.5rem; font-weight: 650; letter-spacing: -.02em; margin: 0 }
+  header { margin-bottom: 12px }
+  header span { color: #b8aca4; font-size: .85rem }
+  video { display: block; width: 100%; aspect-ratio: 4/5; height: auto; background: #0a0807; border-radius: 6px }
+  footer { margin-top: 12px; font-size: .9rem; justify-content: flex-start }
+  a { color: #f0b45c; text-underline-offset: .25em }
+  a:hover, a:focus-visible { color: #fff }
+</style>
+</head>
+<body>
+<main>
+  <header><h1>Chess War</h1><span>1 minute, with sound</span></header>
+  <video controls loop playsinline preload="none" poster="stills/01-the-board-of-lands-00.0s.jpg" width="1080" height="1350" aria-label="Chess War, a one-minute film of a chess game played as a war between giants. Drums, brass and sound effects, no words.">
+    <source src="https://raw.githubusercontent.com/RezAIT00/agent-demos/main/prompts/chess-war/generations/opus-5.6-gpt-6.3-astra-team/chess-war.mp4" type="video/mp4">
+    <a href="https://raw.githubusercontent.com/RezAIT00/agent-demos/main/prompts/chess-war/generations/opus-5.6-gpt-6.3-astra-team/chess-war.mp4">Open the film</a>
+  </video>
+  <footer>
+    <a href="https://github.com/RezAIT00/agent-demos/blob/main/prompts/chess-war/prompt.md">Read the prompt</a>
+    <a href="https://github.com/RezAIT00/agent-demos/releases/tag/chess-war-scene">Blender scenes</a>
+    <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/chess-war">How it was made</a>
+    <a href="https://rezait00.github.io/agent-demos/#chess-war">All demos</a>
+  </footer>
+</main>
+</body>
+</html>

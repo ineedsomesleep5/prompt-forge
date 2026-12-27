@@ -1,0 +1,790 @@
+{
+ "status": "FROZEN",
+ "fps": 30,
+ "frames": 1800,
+ "crossings": [
+  151,
+  421,
+  691,
+  931,
+  1201,
+  1501
+ ],
+ "beats": [
+  {
+   "frame": 1,
+   "second": 0.0,
+   "world": "board",
+   "kind": "ambience",
+   "level": 1,
+   "text": "board: golden hour over 64 living lands, sea, wind, far thunder"
+  },
+  {
+   "frame": 12,
+   "second": 0.37,
+   "world": "board",
+   "kind": "rumble",
+   "level": 2,
+   "text": "e2 pawn stirs, roots and earth tear off its foot"
+  },
+  {
+   "frame": 36,
+   "second": 1.17,
+   "world": "board",
+   "kind": "whoosh",
+   "level": 2,
+   "text": "the pawn flies two squares, we ride beside it"
+  },
+  {
+   "frame": 72,
+   "second": 2.37,
+   "world": "board",
+   "kind": "impact",
+   "level": 5,
+   "text": "SLAM on e4, shock ring through all 64 lands"
+  },
+  {
+   "frame": 96,
+   "second": 3.17,
+   "world": "board",
+   "kind": "impact",
+   "level": 4,
+   "text": "the black pawn slams down on e5, sparks and ember dust"
+  },
+  {
+   "frame": 121,
+   "second": 4.0,
+   "world": "board",
+   "kind": "dive",
+   "level": 3,
+   "text": "dive into the storm square e5"
+  },
+  {
+   "frame": 151,
+   "second": 5.0,
+   "world": "pawn",
+   "kind": "gate",
+   "level": 3,
+   "text": "burst out low over the golden wheat"
+  },
+  {
+   "frame": 200,
+   "second": 6.63,
+   "world": "pawn",
+   "kind": "impact",
+   "level": 4,
+   "text": "first hop of ten thousand pawns, BOOM"
+  },
+  {
+   "frame": 217,
+   "second": 7.2,
+   "world": "pawn",
+   "kind": "impact",
+   "level": 4,
+   "text": "second hop, closer"
+  },
+  {
+   "frame": 233,
+   "second": 7.73,
+   "world": "pawn",
+   "kind": "impact",
+   "level": 4,
+   "text": "third hop, closest"
+  },
+  {
+   "frame": 241,
+   "second": 8.0,
+   "world": "pawn",
+   "kind": "rush",
+   "level": 3,
+   "text": "the charge, wheat whips past the lens"
+  },
+  {
+   "frame": 279,
+   "second": 9.27,
+   "world": "pawn",
+   "kind": "impact",
+   "level": 4,
+   "text": "contact along the whole line, time slows to a crawl"
+  },
+  {
+   "frame": 281,
+   "second": 9.33,
+   "world": "pawn",
+   "kind": "shatter",
+   "level": 5,
+   "text": "dxe5: the black pawn shatters like glass with fire inside, shards hang"
+  },
+  {
+   "frame": 352,
+   "second": 11.7,
+   "world": "pawn",
+   "kind": "impact",
+   "level": 4,
+   "text": "time snaps back, shock wave combs the wheat"
+  },
+  {
+   "frame": 355,
+   "second": 11.8,
+   "world": "pawn",
+   "kind": "chain",
+   "level": 3,
+   "text": "firecracker line: black pawns burst one after another to the horizon"
+  },
+  {
+   "frame": 390,
+   "second": 12.97,
+   "world": "pawn",
+   "kind": "door",
+   "level": 3,
+   "text": "the field square tips open like a trapdoor, snow light from below"
+  },
+  {
+   "frame": 421,
+   "second": 14.0,
+   "world": "knight",
+   "kind": "gate",
+   "level": 3,
+   "text": "white: ice peaks over pink clouds, cold wind"
+  },
+  {
+   "frame": 452,
+   "second": 15.03,
+   "world": "knight",
+   "kind": "crack",
+   "level": 3,
+   "text": "gold cracks run through the marble knight, the horse breaks free and rears"
+  },
+  {
+   "frame": 483,
+   "second": 16.07,
+   "world": "knight",
+   "kind": "impact",
+   "level": 3,
+   "text": "the leap in an L: first peak shatters under the hooves"
+  },
+  {
+   "frame": 503,
+   "second": 16.73,
+   "world": "knight",
+   "kind": "impact",
+   "level": 3,
+   "text": "second peak"
+  },
+  {
+   "frame": 529,
+   "second": 17.6,
+   "world": "knight",
+   "kind": "rumble",
+   "level": 4,
+   "text": "the mountainside breaks loose, the avalanche becomes a hundred snow horses"
+  },
+  {
+   "frame": 594,
+   "second": 19.77,
+   "world": "knight",
+   "kind": "hush",
+   "level": 2,
+   "text": "the cliff: the herd jumps over the lens in slow motion"
+  },
+  {
+   "frame": 624,
+   "second": 20.77,
+   "world": "knight",
+   "kind": "impact",
+   "level": 5,
+   "text": "Nxb5: the horse stamps the black pawn through the ice"
+  },
+  {
+   "frame": 638,
+   "second": 21.23,
+   "world": "knight",
+   "kind": "crack",
+   "level": 4,
+   "text": "the lake breaks into chess squares that rear up in a ring"
+  },
+  {
+   "frame": 661,
+   "second": 22.0,
+   "world": "knight",
+   "kind": "door",
+   "level": 2,
+   "text": "one square of ice tilts towards us"
+  },
+  {
+   "frame": 691,
+   "second": 23.0,
+   "world": "rook",
+   "kind": "gate",
+   "level": 3,
+   "text": "noon heat, the horizon moves: the marble fortress ploughs through the dunes"
+  },
+  {
+   "frame": 734,
+   "second": 24.43,
+   "world": "rook",
+   "kind": "machine",
+   "level": 3,
+   "text": "in through the gate and up: thousands of blocks slide and lock"
+  },
+  {
+   "frame": 795,
+   "second": 26.47,
+   "world": "rook",
+   "kind": "rumble",
+   "level": 3,
+   "text": "an obsidian horse as big as a mountain rears up"
+  },
+  {
+   "frame": 811,
+   "second": 27.0,
+   "world": "rook",
+   "kind": "impact",
+   "level": 5,
+   "text": "Rxd7 BANG: the horse bursts, the fortress comes apart brick by brick"
+  },
+  {
+   "frame": 817,
+   "second": 27.2,
+   "world": "rook",
+   "kind": "hush",
+   "level": 2,
+   "text": "every block hangs in the air, we fly through the middle"
+  },
+  {
+   "frame": 872,
+   "second": 29.03,
+   "world": "rook",
+   "kind": "snap",
+   "level": 4,
+   "text": "it snaps back together in a ripple, like magnets"
+  },
+  {
+   "frame": 881,
+   "second": 29.33,
+   "world": "rook",
+   "kind": "shimmer",
+   "level": 3,
+   "text": "the sand turns to glass, a glowing ring races outward"
+  },
+  {
+   "frame": 901,
+   "second": 30.0,
+   "world": "rook",
+   "kind": "door",
+   "level": 2,
+   "text": "one perfect square of glass, colour below"
+  },
+  {
+   "frame": 931,
+   "second": 31.0,
+   "world": "bishop",
+   "kind": "gate",
+   "level": 3,
+   "text": "a cathedral forest of coloured glass"
+  },
+  {
+   "frame": 968,
+   "second": 32.23,
+   "world": "bishop",
+   "kind": "dark",
+   "level": 3,
+   "text": "every light goes out, one blade of white light is left"
+  },
+  {
+   "frame": 985,
+   "second": 32.8,
+   "world": "bishop",
+   "kind": "blade",
+   "level": 4,
+   "text": "the blade of light ignites and sweeps along the diagonal (until 1018)"
+  },
+  {
+   "frame": 1063,
+   "second": 35.4,
+   "world": "bishop",
+   "kind": "cut",
+   "level": 4,
+   "text": "Bxd7: the blade passes through the black rook; half a second of nothing"
+  },
+  {
+   "frame": 1084,
+   "second": 36.1,
+   "world": "bishop",
+   "kind": "slide",
+   "level": 4,
+   "text": "the top half begins to slide, lava pours like a waterfall"
+  },
+  {
+   "frame": 1141,
+   "second": 38.0,
+   "world": "bishop",
+   "kind": "impact",
+   "level": 5,
+   "text": "it hits the floor, the floor of the land shatters, shards rise like birds"
+  },
+  {
+   "frame": 1171,
+   "second": 39.0,
+   "world": "bishop",
+   "kind": "door",
+   "level": 2,
+   "text": "one square shard turns, stars in it"
+  },
+  {
+   "frame": 1201,
+   "second": 40.0,
+   "world": "queen",
+   "kind": "gate",
+   "level": 3,
+   "text": "midnight above an ocean of clouds, the marble queen"
+  },
+  {
+   "frame": 1246,
+   "second": 41.5,
+   "world": "queen",
+   "kind": "beam",
+   "level": 3,
+   "text": "eight roads of light shoot from her feet"
+  },
+  {
+   "frame": 1259,
+   "second": 41.93,
+   "world": "queen",
+   "kind": "chain",
+   "level": 4,
+   "text": "eight black giants burst on the beat, one every 0.3 s"
+  },
+  {
+   "frame": 1328,
+   "second": 44.23,
+   "world": "queen",
+   "kind": "dark",
+   "level": 3,
+   "text": "a thousand obsidian pieces rise, her light goes down"
+  },
+  {
+   "frame": 1360,
+   "second": 45.3,
+   "world": "queen",
+   "kind": "rise",
+   "level": 3,
+   "text": "her crown opens, light in every crack, the black horse leaps"
+  },
+  {
+   "frame": 1389,
+   "second": 46.27,
+   "world": "queen",
+   "kind": "explosion",
+   "level": 5,
+   "text": "Qb8 Nxb8: THE BIGGEST EXPLOSION OF THE FILM, liquid gold, time almost stops"
+  },
+  {
+   "frame": 1438,
+   "second": 47.9,
+   "world": "queen",
+   "kind": "shimmer",
+   "level": 3,
+   "text": "the gold turns into a galaxy, its wave gilds the black army"
+  },
+  {
+   "frame": 1468,
+   "second": 48.9,
+   "world": "queen",
+   "kind": "fall",
+   "level": 2,
+   "text": "gold rain, we fall with it towards one square of light"
+  },
+  {
+   "frame": 1501,
+   "second": 50.0,
+   "world": "king",
+   "kind": "gate",
+   "level": 3,
+   "text": "out of the night over the burning board"
+  },
+  {
+   "frame": 1536,
+   "second": 51.17,
+   "world": "king",
+   "kind": "rush",
+   "level": 4,
+   "text": "the white rook drives the whole d-file, seven lands in one second"
+  },
+  {
+   "frame": 1566,
+   "second": 52.17,
+   "world": "king",
+   "kind": "impact",
+   "level": 5,
+   "text": "SLAM on d8, mate"
+  },
+  {
+   "frame": 1573,
+   "second": 52.4,
+   "world": "king",
+   "kind": "beam",
+   "level": 3,
+   "text": "the cage of light: 8th rank, bishop g5 to d8"
+  },
+  {
+   "frame": 1596,
+   "second": 53.17,
+   "world": "king",
+   "kind": "silence",
+   "level": 5,
+   "text": "total silence, one crack climbs the king"
+  },
+  {
+   "frame": 1618,
+   "second": 53.9,
+   "world": "king",
+   "kind": "fall",
+   "level": 2,
+   "text": "he falls, a skyscraper of black glass in slow motion (nearly silent)"
+  },
+  {
+   "frame": 1676,
+   "second": 55.83,
+   "world": "king",
+   "kind": "impact",
+   "level": 5,
+   "text": "the hit; the board flips square by square in a wave, night to day"
+  },
+  {
+   "frame": 1723,
+   "second": 57.4,
+   "world": "king",
+   "kind": "reverse",
+   "level": 4,
+   "text": "time runs backward, a storm of shards builds all 32 pieces, the sun rises"
+  },
+  {
+   "frame": 1771,
+   "second": 59.0,
+   "world": "king",
+   "kind": "ambience",
+   "level": 1,
+   "text": "glide into the opening shot, the e2 pawn trembles; 1800 flows into 1"
+  }
+ ],
+ "extra": [
+  {
+   "frame": 171,
+   "second": 5.67,
+   "world": "pawn",
+   "level": 3,
+   "text": "lightning"
+  },
+  {
+   "frame": 183,
+   "second": 6.07,
+   "world": "pawn",
+   "level": 3,
+   "text": "lightning"
+  },
+  {
+   "frame": 211,
+   "second": 7.0,
+   "world": "pawn",
+   "level": 3,
+   "text": "lightning"
+  },
+  {
+   "frame": 240,
+   "second": 7.97,
+   "world": "pawn",
+   "level": 3,
+   "text": "lightning"
+  },
+  {
+   "frame": 250,
+   "second": 8.3,
+   "world": "pawn",
+   "level": 4,
+   "text": "fourth slam"
+  },
+  {
+   "frame": 356,
+   "second": 11.83,
+   "world": "pawn",
+   "level": 4,
+   "text": "the hero pawn's stone lands (there is no fifth slam any more)"
+  },
+  {
+   "frame": 279,
+   "second": 9.27,
+   "world": "pawn",
+   "level": 3,
+   "text": "lightning with the contact, stands still until 346"
+  },
+  {
+   "frame": 717,
+   "second": 23.87,
+   "world": "rook",
+   "level": 3,
+   "text": "the fortress breaks through its sand bow wave"
+  },
+  {
+   "frame": 887,
+   "second": 29.53,
+   "world": "rook",
+   "level": 4,
+   "text": "last block locks at the crown"
+  },
+  {
+   "frame": 1021,
+   "second": 34.0,
+   "world": "bishop",
+   "level": 5,
+   "text": "THE CUT: white flash, razor"
+  },
+  {
+   "frame": 1056,
+   "second": 35.17,
+   "world": "bishop",
+   "level": 4,
+   "text": "the upper cathedral slams back, glass thud, then leaves of glass rain"
+  },
+  {
+   "frame": 1070,
+   "second": 35.63,
+   "world": "bishop",
+   "level": 5,
+   "text": "SILENCE until 1083"
+  },
+  {
+   "frame": 1352,
+   "second": 45.03,
+   "world": "queen",
+   "level": 3,
+   "text": "the black army hops one step"
+  }
+ ],
+ "more": [
+  {
+   "frame": 515,
+   "second": 17.13,
+   "world": "knight",
+   "level": 4,
+   "text": "second take-off, peak c5 bursts"
+  },
+  {
+   "frame": 600,
+   "second": 19.97,
+   "world": "knight",
+   "level": 3,
+   "text": "a horse passes over the lens"
+  },
+  {
+   "frame": 607,
+   "second": 20.2,
+   "world": "knight",
+   "level": 3,
+   "text": "a horse passes over the lens"
+  },
+  {
+   "frame": 621,
+   "second": 20.67,
+   "world": "knight",
+   "level": 4,
+   "text": "the hooves hit the pawn"
+  },
+  {
+   "frame": 625,
+   "second": 20.8,
+   "world": "knight",
+   "level": 4,
+   "text": "time stands still, water and splinters hang, until 638"
+  },
+  {
+   "frame": 540,
+   "second": 17.97,
+   "world": "knight",
+   "level": 3,
+   "text": "the herd knocks over an obsidian sentinel"
+  },
+  {
+   "frame": 545,
+   "second": 18.13,
+   "world": "knight",
+   "level": 3,
+   "text": "the herd knocks over an obsidian sentinel"
+  },
+  {
+   "frame": 550,
+   "second": 18.3,
+   "world": "knight",
+   "level": 3,
+   "text": "the herd knocks over an obsidian sentinel"
+  },
+  {
+   "frame": 555,
+   "second": 18.47,
+   "world": "knight",
+   "level": 3,
+   "text": "the herd knocks over an obsidian sentinel"
+  },
+  {
+   "frame": 560,
+   "second": 18.63,
+   "world": "knight",
+   "level": 3,
+   "text": "the herd knocks over an obsidian sentinel"
+  },
+  {
+   "frame": 565,
+   "second": 18.8,
+   "world": "knight",
+   "level": 3,
+   "text": "the herd knocks over an obsidian sentinel"
+  },
+  {
+   "frame": 570,
+   "second": 18.97,
+   "world": "knight",
+   "level": 3,
+   "text": "the herd knocks over an obsidian sentinel"
+  },
+  {
+   "frame": 575,
+   "second": 19.13,
+   "world": "knight",
+   "level": 3,
+   "text": "the herd knocks over an obsidian sentinel"
+  },
+  {
+   "frame": 578,
+   "second": 19.23,
+   "world": "knight",
+   "level": 3,
+   "text": "the herd knocks over an obsidian sentinel"
+  },
+  {
+   "frame": 583,
+   "second": 19.4,
+   "world": "knight",
+   "level": 3,
+   "text": "the herd knocks over an obsidian sentinel"
+  },
+  {
+   "frame": 588,
+   "second": 19.57,
+   "world": "knight",
+   "level": 3,
+   "text": "the herd knocks over an obsidian sentinel"
+  },
+  {
+   "frame": 592,
+   "second": 19.7,
+   "world": "knight",
+   "level": 3,
+   "text": "the herd knocks over an obsidian sentinel"
+  },
+  {
+   "frame": 109,
+   "second": 3.6,
+   "world": "board",
+   "level": 3,
+   "text": "lightning in the storm square"
+  },
+  {
+   "frame": 124,
+   "second": 4.1,
+   "world": "board",
+   "level": 3,
+   "text": "lightning, the clouds slide off the gate"
+  },
+  {
+   "frame": 355,
+   "second": 11.8,
+   "world": "pawn",
+   "level": 3,
+   "text": "lightning"
+  },
+  {
+   "frame": 377,
+   "second": 12.53,
+   "world": "pawn",
+   "level": 3,
+   "text": "lightning"
+  },
+  {
+   "frame": 401,
+   "second": 13.33,
+   "world": "pawn",
+   "level": 3,
+   "text": "trapdoor stands open"
+  },
+  {
+   "frame": 402,
+   "second": 13.37,
+   "world": "pawn",
+   "level": 3,
+   "text": "lightning"
+  },
+  {
+   "frame": 1580,
+   "second": 52.63,
+   "world": "king",
+   "level": 3,
+   "text": "second line of fire"
+  },
+  {
+   "frame": 1587,
+   "second": 52.87,
+   "world": "king",
+   "level": 3,
+   "text": "barred squares, until 1595"
+  },
+  {
+   "frame": 1684,
+   "second": 56.1,
+   "world": "king",
+   "level": 5,
+   "text": "the king BURSTS"
+  },
+  {
+   "frame": 1686,
+   "second": 56.17,
+   "world": "king",
+   "level": 4,
+   "text": "the board turns over rank by rank, one rank every 4.3 frames until 1733"
+  },
+  {
+   "frame": 1748,
+   "second": 58.23,
+   "world": "king",
+   "level": 4,
+   "text": "the pieces lock in, middle first, until 1766"
+  },
+  {
+   "frame": 360,
+   "second": 11.97,
+   "world": "pawn",
+   "level": 4,
+   "text": "the firecracker row goes on after a breath: 360.4, 361.9, 363.5, 365.0, 366.6, 367.3, then every 0.7 frame until 380, then every 0.5 frame"
+  },
+  {
+   "frame": 201,
+   "second": 6.67,
+   "world": "pawn",
+   "level": 3,
+   "text": "about 200 crows burst out of the wheat, until 226"
+  },
+  {
+   "frame": 330,
+   "second": 10.97,
+   "world": "pawn",
+   "level": 3,
+   "text": "the crows flee past the sun, until 385"
+  },
+  {
+   "frame": 392,
+   "second": 13.03,
+   "world": "pawn",
+   "level": 4,
+   "text": "powder snow blasts out of the trapdoor, until 405"
+  }
+ ]
+}

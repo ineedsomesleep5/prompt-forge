@@ -1,0 +1,76 @@
+{
+  "label": "Claude Opus 5.6 + GPT-6.3 Astra (agent team)",
+  "model_requested": "Claude Opus 5.6 (orchestrator and 7 agents) and GPT-6.3 Astra (1 agent, sound)",
+  "model_reported": [
+    "claude-opus-5-6",
+    "gpt-6.3-astra"
+  ],
+  "harness": "Claude Code 2.1.354 and Codex 0.180.0 via T3 Code, one orchestrator and 8 delegated agents",
+  "reasoning_effort": "xhigh (Opus 5.6), medium (Astra)",
+  "date": "2026-12-26",
+  "timeline_local": {
+    "started": "2026-12-25T21:44-06:00",
+    "all_agents_started": "2026-12-25T21:51-06:00",
+    "rough_cut": "2026-12-25T22:28-06:00",
+    "final_render_started": "2026-12-26T00:28-06:00",
+    "last_frame_rendered": "2026-12-26T05:42-06:00",
+    "film_finished": "2026-12-26T05:47-06:00"
+  },
+  "build_time_minutes": 483,
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "blender": "5.2.0, background mode only",
+  "renderer": "Blender Cycles (OptiX) with OpenImageDenoise: 64 samples, noise threshold 0.015",
+  "agent_count": 9,
+  "agents": {
+    "claude-opus-5-6": [
+      "orchestrator",
+      "DIRECTOR",
+      "BOARD",
+      "PAWN",
+      "KNIGHT",
+      "ROOK",
+      "BISHOP",
+      "QUEEN"
+    ],
+    "gpt-6.3-astra": [
+      "SOUND"
+    ]
+  },
+  "api_cost_usd": 295.93,
+  "tokens": {
+    "orchestrator_opus": {
+      "input": 248,
+      "cache_write_1h": 775676,
+      "cache_read": 22025250,
+      "output": 103997,
+      "api_cost_usd": 12.69
+    },
+    "agents_1_to_7_opus": {
+      "input": 5546,
+      "cache_write_1h": 10998692,
+      "cache_read": 599611511,
+      "output": 3438734,
+      "api_cost_usd": 276.71
+    },
+    "agent_8_astra": {
+      "input": 10592170,
+      "input_cached": 10467036,
+      "output": 33496,
+      "api_cost_usd": 6.53
+    },
+    "note": "Counted from the session logs of the build. For Astra, input includes the cached part. Finding the idea is not included."
+  },
+  "price_basis": "List prices. Claude Opus 5.6: $4 / 1M input, $20 / 1M output, $8 / 1M one-hour cache write, $0.20 / 1M cache read. GPT-6.3 Astra: $8 / 1M input, $0.40 / 1M cached input, $40 / 1M output",
+  "video": {
+    "file": "chess-war.mp4",
+    "width": 1080,
+    "height": 1350,
+    "fps": 30,
+    "frames": 1800,
+    "duration_seconds": 60.0,
+    "codec": "h264 High, yuv420p, BT.709, two-pass about 12 Mbit/s, scaled down from the same 1440 x 1800 frames as the 627 MB film in the release",
+    "audio": "aac 48 kHz stereo, -16.0 LUFS",
+    "size_bytes": 90066924
+  },
+  "notes": "Build time is wall-clock time from the go message to the finished film, with all rendering. Local paths in the prompt and scripts are replaced with placeholders. The full-quality film, all seven Blender scenes and the sound files are a separate download: https://github.com/RezAIT00/agent-demos/releases/tag/chess-war-scene"
+}
