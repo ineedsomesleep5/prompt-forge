@@ -1,0 +1,12 @@
+{
+  "label": "Claude Opus 5.6 (visuals) + GPT-6.3 Astra (sound)",
+  "date": "2026-12-27",
+  "model_reported": [
+    "claude-opus-5-6",
+    "gpt-6.3-astra"
+  ],
+  "duration_seconds": 60,
+  "frames": 1800,
+  "fps": 30,
+  "build_time_minutes": 1425
+}

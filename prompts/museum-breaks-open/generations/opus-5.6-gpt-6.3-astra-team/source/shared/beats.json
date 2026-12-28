@@ -1,0 +1,551 @@
+{
+ "status": "FROZEN 18:40",
+ "fps": 30,
+ "frames": 1800,
+ "loop": "frame 1800 flows into frame 1",
+ "crossings": [
+  1,
+  151,
+  421,
+  691,
+  931,
+  1201,
+  1501
+ ],
+ "ranges": {
+  "hall": [
+   1,
+   150
+  ],
+  "wave": [
+   151,
+   420
+  ],
+  "starry": [
+   421,
+   690
+  ],
+  "scream": [
+   691,
+   930
+  ],
+  "lilies": [
+   931,
+   1200
+  ],
+  "adam": [
+   1201,
+   1500
+  ],
+  "storm": [
+   1501,
+   1800
+  ]
+ },
+ "beats": [
+  {
+   "frame": 1,
+   "second": 0.0,
+   "world": "hall",
+   "kind": "ambience",
+   "level": 3,
+   "text": "night museum; the wave already hangs out of the picture, tons of water creak and pour, a waterfall runs over the golden frame"
+  },
+  {
+   "frame": 24,
+   "second": 0.77,
+   "world": "hall",
+   "kind": "fall",
+   "level": 3,
+   "text": "the crest tips and falls, air is pushed out of the hall"
+  },
+  {
+   "frame": 40,
+   "second": 1.3,
+   "world": "hall",
+   "kind": "IMPACT",
+   "level": 5,
+   "text": "SLAM: an ocean hits the marble floor, a wall of white water swallows the lens, spray to the glass roof"
+  },
+  {
+   "frame": 50,
+   "second": 1.63,
+   "world": "hall",
+   "kind": "surface",
+   "level": 3,
+   "text": "out of the foam, a night sea stands inside the hall, water runs off everything"
+  },
+  {
+   "frame": 68,
+   "second": 2.23,
+   "world": "hall",
+   "kind": "flood",
+   "level": 4,
+   "text": "up the wall of water, the hall leans to the side, the sea races along Starry Night and the lilies"
+  },
+  {
+   "frame": 88,
+   "second": 2.9,
+   "world": "hall",
+   "kind": "burst",
+   "level": 3,
+   "text": "sunflowers shoot out of their frame, small burning stars, frames rattle"
+  },
+  {
+   "frame": 111,
+   "second": 3.67,
+   "world": "hall",
+   "kind": "dive",
+   "level": 4,
+   "text": "down the back of the wave, straight at the golden frame"
+  },
+  {
+   "frame": 132,
+   "second": 4.37,
+   "world": "hall",
+   "kind": "rush",
+   "level": 4,
+   "text": "the picture fills the view, we hit the canvas"
+  },
+  {
+   "frame": 151,
+   "second": 5.0,
+   "world": "wave",
+   "kind": "GATE",
+   "level": 4,
+   "text": "we burst through the water curtain into open sea"
+  },
+  {
+   "frame": 169,
+   "second": 5.6,
+   "world": "wave",
+   "kind": "match",
+   "level": 3,
+   "text": "THE GREAT WAVE as a real place, Fuji in the trough"
+  },
+  {
+   "frame": 199,
+   "second": 6.6,
+   "world": "wave",
+   "kind": "growl",
+   "level": 4,
+   "text": "the crest bends down, foam splits into fingers, hooks on hooks"
+  },
+  {
+   "frame": 226,
+   "second": 7.5,
+   "world": "wave",
+   "kind": "hand",
+   "level": 4,
+   "text": "the hand of water closes round Mount Fuji"
+  },
+  {
+   "frame": 236,
+   "second": 7.83,
+   "world": "wave",
+   "kind": "wings",
+   "level": 4,
+   "text": "the fingers tear off as white birds"
+  },
+  {
+   "frame": 265,
+   "second": 8.8,
+   "world": "wave",
+   "kind": "lip",
+   "level": 4,
+   "text": "through the falling lip of the wave"
+  },
+  {
+   "frame": 271,
+   "second": 9.0,
+   "world": "wave",
+   "kind": "barrel",
+   "level": 4,
+   "text": "into the barrel: roar of water all round, a boat on the wall, birds"
+  },
+  {
+   "frame": 302,
+   "second": 10.03,
+   "world": "wave",
+   "kind": "rise",
+   "level": 2,
+   "text": "drops rise out of the sea, the roar thins out"
+  },
+  {
+   "frame": 322,
+   "second": 10.7,
+   "world": "wave",
+   "kind": "SILENCE",
+   "level": 5,
+   "text": "THE SEA STANDS STILL: waves, drops and birds hang, only a high thin tone"
+  },
+  {
+   "frame": 358,
+   "second": 11.9,
+   "world": "wave",
+   "kind": "IMPACT",
+   "level": 5,
+   "text": "through the big drop, time snaps back"
+  },
+  {
+   "frame": 367,
+   "second": 12.2,
+   "world": "wave",
+   "kind": "crash",
+   "level": 5,
+   "text": "the wave falls on Mount Fuji and bursts into snow"
+  },
+  {
+   "frame": 376,
+   "second": 12.5,
+   "world": "wave",
+   "kind": "reveal",
+   "level": 3,
+   "text": "the cloud opens: it IS the mountain; below it the sea begins to turn"
+  },
+  {
+   "frame": 391,
+   "second": 13.0,
+   "world": "wave",
+   "kind": "whirlpool",
+   "level": 4,
+   "text": "we fall towards the golden frame in the eye of the whirlpool"
+  },
+  {
+   "frame": 421,
+   "second": 14.0,
+   "world": "starry",
+   "kind": "GATE",
+   "level": 4,
+   "text": "foam spiral becomes light spiral, we fall through burning sparks"
+  },
+  {
+   "frame": 447,
+   "second": 14.87,
+   "world": "starry",
+   "kind": "match",
+   "level": 3,
+   "text": "THE STARRY NIGHT: village, cypress, the turning sky roars softly"
+  },
+  {
+   "frame": 483,
+   "second": 16.07,
+   "world": "starry",
+   "kind": "roll",
+   "level": 4,
+   "text": "a star lands and rolls over the roofs, a wheel of fire, tiles jump"
+  },
+  {
+   "frame": 528,
+   "second": 17.57,
+   "world": "starry",
+   "kind": "flame",
+   "level": 4,
+   "text": "it runs into the cypress, the tree catches fire and climbs to the sky, we spiral up with it"
+  },
+  {
+   "frame": 566,
+   "second": 18.83,
+   "world": "starry",
+   "kind": "river",
+   "level": 3,
+   "text": "inside the great swirl, surfing the current towards the burning moon"
+  },
+  {
+   "frame": 603,
+   "second": 20.07,
+   "world": "starry",
+   "kind": "sparks",
+   "level": 3,
+   "text": "fire pours from the moon down on the village, the windows light up"
+  },
+  {
+   "frame": 625,
+   "second": 20.8,
+   "world": "starry",
+   "kind": "lift",
+   "level": 5,
+   "text": "the swirl takes the village: houses, church, trees tear off and orbit"
+  },
+  {
+   "frame": 661,
+   "second": 22.0,
+   "world": "starry",
+   "kind": "suck",
+   "level": 4,
+   "text": "everything rushes to the middle, blue burns to red"
+  },
+  {
+   "frame": 691,
+   "second": 23.0,
+   "world": "scream",
+   "kind": "GATE",
+   "level": 4,
+   "text": "out of the frame on the wooden bridge, boards rattle past"
+  },
+  {
+   "frame": 715,
+   "second": 23.8,
+   "world": "scream",
+   "kind": "match",
+   "level": 3,
+   "text": "THE SCREAM: the figure at the railing, blood orange sky"
+  },
+  {
+   "frame": 745,
+   "second": 24.8,
+   "world": "scream",
+   "kind": "SCREAM",
+   "level": 5,
+   "text": "the mouth opens, the scream is visible: rings race out, boards jump like piano keys"
+  },
+  {
+   "frame": 776,
+   "second": 25.83,
+   "world": "scream",
+   "kind": "melt",
+   "level": 3,
+   "text": "the sky lets go"
+  },
+  {
+   "frame": 800,
+   "second": 26.63,
+   "world": "scream",
+   "kind": "pour",
+   "level": 4,
+   "text": "the sky pours over the hills like lava, at 812 it reaches the water"
+  },
+  {
+   "frame": 829,
+   "second": 27.6,
+   "world": "scream",
+   "kind": "twist",
+   "level": 4,
+   "text": "the bridge tears loose and winds up as a corkscrew, we race along it upside down"
+  },
+  {
+   "frame": 868,
+   "second": 28.9,
+   "world": "scream",
+   "kind": "SILENCE",
+   "level": 5,
+   "text": "sudden silence from above: the landscape is the face"
+  },
+  {
+   "frame": 888,
+   "second": 29.57,
+   "world": "scream",
+   "kind": "SCREAM",
+   "level": 5,
+   "text": "the face screams, we are sucked into the mouth, down a throat of emerald water"
+  },
+  {
+   "frame": 931,
+   "second": 31.0,
+   "world": "lilies",
+   "kind": "GATE",
+   "level": 4,
+   "text": "out of the frame under water, a gasp; 938 the lens breaks the surface"
+  },
+  {
+   "frame": 957,
+   "second": 31.87,
+   "world": "lilies",
+   "kind": "match",
+   "level": 2,
+   "text": "THE JAPANESE BRIDGE, summer morning, birds, water, light"
+  },
+  {
+   "frame": 966,
+   "second": 32.17,
+   "world": "lilies",
+   "kind": "rise",
+   "level": 2,
+   "text": "drops begin to rain upwards; 973 one leaves the pond and its ring opens another sky"
+  },
+  {
+   "frame": 1000,
+   "second": 33.3,
+   "world": "lilies",
+   "kind": "hush",
+   "level": 4,
+   "text": "held until 1010: the closed eye, almost silence, a dragonfly at 1003"
+  },
+  {
+   "frame": 1011,
+   "second": 33.67,
+   "world": "lilies",
+   "kind": "flip",
+   "level": 3,
+   "text": "up and down change places until 1023"
+  },
+  {
+   "frame": 1026,
+   "second": 34.17,
+   "world": "lilies",
+   "kind": "bloom",
+   "level": 4,
+   "text": "one bud opens until 1050, as big as a cathedral, petals like glowing sails; it holds its breath until 1067"
+  },
+  {
+   "frame": 1075,
+   "second": 35.8,
+   "world": "lilies",
+   "kind": "CRASH",
+   "level": 5,
+   "text": "the petals fall on the lake: rings start at 1076 dawn, 1080 noon, 1084 sunset, 1088 moon, 1092 autumn, 1096 snow"
+  },
+  {
+   "frame": 1114,
+   "second": 37.1,
+   "world": "lilies",
+   "kind": "lift",
+   "level": 4,
+   "text": "thousands of lilies lift off and dance, pulling threads of water"
+  },
+  {
+   "frame": 1149,
+   "second": 38.27,
+   "world": "lilies",
+   "kind": "dive",
+   "level": 3,
+   "text": "into the golden stamens, pollen like suns; 1171 light opens in the frame"
+  },
+  {
+   "frame": 1201,
+   "second": 40.0,
+   "world": "adam",
+   "kind": "GATE",
+   "level": 3,
+   "text": "out of a sea of clouds, wide air, low golden sun"
+  },
+  {
+   "frame": 1221,
+   "second": 40.67,
+   "world": "adam",
+   "kind": "match",
+   "level": 3,
+   "text": "THE CREATION OF ADAM: two hands as big as mountain ranges, falls of cloud"
+  },
+  {
+   "frame": 1227,
+   "second": 40.87,
+   "world": "adam",
+   "kind": "whoosh",
+   "level": 4,
+   "text": "dive: round the back of the hand, cloud rags race below, flakes of paint as big as roofs"
+  },
+  {
+   "frame": 1333,
+   "second": 44.4,
+   "world": "adam",
+   "kind": "charge",
+   "level": 3,
+   "text": "thunderstorm: sparks jump between the fingertips and never stop again, stones and clouds are pulled up"
+  },
+  {
+   "frame": 1369,
+   "second": 45.6,
+   "world": "adam",
+   "kind": "SILENCE",
+   "level": 5,
+   "text": "everything holds its breath, one centimetre"
+  },
+  {
+   "frame": 1389,
+   "second": 46.27,
+   "world": "adam",
+   "kind": "TOUCH",
+   "level": 5,
+   "text": "THE TOUCH: the big bang of colour, the biggest hit of the film"
+  },
+  {
+   "frame": 1428,
+   "second": 47.57,
+   "world": "adam",
+   "kind": "ring",
+   "level": 4,
+   "text": "the ring of colour races out, wet paint past the lens; 1447 highest point, time almost stops"
+  },
+  {
+   "frame": 1477,
+   "second": 49.2,
+   "world": "adam",
+   "kind": "fall",
+   "level": 3,
+   "text": "we fall with the colours towards the lit glass roof"
+  },
+  {
+   "frame": 1501,
+   "second": 50.0,
+   "world": "storm",
+   "kind": "CRASH",
+   "level": 5,
+   "text": "through the glass roof: the wave of frame 1 stands in the hall as a giant and breaks over us"
+  },
+  {
+   "frame": 1546,
+   "second": 51.5,
+   "world": "storm",
+   "kind": "storm",
+   "level": 4,
+   "text": "houses with lit windows tumble past, burning stars roll through the water and light it from inside"
+  },
+  {
+   "frame": 1576,
+   "second": 52.5,
+   "world": "storm",
+   "kind": "storm",
+   "level": 4,
+   "text": "lilies as big as rooms, sparks, the walls begin to fold"
+  },
+  {
+   "frame": 1602,
+   "second": 53.37,
+   "world": "storm",
+   "kind": "tear",
+   "level": 5,
+   "text": "the hall opens: twelve lit halls round us, ring behind ring, we fall through three of them, a museum without end"
+  },
+  {
+   "frame": 1655,
+   "second": 55.13,
+   "world": "storm",
+   "kind": "SILENCE",
+   "level": 5,
+   "text": "FREEZE, total silence; one clear drop with the whole museum in it, we are pulled back"
+  },
+  {
+   "frame": 1687,
+   "second": 56.2,
+   "world": "storm",
+   "kind": "drop",
+   "level": 4,
+   "text": "the drop touches the floor, one thin ring runs out"
+  },
+  {
+   "frame": 1692,
+   "second": 56.37,
+   "world": "storm",
+   "kind": "REWIND",
+   "level": 5,
+   "text": "everything runs backward, home into its frames, the sea back into its picture (1717 to 1735)"
+  },
+  {
+   "frame": 1735,
+   "second": 57.8,
+   "world": "storm",
+   "kind": "click",
+   "level": 3,
+   "text": "the last frame snaps onto its nail, perfect order, we glide towards the painting of this hall"
+  },
+  {
+   "frame": 1771,
+   "second": 59.0,
+   "world": "storm",
+   "kind": "awake",
+   "level": 3,
+   "text": "in the painting the wave begins to drip, to lean out; we fly in, and the film begins again"
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+"""loads the liquid simulation frame by frame: surface (OpenVDB) and drops (16-bit PLY).  No handlers, no drivers: the file number comes from the Scene Time node.  Owner: hall"""
+from hall_water import *
+from hall_water import _gn
+from hall_fx import key_vis
+BOX0, BOX1 = (-11., -48., -1.), (22., 51., 24.)
+def _path(g, folder, pre, ext, shift=0, clock=None):
+    """string  <folder>/<pre><frame+shift><ext>;  clock(f) = another file number per film frame (runs backward, stands still ...)"""
+    fr = E(g, node(g, "GeometryNodeInputSceneTime").outputs["Frame"]) if clock is None else curve_value(g, "file", *clock)
+    ts = node(g, "FunctionNodeValueToString", data_type="INT"); g.links.new((fr+shift)._m("ROUND").s, ts.inputs[0]); j = node(g, "GeometryNodeStringJoin"); a = node(g, "FunctionNodeInputString"); a.string = folder+"/"+pre; b = node(g, "FunctionNodeInputString"); b.string = ext
+    for s in (b.outputs[0], ts.outputs[0], a.outputs[0]): g.links.new(s, j.inputs["Strings"])
+    return j.outputs[0]
+def add_surface(name, c, folder, pre, spans, shift=0, clock=None, adapt=0., fgain=.55, depth=None, flow=None, smooth=11, chop=(.060, .018), cut=None, near=None, near2=None):
+    g, gi, go = _gn(name); iv = node(g, "GeometryNodeImportVDB"); g.links.new(_path(g, folder, pre, ".vdb", shift, clock), iv.inputs[0]); G = []
+    for n in ("surface", "foam"): q = node(g, "GeometryNodeGetNamedGrid", {"Name": n}, data_type="FLOAT"); g.links.new(iv.outputs[0], q.inputs["Volume"]); G.append(q.outputs["Grid"])
+    gm = node(g, "GeometryNodeGridToMesh"); g.links.new(G[0], gm.inputs["Grid"]); gm.inputs["Threshold"].default_value = 0.; gm.inputs["Adaptivity"].default_value = adapt
+    sg = node(g, "GeometryNodeSampleGrid", data_type="FLOAT"); g.links.new(G[1], sg.inputs["Grid"]); g.links.new(node(g, "GeometryNodeInputPosition").outputs[0], sg.inputs["Position"])
+    st = node(g, "GeometryNodeStoreNamedAttribute", {"Name": "foam"}, data_type="FLOAT", domain="POINT"); mo = gm.outputs[0]
+    if smooth:                                                                  # takes the lumps of the grid out, the big shapes stay
+        bl = node(g, "GeometryNodeBlurAttribute", {"Iterations": smooth, "Weight": 1.}, data_type="FLOAT_VECTOR"); g.links.new(node(g, "GeometryNodeInputPosition").outputs[0], next(i for i in bl.inputs if i.name == "Value" and i.enabled)); s0 = node(g, "GeometryNodeSetPosition"); g.links.new(mo, s0.inputs[0]); g.links.new(next(o for o in bl.outputs if o.enabled), s0.inputs["Position"]); mo = s0.outputs[0]
+    g.links.new(mo, st.inputs[0]); put(g, (E(g, sg.outputs[0])*fgain).clamp(), [i for i in st.inputs if i.name == "Value"][0])
+    ps = out(node(g, "GeometryNodeInputPosition")); lst = st.outputs[0]
+    for nm_, val, ty in (("depth", xyz(g, ps)[2] if depth is None else depth(g, ps), "FLOAT"), ("flow", flow(g, ps) if flow else vm(g, "ADD", ps, vec(g, 0, curve_value(g, "run", lambda f: tau(f)*8., 30, 151), 0)), "FLOAT_VECTOR")):
+        sa = node(g, "GeometryNodeStoreNamedAttribute", {"Name": nm_}, data_type=ty, domain="POINT"); g.links.new(lst, sa.inputs[0]); put(g, val, [i for i in sa.inputs if i.name == "Value" and i.enabled][0]); lst = sa.outputs[0]
+    if near:                                                                    # water close to the lens and higher than the eye goes (ragged edge); only drops fly there
+        oi = node(g, "GeometryNodeObjectInfo", {"Object": bpy.context.scene.camera}, transform_space="RELATIVE"); cp = out(oi, [o_.name for o_ in oi.outputs].index("Location")); ps = out(node(g, "GeometryNodeInputPosition")); nz = noise(g, ps, .55, 4., .6)-.5; mn = (curve_value(g, "near", *near)+nz*4.-vm(g, "DISTANCE", ps, cp, o=1)).min(xyz(g, ps)[2]-xyz(g, cp)[2]+2.3+nz*2.2); mn = mn if near2 is None else mn.max((curve_value(g, "near2", *near2)+nz*4.-vm(g, "DISTANCE", ps, cp, o=1)).min((xyz(g, ps)[0].abs()*-1+5.4+nz*2.).min(xyz(g, ps)[2]-xyz(g, cp)[2]+2.3+nz*2.2))); sf = node(g, "GeometryNodeStoreNamedAttribute", {"Name": "foam"}, data_type="FLOAT", domain="POINT"); g.links.new(lst, sf.inputs[0]); put(g, E(g, node(g, "GeometryNodeInputNamedAttribute", {"Name": "foam"}, data_type="FLOAT").outputs[0]).max(mn.step(-1.3, -.05)), [i_ for i_ in sf.inputs if i_.name == "Value" and i_.enabled][0]); dn = node(g, "GeometryNodeDeleteGeometry", {0: sf.outputs[0]}); put(g, mn.gt(0), dn.inputs["Selection"]); lst = dn.outputs[0]
+    if cut:                                                                     # while the wave of frame 1 still stands, only the splash at its foot is shown, not a second skin round it
+        dc = node(g, "GeometryNodeDeleteGeometry", {0: lst}); put(g, (xyz(g, out(node(g, "GeometryNodeInputPosition")))[2]-curve_value(g, "cut", *cut)).gt(0), dc.inputs["Selection"]); lst = dc.outputs[0]
+    if chop:                                                                    # real waves with sharp crests that run with the water (shape, not only bump), finer than the simulation
+        fw = gattr(g, "flow", "FLOAT_VECTOR"); dp = gattr(g, "depth"); r1 = 1-((noise(g, fw, .62, 2., .5)-.5)*4.4).abs().min(1); r2 = 1-((noise(g, fw, 1.75, 2., .5)-.5)*4.4).abs().min(1); h = ((r1*r1-.4)*chop[0]+(r2*r2-.4)*chop[1])*(dp*1.6-.05).clamp()
+        s1 = node(g, "GeometryNodeSetPosition"); g.links.new(lst, s1.inputs[0]); put(g, vm(g, "SCALE", E(g, node(g, "GeometryNodeInputNormal").outputs[0]), h), s1.inputs["Offset"]); lst = s1.outputs[0]
+        cf = (gattr(g, "foam")+(r1*r1*r1*r1*.34+r2*r2*r2*r2*.16)*noise(g, fw, .23, 2., .5).step(.42, .66)*(dp*1.2-.1).clamp()).clamp(); s2 = node(g, "GeometryNodeStoreNamedAttribute", {"Name": "foam"}, data_type="FLOAT", domain="POINT"); g.links.new(lst, s2.inputs[0]); put(g, cf, [i for i in s2.inputs if i.name == "Value" and i.enabled][0]); lst = s2.outputs[0]      # foam sits on the crests in lines
+    ss = node(g, "GeometryNodeSetShadeSmooth"); g.links.new(lst, ss.inputs[0]); sm = node(g, "GeometryNodeSetMaterial", {"Material": m_flood()}); g.links.new(ss.outputs[0], sm.inputs[0]); g.links.new(sm.outputs[0], go.inputs[0])
+    o = obj(name, bpy.data.meshes.new(name), c); o.data.materials.append(m_flood()); o.modifiers.new("flood", "NODES").node_group = g; key_vis(o, spans); return o
+def add_drops(name, c, folder, pre, spans, shift=0, clock=None, rad=(.0030, .018), box=None, fade=None, free=None):
+    """drops: property s = size (high byte), life (low byte)"""
+    b0, b1 = box or (BOX0, BOX1); g, gi, go = _gn(name); ip = node(g, "GeometryNodeImportPLY"); g.links.new(_path(g, folder, pre, ".ply", shift, clock), ip.inputs[0]); p = out(node(g, "GeometryNodeInputPosition")); k = 1/65535.; q = vm(g, "ADD", vm(g, "MULTIPLY", p, tuple(b*k for b in b1)), b0); st = node(g, "GeometryNodeSetPosition"); g.links.new(ip.outputs[0], st.inputs[0]); put(g, q, st.inputs["Position"])
+    lo = [(c_-(c_*.25)._m("FLOOR")*4) for c_ in xyz(g, p)]; hb = (lo[1]*.5)._m("FLOOR"); u = (lo[0]*8+lo[2]*2+hb+.5)*(1/32.); keep = lo[1]-hb*2      # the fixed number of every drop sits in the lowest bits of its place (sim/embed.py): the order in the file changes from frame to frame
+    st2 = node(g, "GeometryNodeStoreNamedAttribute", {"Name": "u"}, data_type="FLOAT", domain="POINT"); g.links.new(ip.outputs[0], st2.inputs[0]); put(g, u, [i_ for i_ in st2.inputs if i_.name == "Value" and i_.enabled][0]); de = node(g, "GeometryNodeDeleteGeometry", {0: st2.outputs[0]}); put(g, (keep*-1+.5).gt(0), de.inputs["Selection"]); g.links.new(de.outputs[0], st.inputs[0]); u = gattr(g, "u"); r = u*u*u*u*u*(rad[1]-rad[0])+rad[0]
+    r = r*curve_value(g, "fade", *fade) if fade else r; mp = node(g, "GeometryNodeMeshToPoints"); g.links.new(st.outputs[0] if free is None else sight_free(g, st.outputs[0], (u*7.77)._m("FRACT"), *free), mp.inputs["Mesh"]); put(g, r, mp.inputs["Radius"]); g.links.new(drop_skin(g, mp.outputs[0], amax=.0036, vary=u), go.inputs[0])
+    o = obj(name, bpy.data.meshes.new(name), c); o.data.materials.append(m_foamdrop()); o.modifiers.new("drops", "NODES").node_group = g; key_vis(o, spans); return o
