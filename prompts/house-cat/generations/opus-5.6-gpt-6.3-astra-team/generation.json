@@ -1,0 +1,69 @@
+{
+  "label": "Claude Opus 5.6 + GPT-6.3 Astra (agent team)",
+  "model_requested": "Claude Opus 5.6 (director, 4 builders and version 2) and GPT-6.3 Astra (3 builders)",
+  "model_reported": [
+    "claude-opus-5-6",
+    "gpt-6.3-astra"
+  ],
+  "harness": "Claude Code 2.1.354 and Codex 0.180.0 via T3 Code: one director and 7 delegated agents, then the director alone for version 2",
+  "reasoning_effort": "xhigh (Opus builders), high (Astra)",
+  "date": "2026-12-28",
+  "build_time_minutes": 537,
+  "build_time_breakdown_minutes": {
+    "version_1": 377,
+    "version_2": 160
+  },
+  "gpu": "NVIDIA GeForce RTX 5090, plus four rented NVIDIA L40S cards for part of the final render",
+  "blender": "5.2.1 LTS, background mode only",
+  "renderer": "Blender Cycles (OptiX), 64 samples, denoised",
+  "agent_count": 8,
+  "agents": {
+    "claude-opus-5-6": [
+      "director",
+      "cat",
+      "house",
+      "garden",
+      "micro"
+    ],
+    "gpt-6.3-astra": [
+      "beyond",
+      "animals",
+      "camera and sound"
+    ]
+  },
+  "cost_usd": {
+    "agents_version_1_opus": 140.54,
+    "agents_version_1_astra": 231.09,
+    "version_2_opus": 15.55,
+    "cloud_rendering": 19.86,
+    "total": 407.04
+  },
+  "tokens": {
+    "builders_version_1_opus": {
+      "total": 296171655
+    },
+    "builders_version_1_astra": {
+      "input": 453027166,
+      "input_cached": 449865932,
+      "output": 646430
+    },
+    "version_2_opus": {
+      "total": 30800000
+    },
+    "note": "Counted from the session logs. The director's own tokens for version 1 are not included. For Astra, input includes the cached part."
+  },
+  "price_basis": "List prices. Claude Opus 5.6: $4 / 1M input, $20 / 1M output, $8 / 1M one-hour cache write, $0.20 / 1M cache read. GPT-6.3 Astra: $8 / 1M input, $0.40 / 1M cached input, $40 / 1M output",
+  "video": {
+    "file": "house-cat.mp4",
+    "width": 1080,
+    "height": 1350,
+    "fps": 60,
+    "frames": 3498,
+    "duration_seconds": 58.3,
+    "codec": "h264 High, yuv420p, two-pass about 10.6 Mbit/s",
+    "audio": "aac 48 kHz stereo, -16 LUFS",
+    "size_bytes": 79056439
+  },
+  "prompt_note": "prompt.md is the refined version, written after the film from the briefs, the review notes and the changes. It is not the word-for-word text the agents got.",
+  "notes": "build_time_minutes is wall-clock time with all rendering: from the start of the agents to version 1, then from the change request to version 2, the film in this folder."
+}
