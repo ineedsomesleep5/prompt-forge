@@ -1,0 +1,161 @@
+"""Measure the actual written files. Run through tools/q.py run."""
+import sys
+sys.dont_write_bytecode=True
+from edit import (ROOT,OUT,STAGE,STEMS,EV,N,SPF,RATE,path,sample,filterband,peak,rms,db,
+                  sf,true_curve,meter,np)
+import subprocess,csv,re,json
+def ebu(p):
+    result=subprocess.run(["ffmpeg","-hide_banner","-nostats","-i",str(p),"-vn",
+        "-af","ebur128=peak=true:framelog=verbose","-f","null","-"],check=True,
+        stderr=subprocess.PIPE,encoding="utf-8",errors="replace")
+    text=result.stderr.split("Summary:")[-1]
+    return [float(re.search(key+r"\s+(-?[\d.]+)",text)[1]) for key in ("I:","LRA:","Peak:")]
+def check(dest):
+    p=dest/"one_arrow_mix.wav"
+    y,rate=sf.read(p)
+    stems={}
+    for name in (*STEMS,"mix"):
+        file=dest/f"one_arrow_{name}.wav"
+        info=sf.info(file)
+        assert (info.samplerate,info.channels,info.frames,info.subtype)==(RATE,2,N,"PCM_24")
+        if name!="mix": stems[name]=sf.read(file)[0]
+    error=peak(y-sum(stems.values()))
+    assert error==0
+    hold=slice(sample(EV["arrow_stopped"]),sample(EV["real_time"]))
+    black=slice(sample(EV["black"]),None)
+    assert 0<peak(y[hold])<.22
+    assert peak(y[black])>0 and peak(y[-40:])<.0001
+    assert all(peak(v[black])==0 for k,v in stems.items() if k!="flight")
+    assert peak(stems["score"][sample(EV["arrow_stopped"]):])==0
+    alt=dest/"one_arrow_no_score.wav"
+    alternate=sf.read(alt)[0]
+    assert peak(y-stems["score"]-alternate)==0
+    altinfo=sf.info(alt)
+    assert (altinfo.frames,altinfo.channels,altinfo.samplerate,altinfo.subtype)==(N,2,RATE,"PCM_24")
+    alt_lu,_,alt_tp=ebu(alt)
+    assert abs(alt_lu+14)<=.1 and alt_tp<-1
+    alt_cross=db(peak(true_curve(alternate,8)))
+    assert alt_cross<-1
+    print("No score",alt_lu,alt_tp)
+    from metering import sections,describe,max_window
+    table=sections(y)
+    print("\n".join(describe(table)))
+    top,loud=max_window(y)
+    print("Top 500 ms",top,loud)
+    assert 816<=top<=820
+    # The brief uses a mono fold for the half-second comparison.
+    results={row[0]:row for row in table}
+    assert -9.1<results["Battle"][3]<-7.99
+    assert results["Battle"][7]>-16 and results["Battle"][8]>-18
+    assert results["Battle"][9]>results["Bow"][9]
+    assert -12.8<results["Banner"][2]<-11.45
+    assert all(results[n][5]>-6.8 for n in ("Spears","Melee","Banner","Fibres"))
+    air_level=db(rms(stems["weather"][sample(778):sample(805)]))
+    assert -61<air_level<-54
+    assert peak(stems["score"][:sample(EV["release"])])==0
+    assert peak(stems["score"][sample(200):sample(EV["swords"])])==0
+    assert peak(stems["score"][sample(480):sample(EV["points_meet"])])==0
+    assert all(line[6]>.05 for line in table)
+    assert max(peak(v[hold]) for k,v in stems.items() if k not in ("close","weather"))==0
+    ff,lra,tp=ebu(p)
+    li=meter(y)
+    cross=db(peak(true_curve(y,8)))
+    print(f"Integrated {li:.3f} LUFS / {ff:.1f} LUFS, LRA {lra:.1f} LU, {tp:.1f} dBTP, 8x {cross:.3f} dBTP")
+    assert abs(ff+14)<=.1 and abs(li+14)<.08 and max(tp,cross)<-1
+    mono=y.mean(1)
+    phone=filterband(mono,285,5300,4)
+    corr=np.corrcoef(y.T)[0,1]
+    with (dest/"edit.csv").open(encoding="utf8",newline="") as fp:
+        edit=list(csv.DictReader(fp))
+    markers={"release":"snap","nock_leaves_string":"twang","swords":"blade","banner_touch":"mitt",
+             "points_meet":"blade","hand_shut":"mitt","real_time":"blade","blink":"bead"}
+    rows=["# ONE ARROW / sound QC","",
+          f"The print runs {len(y)/RATE:.3f} seconds ({N:,} stereo sample frames). "
+          "All eight WAVs are 48 kHz, 24-bit integer PCM. The sum of the six stems is sample-identical to the mix.",
+          "",f"FFmpeg EBU R128 measured {ff:.1f} LUFS integrated, {lra:.1f} LU loudness range and {tp:.1f} dBTP. "
+          f"A separate measurement gave {li:.3f} LUFS integrated and {cross:.2f} dBTP at 8x oversampling.",
+          "",f"Stereo correlation is {corr:.2f}. Mono fold-down is {meter(mono):.1f} LUFS. "
+          f"A mono speaker simulation with 285 Hz and 5.3 kHz cutoffs measures {meter(phone):.1f} LUFS.",
+          "",f"The alternate is the exact sum of the five effects stems. FFmpeg measured {alt_lu:.1f} LUFS and {alt_tp:.1f} dBTP. The independent 8× true peak is {alt_cross:.2f} dBTP.",
+          "",f"The loudest continuous 500 ms begins at frame {top:.3f} and measures {loud:.2f} dBFS RMS. "
+          f"The air alone under the hold measures {air_level:.1f} dBFS over frames 778–804.",
+          "","The score cuts at frame 776. The hold contains air, a heartbeat, leather and one spark. Only the ring in the flight stem survives black at frame 847.",
+          "","## Level and width","",
+          "RMS uses both channels. Mid and Side are half the channel sum and difference. S/M gives side level relative to mid. "
+          "Bass and phone measurements use the mono fold. All absolute levels are in dBFS.","",*describe(table),
+          "","## Attacks","",
+          "Frame 1 starts at sample zero. Attack is the first sample at 20% of the isolated source peak "
+          "before reflection and linked gain. Pre and Peak measure the printed stem over the prior 20 ms "
+          "and first frame respectively. The last two columns are mono 150 Hz to 2 kHz and simulated phone RMS "
+          "over the first frame of the complete mix.",
+          "","| Cue | Frame | Time (s) | Stem / cue | Pre RMS (dBFS) | Attack (ms) | Peak (dBFS) | Mids | Phone |",
+          "|---|---:|---:|---|---:|---:|---:|---:|---:|"]
+    mid=filterband(mono,150,2000,4)
+    for key,tag in markers.items():
+        f=EV[key]
+        start=sample(f)
+        bus={"real_time":"battle","blink":"close","nock_leaves_string":"flight"}.get(key,"impacts")
+        hit=stems[bus][start:start+SPF]
+        record=next(x for x in edit if x["source"]==tag and x["stem"]==bus and float(x["start_frame"])==f)
+        first=sample(float(record["dry_attack_frame"]))-start
+        assert 0<=first<SPF and peak(hit)>.001
+        pre=db(rms(stems[bus][start-960:start]))
+        row=f"| {key.replace('_',' ')} | {f} | {start/RATE:.5f} | {bus} / {tag} | {pre:.1f} | {1000*first/RATE:.2f} | {db(peak(hit)):.1f} | {db(rms(mid[start:start+SPF])):.1f} | {db(rms(phone[start:start+SPF])):.1f} |"
+        rows.append(row)
+        print(row)
+    rows+=["","## Secondary details","",
+           "The first broken thread and two short accents use trims with a lead-in. These times "
+           "measure the isolated recording at its actual playback speed.",
+           "","| Detail | Picture frame | Measurement | Sound frame | Offset (ms) |",
+           "|---|---:|---|---:|---:|"]
+    timings=json.loads((dest/"motion.json").read_text(encoding="utf8"))
+    details=[
+        ("First tear",EV["banner_touch"]+7,"impacts","rip","attack"),
+        ("Feathers clear the cloth",EV["banner_through"],"impacts","banner","peak"),
+        ("Look into lens",EV["blink"]+6,"close","hide","peak")]
+    glove=timings.get("glove")
+    if glove:
+        details[2:2]=[("Arm rising",glove["whip"],"close","swish","peak"),
+                      ("First contact",glove["contact"],"close","leather","attack"),
+                      ("Fingers closed",glove["closed"],"impacts","snap","peak")]
+    for title,target,bus,src,which in details:
+        times=[float(x["dry_"+which+"_frame"]) for x in edit if x["stem"]==bus and x["source"]==src]
+        actual=min(times,key=lambda t:abs(t-target))
+        assert abs(actual-target)<1
+        rows.append(f"| {title} | {target} | {which} | {actual:.4f} | {1000*(actual-target)/path.FPS:+.2f} |")
+    cues=timings.get("spear_cues",[])
+    if cues:
+        nearest=max(cues,key=lambda r:abs(r[2]-r[0]))
+        delta=abs(nearest[2]-nearest[0])
+        assert delta<1,nearest
+        rows+=["",f"All {len(cues)} lateral spear passes peak within one frame of closest approach. "
+               f"The largest difference is {delta:.3f} frame at frame {nearest[0]}. "
+               "The individual dry peaks are in the motion file under `spear_cues`."]
+    actors=timings.get("actors",{})
+    if actors:
+        rows+=["","## Lower camera","",
+               "The animation was sampled at eighth-frame intervals. The first two rows follow the men. "
+               "The last two follow the same spear, first past the arrow and then past the lens. "
+               "Both passes use air with no collision.",
+               "","| Approach | Distance (m) | Nearest frame | Sound | Dry peak | Offset (ms) |",
+               "|---|---:|---:|---|---:|---:|"]
+        for who,part,bus,src,title in [
+            ("LISTEN","hat","close","cloth","Right hat"),
+            ("TURNER","mouth","close","breath2","Left breath"),
+            ("LOWER","point","flight","swish","Point over shaft"),
+            ("LOWER","shaft","flight","staff","Lens over shaft")]:
+            target,dist=actors[who][part][:2]
+            peaks=[float(x["dry_peak_frame"]) for x in edit if x["stem"]==bus and x["source"]==src]
+            actual=min(peaks,key=lambda t:abs(t-target))
+            assert abs(actual-target)<1,(who,target,actual)
+            rows.append(f"| {title} | {dist:.3f} | {target:.3f} | {src} | {actual:.4f} | {1000*(actual-target)/path.FPS:+.2f} |")
+    rows+=["","## Beat measurements","","| Beat | Frames | RMS dBFS | Peak dBFS | Phone RMS | Correlation |",
+           "|---|---|---:|---:|---:|---:|"]
+    for key,(lo,hi) in path.BEATS.items():
+        sel=slice(sample(lo),sample(hi+1))
+        x=y[sel]
+        row=f"| {key} | {lo}–{hi} | {db(rms(x)):.1f} | {db(peak(x)):.1f} | {db(rms(phone[sel])):.1f} | {np.corrcoef(x.T)[0,1]:.2f} |"
+        rows.append(row)
+        print(row)
+    (dest/"QC.md").write_text("\n".join(rows)+"\n",encoding="utf-8")
+if __name__=="__main__": check(STAGE if "--stage" in sys.argv else OUT)

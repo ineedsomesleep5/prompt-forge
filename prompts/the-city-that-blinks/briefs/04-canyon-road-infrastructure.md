@@ -1,0 +1,5 @@
+# Canyon road infrastructure
+
+[All assignments](README.md) · [Direction and revisions](../feedback.md)
+
+Create one premium Blender 5.2 Python module src/canyon_road.py, build(ctx), for the first 2s of 'The City That Blinks', photoreal adrenaline flythrough a future city transforming into an eye. Project {{FOLDER}}. Strictly NO rendering, media generation, previews or screenshots, no children. Only code and syntax/data checks. Read src/CONTRACT.md once available shortly and conform exactly. Units metres X ±28, Y -1320..-365 Z=0..12. Camera X0,Y -1160→-590, Z72→120 flies +Y. Build obsessively engineered divided expressway, worn wet tarmac, changing reflected dawn highlights, lane markings interrupted at joints, ribbed service platforms, inset conduits, concrete barriers, tiny restrained warm running lights. Inspired by real Tokyo expressways, lived-in with varied wear. No text or neon strips. Efficient batched geometry, avoid z-fighting, own only this module. Keep renderer under RTX 5090 budget. Return usage and checks.

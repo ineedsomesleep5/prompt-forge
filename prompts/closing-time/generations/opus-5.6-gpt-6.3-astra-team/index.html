@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101416">
+<title>Closing Time · Agent Demos</title>
+<meta name="description" content="The lights come back on in a mall that closed thirty years ago. A one-minute Blender film in one continuous take.">
+<meta property="og:title" content="Closing Time">
+<meta property="og:image" content="https://raw.githubusercontent.com/RezAIT00/agent-demos/main/prompts/closing-time/generations/opus-5.6-gpt-6.3-astra-team/stills/f0781.png">
+<style>
+  * { box-sizing: border-box }
+  :root { color-scheme: dark; background: #101416; color: #f6f1e8; font-family: system-ui, sans-serif }
+  body { margin: 0; min-height: 100svh; display: grid; place-items: center }
+  main { width: min(100%, calc((100svh - 186px) * 16 / 9 + 32px)); min-width: min(100%, 340px); padding: 16px }
+  header, footer { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: 6px 18px }
+  h1 { font-size: 1.5rem; font-weight: 650; letter-spacing: -.02em; margin: 0 }
+  header { margin-bottom: 12px }
+  header span, small { color: #c2c7c7; font-size: .85rem }
+  video { display: block; width: 100%; aspect-ratio: 16/9; height: auto; background: #0b0906; border-radius: 6px }
+  footer { margin-top: 12px; font-size: .9rem; justify-content: flex-start }
+  small { display: block; margin-top: 10px; font-size: .78rem }
+  a { color: #edbf8d; text-underline-offset: .25em }
+  a:hover, a:focus-visible { color: #fff }
+</style>
+</head>
+<body>
+<main>
+  <header><h1>Closing Time</h1><span>60 seconds · 1080p · 24 fps · with sound</span></header>
+  <p id="warning"><strong>Flashing lights.</strong> The fluorescent lamps flicker at start-up. The escalator flickers at 0:26–0:27 and the photo booth flashes four times at 0:28–0:30.</p>
+  <video controls playsinline preload="none" poster="stills/f0001.png" width="1920" height="1080" aria-label="Closing Time, an empty mall comes back to life at night" aria-describedby="warning">
+    <source src="https://raw.githubusercontent.com/RezAIT00/agent-demos/main/prompts/closing-time/generations/opus-5.6-gpt-6.3-astra-team/closing-time.mp4" type="video/mp4">
+    <a href="https://raw.githubusercontent.com/RezAIT00/agent-demos/main/prompts/closing-time/generations/opus-5.6-gpt-6.3-astra-team/closing-time.mp4">Open the film</a>
+  </video>
+  <footer>
+    <a href="https://github.com/RezAIT00/agent-demos/blob/main/prompts/closing-time/prompt.md">Read the prompts</a>
+    <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/closing-time">How it was made</a>
+    <a href="https://github.com/RezAIT00/agent-demos/releases/tag/closing-time-scene">Scenes and full-quality film</a>
+    <a href="https://github.com/RezAIT00/agent-demos/blob/main/prompts/closing-time/generations/opus-5.6-gpt-6.3-astra-team/CREDITS.md">Credits</a>
+    <a href="https://rezait00.github.io/agent-demos/#closing-time">All demos</a>
+  </footer>
+</main>
+</body>
+</html>

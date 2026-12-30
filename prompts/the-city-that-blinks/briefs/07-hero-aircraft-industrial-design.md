@@ -1,0 +1,5 @@
+# Hero aircraft industrial design
+
+[All assignments](README.md) · [Direction and revisions](../feedback.md)
+
+Own the first-frame hero object for a movie-quality Cycles shot. Write Blender 5.2 Python src/aircraft.py build(ctx) under {{FOLDER}}. Read upcoming src/CONTRACT.md. NO renders, previews or media generation of any sort; code and numeric checks only. No children. Original photoreal civilian pursuit aircraft cruising +Y at X=-9,Y=-1100 at t=0, camera x0 y-1160 z72 in fast pursuit, passing it, then lifting out of a megacity. Real silhouette distinguishable instantly from behind, fuselage sleek compound curvature and layered engine nacelles, subtle worn ochre rescue paint, graphite carbon details, recessed heat staining, rivets, glazing, functional small red strobes/practicals for depth. Avoid simplistic primitives and toy style. Credible aerodynamics, bank, weight, clearance, navigation lights. Batched meshes efficient, hero fidelity in first 1s. Check dims and return notes for director.

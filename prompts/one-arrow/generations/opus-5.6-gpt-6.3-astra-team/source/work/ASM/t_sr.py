@@ -1,0 +1,4 @@
+"""SCENE.blend --python work/ASM/t_sr.py -- R07 554,625   seam frames of a SAVED section with the farm's settings, half size, 32 samples -> work/ASM/seam/<sec>_<f>.exr"""
+import bpy, sys, os, json; ROOT = os.getcwd(); sys.path[:0] = [ROOT + "/render", ROOT + "/core"]; import finalset, farm
+a = sys.argv[sys.argv.index("--") + 1:]; sec = a[0]; s = bpy.context.scene; finalset.apply(s, {**farm.table(sec, {}), "samples": 32}); r = s.render; r.resolution_percentage = 50; r.use_simplify = True; r.simplify_subdivision_render = 6; s.cycles.texture_limit_render = "2048"; os.makedirs("work/ASM/seam", exist_ok=True); r.use_persistent_data = False; SH = json.loads(s["shutter"])
+for f in map(int, a[1].split(",")): s.frame_set(f); r.motion_blur_shutter = SH.get(str(f), .5); r.filepath = ROOT + f"/work/ASM/seam/{sec}_{f:04d}.exr"; bpy.ops.render.render(write_still=True); print("SR", sec, f, flush=True)

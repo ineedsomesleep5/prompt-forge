@@ -1,0 +1,7 @@
+P = "{{FOLDER}}/seats/SHOPS/lib.py"; l = open(P, encoding="utf8").read()
+def rep(t, x, y): assert t.count(x) == 1, (t.count(x), x); return t.replace(x, y)
+l = rep(l, 'bpy.data.images.load(f"{TEX}/{img}.png", check_existing=True)', 'bpy.data.images.load(f"{TEX}/{img}_names.png" if "names=1" in sys.argv and os.path.exists(f"{TEX}/{img}_names.png") else f"{TEX}/{img}.png", check_existing=True)')
+l = rep(l, "    if back is not None:\n        off =", "    if back is not None and follow:                            # print and back split along the same diagonal, otherwise they cut through each other in a roll\n        g.F.pop(); T3 = np.vstack([F[:, [0, 1, 2]], F[:, [0, 2, 3]]]); g.F.append((T3 + g.n - len(P), mat, tu[T3].reshape(-1, 2), True)); F = T3\n    if back is not None:\n        off =")
+import re; m = re.search(r"^import .*$", l, re.M).group(0)
+if "import os" not in l and " os" not in m: l = l.replace(m, m + "\nimport os", 1)
+open(P, "w", encoding="utf8", newline="\n").write(l)

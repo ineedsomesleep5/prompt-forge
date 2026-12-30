@@ -1,0 +1,9 @@
+"""heads from behind and from the side, eight seeds, CPU"""
+import sys; sys.path[:0] = ['core', 'work/ARMY']; from common import *; import numpy as np, parts as Q, amats; from soldier import tomesh
+reset(); s = setup_render(w=1400, h=560, spp=14); m = amats.all_(); hk = ["cone", "bowl", "straw", "fuji", "wide", "cone", "straw", "bowl"]
+for j, seed in enumerate((100, 105, 111, 122, 123, 184, 186, 110)):
+    r = Q.rng(seed); c = [(.095, .045, .027), (.085, .078, .070), (.050, .034, .027), (.19, .155, .115)][j % 4]; mb = Q.PB(); Q.jacket(mb, m, c, seed, 0, lo=1.2, loose=True); Q.head(mb, m, c, seed, 0); h = Q.hat(mb, m, hk[j], (.185, .155, .112) if hk[j] == "straw" else (.02, .02, .02), seed, (5, 3), 0)
+    if j % 2: Q.flap(mb, m, [(.050, .034, .027), (.12, .10, .08)][j // 2 % 2], seed, 0, h["R"], (0, 0), L=r.uniform(.15, .22))
+    V = np.concatenate(mb.v); uv = np.concatenate(mb.uv); me = tomesh("h", V, np.concatenate(mb.f), np.concatenate(mb.m), mb.mats, dict(rco=V, pc=np.concatenate(mb.c), wear=np.concatenate(mb.w), rnd=np.concatenate(mb.r), cuv=np.c_[uv, uv[:, :1] * 0], oz=V[:, 2])); o = bpy.data.objects.new("h", me); o["rnd"] = j / 8 + .05; o.location.x = (j % 4) * .62; o.location.y = (j // 4) * 0; o.location.z = -(j // 4) * .66; o.rotation_euler[2] = .35 * (j % 3 - 1); s.collection.objects.link(o)
+w = bpy.data.worlds.new("W"); s.world = w; w.use_nodes = True; bg = next(x for x in w.node_tree.nodes if x.type == 'BACKGROUND'); bg.inputs[0].default_value = (.5, .58, .7, 1); bg.inputs[1].default_value = .5; area("K", (4, -3, 3), (.9, 0, 1.4), 1.5, 260, (1, .65, .4)); area("F", (-2, 4, 3), (.9, 0, 1.4), 2, 60, (.7, .8, 1))
+s.cycles.device = "CPU"; s.cycles.denoiser = "OPENIMAGEDENOISE"; s.render.threads_mode = "FIXED"; s.render.threads = 10; camera((.95, 4.2, 1.52), (.95, 0, 1.36), 55); render('stills/ARMY/heads.png'); camera((.95, -4.2, 1.52), (.95, 0, 1.36), 55); render('stills/ARMY/headsF.png')

@@ -1,0 +1,191 @@
+{
+  "A": {
+    "first": 1,
+    "last": 96,
+    "name": "Clock",
+    "omit": [
+      "FOOD",
+      "DECAY.FOOD",
+      "DECAY.WEST",
+      "SMALL.FOOD"
+    ],
+    "omit_prefix": [
+      "TABLE_hero_",
+      "TABLE_lint",
+      "TABLE_cup",
+      "TABLE_coffee",
+      "TABLE_bubbles",
+      "TABLE_drip",
+      "TABLE_steam",
+      "TABLE_mist",
+      "DECAY_round_spectacles",
+      "DECAY_plastic_broom"
+    ]
+  },
+  "B": {
+    "first": 97,
+    "last": 276,
+    "name": "Revelation",
+    "omit": [
+      "FOOD",
+      "DECAY.FOOD",
+      "DECAY.WEST",
+      "SMALL.FOOD"
+    ],
+    "omit_prefix": [
+      "TABLE_hero_",
+      "TABLE_lint",
+      "TABLE_cup",
+      "TABLE_coffee",
+      "TABLE_bubbles",
+      "TABLE_drip",
+      "TABLE_steam",
+      "TABLE_mist",
+      "DECAY_round_spectacles",
+      "DECAY_plastic_broom"
+    ]
+  },
+  "C": {
+    "first": 277,
+    "last": 420,
+    "name": "Records and TVs",
+    "omit": [
+      "FOOD",
+      "DECAY.FOOD",
+      "DECAY.WEST",
+      "CLOCK",
+      "SMALL.FOOD"
+    ],
+    "omit_prefix": [
+      "TABLE_hero_",
+      "TABLE_lint",
+      "TABLE_cup",
+      "TABLE_coffee",
+      "TABLE_bubbles",
+      "TABLE_drip",
+      "TABLE_steam",
+      "TABLE_mist",
+      "DECAY_tree_",
+      "DECAY_ivy_",
+      "DECAY_cardboard_box_",
+      "DECAY_fountain_water",
+      "CUP_dusty",
+      "DECAY_DRIP_01"
+    ],
+    "court_min_x": 5.8
+  },
+  "D": {
+    "first": 421,
+    "last": 576,
+    "name": "Fashion and arcade",
+    "omit": [
+      "FOOD",
+      "DECAY.FOOD",
+      "DECAY.WEST",
+      "CLOCK",
+      "DECAY.COURT",
+      "SMALL.FOOD"
+    ],
+    "omit_prefix": [
+      "TABLE_hero_",
+      "TABLE_lint",
+      "TABLE_cup",
+      "TABLE_coffee",
+      "TABLE_bubbles",
+      "TABLE_drip",
+      "TABLE_steam",
+      "TABLE_mist"
+    ]
+  },
+  "E": {
+    "first": 577,
+    "last": 744,
+    "name": "Escalator",
+    "omit": [
+      "FOOD",
+      "DECAY.FOOD",
+      "SMALL.FOOD"
+    ],
+    "omit_prefix": [
+      "TABLE_hero_",
+      "TABLE_lint",
+      "TABLE_cup",
+      "TABLE_coffee",
+      "TABLE_bubbles",
+      "TABLE_drip",
+      "TABLE_steam",
+      "TABLE_mist",
+      "DECAY_cardboard_box",
+      "DECAY_round_spectacles",
+      "DECAY_green_COURT",
+      "DECAY_tree_leaves",
+      "DECAY_webs_COURT",
+      "DECAY_wheelchair",
+      "CUP_dusty",
+      "SHOPS_FASHION_mann_"
+    ]
+  },
+  "F": {
+    "first": 745,
+    "last": 864,
+    "name": "Westward view",
+    "omit": [
+      "FOOD",
+      "DECAY.FOOD",
+      "SMALL.FOOD"
+    ],
+    "omit_prefix": [
+      "TABLE_hero_",
+      "TABLE_lint",
+      "TABLE_cup",
+      "TABLE_coffee",
+      "TABLE_bubbles",
+      "TABLE_drip",
+      "TABLE_steam",
+      "TABLE_mist",
+      "DECAY_cardboard_box",
+      "DECAY_round_spectacles",
+      "DECAY_green_COURT",
+      "DECAY_tree_leaves",
+      "DECAY_webs_COURT",
+      "DECAY_wheelchair",
+      "CUP_dusty",
+      "SHOPS_FASHION_mann_"
+    ]
+  },
+  "G": {
+    "first": 865,
+    "last": 1104,
+    "name": "Food court",
+    "omit": [
+      "CLOCK",
+      "DECAY.WEST",
+      "DECAY.COURT",
+      "DECAY.CONC",
+      "DECAY.ESC",
+      "SHOPS.CONC.RECORD",
+      "SHOPS.CONC.TV"
+    ],
+    "omit_prefix": [
+      "SHOPS_FASHION_mann_",
+      "TABLE_lint",
+      "TABLE_bubbles"
+    ]
+  },
+  "H": {
+    "first": 1105,
+    "last": 1440,
+    "name": "Table",
+    "omit": [
+      "CLOCK",
+      "DECAY.WEST",
+      "DECAY.COURT",
+      "DECAY.CONC",
+      "DECAY.ESC",
+      "SCREENS",
+      "SHOPS.CONC",
+      "RIDE"
+    ],
+    "omit_prefix": []
+  }
+}

@@ -1,0 +1,8543 @@
+[
+{
+"name": "SHELL_COURT_BAR_0",
+"ev": "COURT_BAR",
+"kind": "mercury",
+"fate": "ok",
+"on": 169,
+"off": 1261,
+"hits": [
+169
+],
+"pos": [
+5.38,
+2.85,
+9.49
+]
+},
+{
+"name": "SHELL_COURT_BAR_1",
+"ev": "COURT_BAR",
+"kind": "mercury",
+"fate": "dead",
+"on": 169,
+"off": 1261,
+"hits": [],
+"pos": [
+1.35,
+6.88,
+9.49
+]
+},
+{
+"name": "SHELL_COURT_BAR_2",
+"ev": "COURT_BAR",
+"kind": "mercury",
+"fate": "ok",
+"on": 169,
+"off": 1261,
+"hits": [
+169
+],
+"pos": [
+-4.35,
+6.88,
+9.49
+]
+},
+{
+"name": "SHELL_COURT_BAR_3",
+"ev": "COURT_BAR",
+"kind": "mercury",
+"fate": "ok",
+"on": 169,
+"off": 1261,
+"hits": [
+169
+],
+"pos": [
+-8.38,
+2.85,
+9.49
+]
+},
+{
+"name": "SHELL_COURT_BAR_4",
+"ev": "COURT_BAR",
+"kind": "mercury",
+"fate": "dead",
+"on": 169,
+"off": 1261,
+"hits": [],
+"pos": [
+-8.38,
+-2.85,
+9.49
+]
+},
+{
+"name": "SHELL_COURT_BAR_5",
+"ev": "COURT_BAR",
+"kind": "mercury",
+"fate": "ok",
+"on": 169,
+"off": 1261,
+"hits": [
+169
+],
+"pos": [
+-4.35,
+-6.88,
+9.49
+]
+},
+{
+"name": "SHELL_COURT_BAR_6",
+"ev": "COURT_BAR",
+"kind": "mercury",
+"fate": "dead",
+"on": 169,
+"off": 1261,
+"hits": [],
+"pos": [
+1.35,
+-6.88,
+9.49
+]
+},
+{
+"name": "SHELL_COURT_BAR_7",
+"ev": "COURT_BAR",
+"kind": "mercury",
+"fate": "ok",
+"on": 169,
+"off": 1261,
+"hits": [
+169
+],
+"pos": [
+5.38,
+-2.85,
+9.49
+]
+},
+{
+"name": "SHELL_COURT_S_0",
+"ev": "COURT_S",
+"kind": "mercury",
+"fate": "ok",
+"on": 173,
+"off": 1261,
+"hits": [
+173
+],
+"pos": [
+-3.6,
+-7.7,
+4.29
+]
+},
+{
+"name": "SHELL_COURT_S_1",
+"ev": "COURT_S",
+"kind": "mercury",
+"fate": "dead",
+"on": 173,
+"off": 1261,
+"hits": [],
+"pos": [
+0.6,
+-7.7,
+4.29
+]
+},
+{
+"name": "SHELL_COURT_N_0",
+"ev": "COURT_N",
+"kind": "mercury",
+"fate": "ok",
+"on": 170,
+"off": 1261,
+"hits": [
+170
+],
+"pos": [
+-3.6,
+7.7,
+4.29
+]
+},
+{
+"name": "SHELL_COURT_N_1",
+"ev": "COURT_N",
+"kind": "mercury",
+"fate": "ok",
+"on": 170,
+"off": 1261,
+"hits": [
+170
+],
+"pos": [
+0.6,
+7.7,
+4.29
+]
+},
+{
+"name": "SHELL_FOUNTAIN_01",
+"ev": "FOUNTAIN_01",
+"kind": "halogen",
+"fate": "ok",
+"on": 195,
+"off": 1261,
+"hits": [
+195
+],
+"pos": [
+3.35,
+2.29,
+0.26
+]
+},
+{
+"name": "SHELL_POOLGLOW_01",
+"ev": "FOUNTAIN_01",
+"kind": "halogen",
+"fate": "ok",
+"on": 195,
+"off": 1261,
+"hits": [
+195
+],
+"pos": [
+3.83,
+2.65,
+0.31
+]
+},
+{
+"name": "SHELL_FOUNTAIN_02",
+"ev": "FOUNTAIN_02",
+"kind": "halogen",
+"fate": "ok",
+"on": 201,
+"off": 1261,
+"hits": [
+201
+],
+"pos": [
+4.38,
+1.87,
+0.26
+]
+},
+{
+"name": "SHELL_POOLGLOW_02",
+"ev": "FOUNTAIN_02",
+"kind": "halogen",
+"fate": "ok",
+"on": 201,
+"off": 1261,
+"hits": [
+201
+],
+"pos": [
+4.17,
+2.44,
+0.31
+]
+},
+{
+"name": "SHELL_FOUNTAIN_03",
+"ev": "FOUNTAIN_03",
+"kind": "halogen",
+"fate": "ok",
+"on": 211,
+"off": 1261,
+"hits": [
+211
+],
+"pos": [
+5.0,
+3.13,
+0.26
+]
+},
+{
+"name": "SHELL_POOLGLOW_03",
+"ev": "FOUNTAIN_03",
+"kind": "halogen",
+"fate": "ok",
+"on": 211,
+"off": 1261,
+"hits": [
+211
+],
+"pos": [
+4.44,
+2.89,
+0.31
+]
+},
+{
+"name": "SHELL_DIRECTORY",
+"ev": "COURT_S",
+"kind": "sign",
+"fate": "ok",
+"on": 173,
+"off": 1261,
+"hits": [
+173,
+178,
+182,
+187
+],
+"pos": [
+6.62,
+-3.26,
+1.26
+]
+},
+{
+"name": "SHELL_B1_S_Rs",
+"ev": "B1_S",
+"kind": "tube",
+"fate": "ends",
+"on": 158,
+"off": 1273,
+"hits": [
+158,
+166,
+232,
+441,
+518,
+679,
+898,
+1090,
+1222
+],
+"pos": [
+9.5,
+-4.8,
+4.2
+]
+},
+{
+"name": "SHELL_B1_N_Ls",
+"ev": "B1_N",
+"kind": "tube",
+"fate": "ok",
+"on": 160,
+"off": 1273,
+"hits": [
+168,
+177,
+185,
+189
+],
+"pos": [
+9.5,
+4.8,
+4.2
+]
+},
+{
+"name": "SHELL_B2_S_Rs",
+"ev": "B2_S",
+"kind": "tube",
+"fate": "ends",
+"on": 145,
+"off": 1285,
+"hits": [
+145,
+154,
+161,
+222,
+447,
+552,
+750,
+928,
+966,
+1168,
+1252
+],
+"pos": [
+13.5,
+-4.8,
+4.25
+]
+},
+{
+"name": "SHELL_B2_N_Ls",
+"ev": "B2_N",
+"kind": "tube",
+"fate": "ok",
+"on": 147,
+"off": 1285,
+"hits": [
+152,
+159,
+168,
+172,
+176
+],
+"pos": [
+13.5,
+4.8,
+4.2
+]
+},
+{
+"name": "SHELL_B3_S_Rs",
+"ev": "B3_S",
+"kind": "tube",
+"fate": "ok",
+"on": 137,
+"off": 1297,
+"hits": [
+141,
+150,
+155
+],
+"pos": [
+17.5,
+-4.8,
+4.2
+]
+},
+{
+"name": "SHELL_B3_N_Ls",
+"ev": "B3_N",
+"kind": "tube",
+"fate": "flutter",
+"on": 134,
+"off": 1297,
+"hits": [
+134,
+143,
+153,
+158,
+165,
+169
+],
+"pos": [
+17.5,
+4.8,
+4.2
+]
+},
+{
+"name": "SHELL_B4_S_Rs",
+"ev": "B4_S",
+"kind": "tube",
+"fate": "dies",
+"on": 124,
+"off": 1309,
+"hits": [
+132,
+139,
+146,
+153,
+158,
+163,
+261,
+283,
+288,
+628,
+896,
+1125
+],
+"pos": [
+21.5,
+-4.8,
+4.2
+]
+},
+{
+"name": "SHELL_B4_N_Ls",
+"ev": "B4_N",
+"kind": "tube",
+"fate": "dead",
+"on": 121,
+"off": 1309,
+"hits": [],
+"pos": [
+21.5,
+4.8,
+4.2
+]
+},
+{
+"name": "SHELL_B5_S_Rs",
+"ev": "B5_S",
+"kind": "tube",
+"fate": "ok",
+"on": 111,
+"off": 1321,
+"hits": [
+112,
+117,
+125,
+132,
+139
+],
+"pos": [
+25.5,
+-4.8,
+4.2
+]
+},
+{
+"name": "SHELL_B5_N_Ls",
+"ev": "B5_N",
+"kind": "tube",
+"fate": "ok",
+"on": 113,
+"off": 1321,
+"hits": [
+119,
+124,
+131,
+138
+],
+"pos": [
+25.5,
+4.8,
+4.2
+]
+},
+{
+"name": "SHELL_ESC_S_Rs",
+"ev": "ESC_S",
+"kind": "tube",
+"fate": "flutter",
+"on": 97,
+"off": 1333,
+"hits": [
+100,
+106,
+111,
+117
+],
+"pos": [
+33.5,
+-4.8,
+4.2
+]
+},
+{
+"name": "SHELL_ESC_N_Ls",
+"ev": "ESC_N",
+"kind": "tube",
+"fate": "ok",
+"on": 99,
+"off": 1333,
+"hits": [
+106,
+114,
+121,
+124,
+130
+],
+"pos": [
+33.5,
+4.8,
+4.2
+]
+},
+{
+"name": "SHELL_B1_BAR_0",
+"ev": "B1_BAR",
+"kind": "tube",
+"fate": "ok",
+"on": 157,
+"off": 1273,
+"hits": [
+157,
+163,
+171,
+176,
+181
+],
+"pos": [
+9.5,
+-2.2,
+9.1
+]
+},
+{
+"name": "SHELL_B1_BAR_1",
+"ev": "B1_BAR",
+"kind": "tube",
+"fate": "ok",
+"on": 157,
+"off": 1273,
+"hits": [
+157,
+164,
+172
+],
+"pos": [
+9.5,
+0.0,
+9.1
+]
+},
+{
+"name": "SHELL_B1_BAR_2",
+"ev": "B1_BAR",
+"kind": "tube",
+"fate": "dead",
+"on": 157,
+"off": 1273,
+"hits": [],
+"pos": [
+9.5,
+2.2,
+8.94
+]
+},
+{
+"name": "SHELL_B2_BAR_0",
+"ev": "B2_BAR",
+"kind": "tube",
+"fate": "dead",
+"on": 145,
+"off": 1285,
+"hits": [],
+"pos": [
+13.5,
+-2.2,
+9.1
+]
+},
+{
+"name": "SHELL_B2_BAR_1",
+"ev": "B2_BAR",
+"kind": "tube",
+"fate": "ok",
+"on": 145,
+"off": 1285,
+"hits": [
+145,
+153,
+158,
+165,
+170,
+173
+],
+"pos": [
+13.5,
+0.0,
+9.1
+]
+},
+{
+"name": "SHELL_B2_BAR_2",
+"ev": "B2_BAR",
+"kind": "tube",
+"fate": "flutter",
+"on": 145,
+"off": 1285,
+"hits": [
+145,
+155,
+161,
+165,
+170
+],
+"pos": [
+13.5,
+2.2,
+9.1
+]
+},
+{
+"name": "SHELL_B3_BAR_0",
+"ev": "B3_BAR",
+"kind": "tube",
+"fate": "ok",
+"on": 133,
+"off": 1297,
+"hits": [
+136,
+143,
+150
+],
+"pos": [
+17.5,
+-2.2,
+9.1
+]
+},
+{
+"name": "SHELL_B3_BAR_1",
+"ev": "B3_BAR",
+"kind": "tube",
+"fate": "ok",
+"on": 133,
+"off": 1297,
+"hits": [
+133,
+141,
+147,
+152,
+157
+],
+"pos": [
+17.5,
+0.0,
+9.1
+]
+},
+{
+"name": "SHELL_B3_BAR_2",
+"ev": "B3_BAR",
+"kind": "tube",
+"fate": "ok",
+"on": 133,
+"off": 1297,
+"hits": [
+133,
+139,
+147
+],
+"pos": [
+17.5,
+2.2,
+9.1
+]
+},
+{
+"name": "SHELL_B4_BAR_0",
+"ev": "B4_BAR",
+"kind": "tube",
+"fate": "dies",
+"on": 121,
+"off": 1309,
+"hits": [
+121,
+126,
+131,
+135,
+235,
+249,
+494,
+651,
+971,
+1300
+],
+"pos": [
+21.5,
+-2.2,
+9.1
+]
+},
+{
+"name": "SHELL_B4_BAR_1",
+"ev": "B4_BAR",
+"kind": "tube",
+"fate": "dead",
+"on": 121,
+"off": 1309,
+"hits": [],
+"pos": [
+21.5,
+0.0,
+9.1
+]
+},
+{
+"name": "SHELL_B4_BAR_2",
+"ev": "B4_BAR",
+"kind": "tube",
+"fate": "dies",
+"on": 121,
+"off": 1309,
+"hits": [
+121,
+126,
+132,
+136,
+139,
+232,
+252,
+274,
+596,
+982,
+1289
+],
+"pos": [
+21.5,
+2.2,
+9.1
+]
+},
+{
+"name": "SHELL_B5_BAR_0",
+"ev": "B5_BAR",
+"kind": "tube",
+"fate": "ok",
+"on": 109,
+"off": 1321,
+"hits": [
+113,
+116,
+124,
+128
+],
+"pos": [
+25.5,
+-2.2,
+9.1
+]
+},
+{
+"name": "SHELL_B5_BAR_1",
+"ev": "B5_BAR",
+"kind": "tube",
+"fate": "ok",
+"on": 109,
+"off": 1321,
+"hits": [
+109,
+115,
+122,
+127
+],
+"pos": [
+25.5,
+0.0,
+9.1
+]
+},
+{
+"name": "SHELL_B5_BAR_2",
+"ev": "B5_BAR",
+"kind": "tube",
+"fate": "ok",
+"on": 109,
+"off": 1321,
+"hits": [
+109,
+117,
+124,
+128,
+131
+],
+"pos": [
+25.5,
+2.2,
+9.1
+]
+},
+{
+"name": "SHELL_ESC_BAR_0",
+"ev": "ESC_BAR",
+"kind": "tube",
+"fate": "ok",
+"on": 97,
+"off": 1333,
+"hits": [
+98,
+106,
+112,
+117,
+122
+],
+"pos": [
+33.5,
+-2.2,
+9.1
+]
+},
+{
+"name": "SHELL_ESC_BAR_1",
+"ev": "ESC_BAR",
+"kind": "tube",
+"fate": "ok",
+"on": 97,
+"off": 1333,
+"hits": [
+97,
+102,
+110,
+117
+],
+"pos": [
+33.5,
+0.0,
+9.1
+]
+},
+{
+"name": "SHELL_ESC_BAR_2",
+"ev": "ESC_BAR",
+"kind": "tube",
+"fate": "ok",
+"on": 97,
+"off": 1333,
+"hits": [
+97,
+106,
+110,
+115,
+119,
+123
+],
+"pos": [
+33.5,
+2.2,
+9.1
+]
+},
+{
+"name": "SHELL_B1_Rg",
+"ev": "B1",
+"kind": "tube",
+"fate": "ok",
+"on": 157,
+"off": 1273,
+"hits": [
+163,
+171,
+175,
+179,
+183,
+188
+],
+"pos": [
+9.5,
+-5.4,
+9.4
+]
+},
+{
+"name": "SHELL_B1_Lg",
+"ev": "B1",
+"kind": "tube",
+"fate": "dead",
+"on": 157,
+"off": 1273,
+"hits": [],
+"pos": [
+9.5,
+5.4,
+9.4
+]
+},
+{
+"name": "SHELL_B2_Rg",
+"ev": "B2",
+"kind": "tube",
+"fate": "dead",
+"on": 145,
+"off": 1285,
+"hits": [],
+"pos": [
+13.5,
+-5.4,
+9.4
+]
+},
+{
+"name": "SHELL_B2_Lg",
+"ev": "B2",
+"kind": "tube",
+"fate": "ok",
+"on": 145,
+"off": 1285,
+"hits": [
+145,
+149,
+153,
+158,
+164
+],
+"pos": [
+13.5,
+5.4,
+9.4
+]
+},
+{
+"name": "SHELL_B3_Rg",
+"ev": "B3",
+"kind": "tube",
+"fate": "dead",
+"on": 133,
+"off": 1297,
+"hits": [],
+"pos": [
+17.5,
+-5.4,
+9.4
+]
+},
+{
+"name": "SHELL_B3_Lg",
+"ev": "B3",
+"kind": "tube",
+"fate": "dead",
+"on": 133,
+"off": 1297,
+"hits": [],
+"pos": [
+17.5,
+5.4,
+9.4
+]
+},
+{
+"name": "SHELL_B4_Rg",
+"ev": "B4",
+"kind": "tube",
+"fate": "dies",
+"on": 121,
+"off": 1309,
+"hits": [
+131,
+137,
+142,
+146,
+210,
+231,
+481,
+832,
+1130,
+1284
+],
+"pos": [
+21.5,
+-5.4,
+9.4
+]
+},
+{
+"name": "SHELL_B4_Lg",
+"ev": "B4",
+"kind": "tube",
+"fate": "dead",
+"on": 121,
+"off": 1309,
+"hits": [],
+"pos": [
+21.5,
+5.4,
+9.4
+]
+},
+{
+"name": "SHELL_B5_Rg",
+"ev": "B5",
+"kind": "tube",
+"fate": "dead",
+"on": 109,
+"off": 1321,
+"hits": [],
+"pos": [
+25.5,
+-5.4,
+9.4
+]
+},
+{
+"name": "SHELL_B5_Lg",
+"ev": "B5",
+"kind": "tube",
+"fate": "flutter",
+"on": 109,
+"off": 1321,
+"hits": [
+118,
+124,
+132,
+138
+],
+"pos": [
+25.5,
+5.4,
+9.4
+]
+},
+{
+"name": "SHELL_ESC_Rg",
+"ev": "ESC",
+"kind": "tube",
+"fate": "dead",
+"on": 97,
+"off": 1333,
+"hits": [],
+"pos": [
+33.5,
+-5.4,
+9.4
+]
+},
+{
+"name": "SHELL_ESC_Lg",
+"ev": "ESC",
+"kind": "tube",
+"fate": "dead",
+"on": 97,
+"off": 1333,
+"hits": [],
+"pos": [
+33.5,
+5.4,
+9.4
+]
+},
+{
+"name": "SHELL_EXIT_01",
+"ev": "ALWAYS",
+"kind": "sign",
+"fate": "ok",
+"on": -10000,
+"off": 1000000,
+"hits": [],
+"pos": [
+41.35,
+5.6,
+7.6
+]
+},
+{
+"name": "SHELL_FOODCOURT_ARROW",
+"ev": "F1",
+"kind": "sign",
+"fate": "early",
+"on": 875,
+"off": 1345,
+"hits": [
+843,
+846,
+851,
+854,
+858
+],
+"pos": [
+39.45,
+6.82,
+7.44
+]
+},
+{
+"name": "SHELL_PHONES_SIGN",
+"ev": "ESC",
+"kind": "sign",
+"fate": "ok",
+"on": 97,
+"off": 1333,
+"hits": [
+97,
+101
+],
+"pos": [
+39.4,
+6.8,
+6.86
+]
+},
+{
+"name": "SHELL_PHONES_TUBE",
+"ev": "ESC",
+"kind": "tube",
+"fate": "ok",
+"on": 97,
+"off": 1333,
+"hits": [
+104,
+114,
+123
+],
+"pos": [
+39.4,
+6.9,
+6.72
+]
+},
+{
+"name": "SHELL_EXIT_FR",
+"ev": "ALWAYS",
+"kind": "sign",
+"fate": "dead",
+"on": -10000,
+"off": 1000000,
+"hits": [],
+"pos": [
+41.78,
+-10.48,
+7.16
+]
+},
+{
+"name": "SHELL_EXIT_FL",
+"ev": "ALWAYS",
+"kind": "sign",
+"fate": "ok",
+"on": -10000,
+"off": 1000000,
+"hits": [],
+"pos": [
+41.78,
+10.48,
+7.16
+]
+},
+{
+"name": "SHELL_F1_S_0",
+"ev": "F1_S",
+"kind": "tube",
+"fate": "ends",
+"on": 877,
+"off": 1345,
+"hits": [
+886,
+894,
+900,
+929,
+1106,
+1151,
+1223
+],
+"pos": [
+43.88,
+-7.2,
+9.25
+]
+},
+{
+"name": "SHELL_F1_S_1",
+"ev": "F1_S",
+"kind": "tube",
+"fate": "ok",
+"on": 877,
+"off": 1345,
+"hits": [
+877,
+884,
+889,
+894,
+898
+],
+"pos": [
+45.12,
+-7.2,
+9.25
+]
+},
+{
+"name": "SHELL_F1_N_0",
+"ev": "F1_N",
+"kind": "tube",
+"fate": "ok",
+"on": 875,
+"off": 1345,
+"hits": [
+875,
+884,
+893,
+899,
+905,
+908
+],
+"pos": [
+43.88,
+7.2,
+9.25
+]
+},
+{
+"name": "SHELL_F1_N_1",
+"ev": "F1_N",
+"kind": "tube",
+"fate": "ok",
+"on": 875,
+"off": 1345,
+"hits": [
+879,
+886,
+895,
+900,
+904,
+910
+],
+"pos": [
+45.12,
+7.2,
+9.25
+]
+},
+{
+"name": "SHELL_F2_S_0",
+"ev": "F2_S",
+"kind": "tube",
+"fate": "ok",
+"on": 954,
+"off": 1357,
+"hits": [
+956,
+963,
+970
+],
+"pos": [
+49.88,
+-7.2,
+9.25
+]
+},
+{
+"name": "SHELL_F2_S_1",
+"ev": "F2_S",
+"kind": "tube",
+"fate": "ends",
+"on": 954,
+"off": 1357,
+"hits": [
+962,
+996,
+1071,
+1198,
+1309
+],
+"pos": [
+51.12,
+-7.2,
+9.25
+]
+},
+{
+"name": "SHELL_F2_N_0",
+"ev": "F2_N",
+"kind": "tube",
+"fate": "ok",
+"on": 951,
+"off": 1357,
+"hits": [
+959,
+965,
+969
+],
+"pos": [
+49.88,
+7.2,
+9.25
+]
+},
+{
+"name": "SHELL_F2_N_1",
+"ev": "F2_N",
+"kind": "tube",
+"fate": "dead",
+"on": 951,
+"off": 1357,
+"hits": [],
+"pos": [
+51.12,
+7.2,
+9.25
+]
+},
+{
+"name": "SHELL_F3_S_0",
+"ev": "F3_S",
+"kind": "tube",
+"fate": "ok",
+"on": 1012,
+"off": 1357,
+"hits": [
+1012,
+1015,
+1021,
+1027,
+1034
+],
+"pos": [
+56.38,
+-7.2,
+9.25
+]
+},
+{
+"name": "SHELL_F3_S_1",
+"ev": "F3_S",
+"kind": "tube",
+"fate": "dead",
+"on": 1012,
+"off": 1357,
+"hits": [],
+"pos": [
+57.62,
+-7.2,
+9.25
+]
+},
+{
+"name": "SHELL_F3_N_0",
+"ev": "F3_N",
+"kind": "tube",
+"fate": "ok",
+"on": 1009,
+"off": 1357,
+"hits": [
+1010,
+1018,
+1024,
+1029,
+1036,
+1042
+],
+"pos": [
+56.38,
+7.2,
+9.25
+]
+},
+{
+"name": "SHELL_F3_N_1",
+"ev": "F3_N",
+"kind": "tube",
+"fate": "ok",
+"on": 1009,
+"off": 1357,
+"hits": [
+1018,
+1026,
+1031,
+1037,
+1043
+],
+"pos": [
+57.62,
+7.2,
+9.25
+]
+},
+{
+"name": "SHELL_WEST_BAR_0",
+"ev": "WEST_BAR",
+"kind": "tube",
+"fate": "dead",
+"on": 181,
+"off": 1249,
+"hits": [],
+"pos": [
+-15.5,
+-1.6,
+9.1
+]
+},
+{
+"name": "SHELL_WEST_BAR_1",
+"ev": "WEST_BAR",
+"kind": "tube",
+"fate": "dies",
+"on": 181,
+"off": 1249,
+"hits": [
+181,
+188,
+194,
+197,
+203,
+260,
+265,
+505,
+774,
+990
+],
+"pos": [
+-15.5,
+0.0,
+9.1
+]
+},
+{
+"name": "SHELL_WEST_BAR_2",
+"ev": "WEST_BAR",
+"kind": "tube",
+"fate": "dies",
+"on": 181,
+"off": 1249,
+"hits": [
+181,
+188,
+193,
+198,
+202,
+208,
+269,
+289,
+300,
+310,
+751,
+955,
+1204
+],
+"pos": [
+-15.5,
+1.6,
+9.1
+]
+},
+{
+"name": "SHELL_EXIT_02",
+"ev": "ALWAYS",
+"kind": "sign",
+"fate": "ok",
+"on": -10000,
+"off": 1000000,
+"hits": [],
+"pos": [
+-10.4,
+-3.0,
+3.6
+]
+},
+{
+"name": "SHELL_WEST_S",
+"ev": "WEST_S",
+"kind": "tube",
+"fate": "dead",
+"on": 181,
+"off": 1249,
+"hits": [],
+"pos": [
+-19.88,
+-1.7,
+2.99
+]
+},
+{
+"name": "SHELL_WEST_N",
+"ev": "WEST_N",
+"kind": "tube",
+"fate": "ok",
+"on": 183,
+"off": 1249,
+"hits": [
+183,
+187,
+192,
+198,
+203
+],
+"pos": [
+-19.88,
+1.7,
+2.99
+]
+},
+{
+"name": "SHELL_mast_light",
+"ev": "ALWAYS",
+"kind": "led",
+"fate": "ok",
+"on": -10000,
+"off": 1000000,
+"hits": [],
+"pos": [
+96.0,
+22.0,
+34.3
+]
+},
+{
+"name": "SHOPS_RECORD_disc_a",
+"ev": "RECORD_SIGN_01",
+"kind": "neon",
+"fate": "ok",
+"on": 274,
+"off": 1273,
+"hits": [
+274,
+278,
+280
+],
+"pos": [
+14.52,
+-5.9,
+3.45
+]
+},
+{
+"name": "SHOPS_RECORD_disc_b",
+"ev": "RECORD_SIGN_01",
+"kind": "neon",
+"fate": "ok",
+"on": 274,
+"off": 1273,
+"hits": [
+274,
+279
+],
+"pos": [
+14.52,
+-5.9,
+3.45
+]
+},
+{
+"name": "SHOPS_RECORD_orbit",
+"ev": "RECORD_SIGN_03",
+"kind": "neon",
+"fate": "ok",
+"on": 281,
+"off": 1285,
+"hits": [
+281,
+287
+],
+"pos": [
+14.52,
+-5.87,
+3.45
+]
+},
+{
+"name": "SHOPS_RECORD_groove_0G",
+"ev": "RECORD_SIGN_02",
+"kind": "neon",
+"fate": "ok",
+"on": 277,
+"off": 1285,
+"hits": [
+277,
+282,
+285,
+291
+],
+"pos": [
+13.76,
+-5.89,
+3.45
+]
+},
+{
+"name": "SHOPS_RECORD_groove_1R",
+"ev": "RECORD_SIGN_02",
+"kind": "neon",
+"fate": "ok",
+"on": 277,
+"off": 1285,
+"hits": [
+277,
+280
+],
+"pos": [
+13.33,
+-5.89,
+3.45
+]
+},
+{
+"name": "SHOPS_RECORD_groove_2O",
+"ev": "RECORD_SIGN_02",
+"kind": "neon",
+"fate": "ok",
+"on": 277,
+"off": 1285,
+"hits": [
+277,
+282,
+284
+],
+"pos": [
+12.87,
+-5.89,
+3.45
+]
+},
+{
+"name": "SHOPS_RECORD_groove_3O",
+"ev": "RECORD_SIGN_02",
+"kind": "neon",
+"fate": "ok",
+"on": 277,
+"off": 1285,
+"hits": [
+277,
+283,
+288,
+295
+],
+"pos": [
+12.34,
+-5.89,
+3.45
+]
+},
+{
+"name": "SHOPS_RECORD_groove_5E",
+"ev": "RECORD_SIGN_02",
+"kind": "neon",
+"fate": "ok",
+"on": 277,
+"off": 1285,
+"hits": [
+277,
+283,
+290
+],
+"pos": [
+11.47,
+-5.89,
+3.45
+]
+},
+{
+"name": "SHOPS_RECORD_orbitw_0O",
+"ev": "RECORD_SIGN_03",
+"kind": "neon",
+"fate": "ok",
+"on": 281,
+"off": 1285,
+"hits": [
+281,
+285
+],
+"pos": [
+10.77,
+-5.89,
+3.45
+]
+},
+{
+"name": "SHOPS_RECORD_orbitw_1R",
+"ev": "RECORD_SIGN_03",
+"kind": "neon",
+"fate": "ok",
+"on": 281,
+"off": 1285,
+"hits": [
+281,
+283
+],
+"pos": [
+10.31,
+-5.89,
+3.45
+]
+},
+{
+"name": "SHOPS_RECORD_orbitw_2B",
+"ev": "RECORD_SIGN_03",
+"kind": "neon",
+"fate": "flutter",
+"on": 281,
+"off": 1285,
+"hits": [
+281,
+285,
+292,
+298,
+302,
+341,
+407,
+486,
+508,
+580,
+642,
+699,
+750,
+772,
+861,
+919,
+989,
+1032,
+1111,
+1213,
+1253
+],
+"pos": [
+9.92,
+-5.89,
+3.45
+]
+},
+{
+"name": "SHOPS_RECORD_orbitw_3I",
+"ev": "RECORD_SIGN_03",
+"kind": "neon",
+"fate": "ok",
+"on": 281,
+"off": 1285,
+"hits": [
+281,
+284,
+288,
+294
+],
+"pos": [
+9.67,
+-5.89,
+3.45
+]
+},
+{
+"name": "SHOPS_RECORD_orbitw_4T",
+"ev": "RECORD_SIGN_03",
+"kind": "neon",
+"fate": "ok",
+"on": 281,
+"off": 1285,
+"hits": [
+281,
+286,
+290
+],
+"pos": [
+9.41,
+-5.89,
+3.45
+]
+},
+{
+"name": "SHOPS_RECORD_blade_E0",
+"ev": "RECORD_BLADE",
+"kind": "neon",
+"fate": "ok",
+"on": 278,
+"off": 1285,
+"hits": [
+278,
+283,
+289,
+294,
+297
+],
+"pos": [
+15.02,
+-5.0,
+2.72
+]
+},
+{
+"name": "SHOPS_RECORD_blade_E1",
+"ev": "RECORD_BLADE",
+"kind": "neon",
+"fate": "ok",
+"on": 278,
+"off": 1285,
+"hits": [
+278,
+283,
+288
+],
+"pos": [
+15.02,
+-5.0,
+2.72
+]
+},
+{
+"name": "SHOPS_RECORD_blade_E2",
+"ev": "RECORD_BLADE",
+"kind": "neon",
+"fate": "ok",
+"on": 278,
+"off": 1285,
+"hits": [
+278,
+282,
+286
+],
+"pos": [
+15.02,
+-4.94,
+2.71
+]
+},
+{
+"name": "SHOPS_RECORD_blade_W0",
+"ev": "RECORD_BLADE",
+"kind": "neon",
+"fate": "ok",
+"on": 278,
+"off": 1285,
+"hits": [
+278,
+281
+],
+"pos": [
+14.88,
+-5.0,
+2.72
+]
+},
+{
+"name": "SHOPS_RECORD_blade_W1",
+"ev": "RECORD_BLADE",
+"kind": "neon",
+"fate": "ok",
+"on": 278,
+"off": 1285,
+"hits": [
+278,
+282,
+285,
+289
+],
+"pos": [
+14.88,
+-5.0,
+2.72
+]
+},
+{
+"name": "SHOPS_RECORD_blade_W2",
+"ev": "RECORD_BLADE",
+"kind": "neon",
+"fate": "ok",
+"on": 278,
+"off": 1285,
+"hits": [
+278,
+283
+],
+"pos": [
+14.88,
+-5.06,
+2.71
+]
+},
+{
+"name": "SHOPS_TV_video_0",
+"ev": "TV_SIGN_01",
+"kind": "sign",
+"fate": "ok",
+"on": 346,
+"off": 1285,
+"hits": [
+346,
+352,
+358
+],
+"pos": [
+13.16,
+5.87,
+3.45
+]
+},
+{
+"name": "SHOPS_TV_video_1",
+"ev": "TV_SIGN_01",
+"kind": "sign",
+"fate": "ok",
+"on": 346,
+"off": 1285,
+"hits": [
+346,
+352
+],
+"pos": [
+13.52,
+5.87,
+3.45
+]
+},
+{
+"name": "SHOPS_TV_video_2",
+"ev": "TV_SIGN_02",
+"kind": "sign",
+"fate": "ok",
+"on": 348,
+"off": 1285,
+"hits": [
+348,
+351
+],
+"pos": [
+13.91,
+5.87,
+3.45
+]
+},
+{
+"name": "SHOPS_TV_video_4",
+"ev": "TV_SIGN_02",
+"kind": "sign",
+"fate": "ok",
+"on": 348,
+"off": 1285,
+"hits": [
+348,
+351,
+355
+],
+"pos": [
+14.92,
+5.87,
+3.45
+]
+},
+{
+"name": "SHOPS_TV_E_tubes",
+"ev": "TV_SIGN_02",
+"kind": "neon",
+"fate": "flutter",
+"on": 348,
+"off": 1285,
+"hits": [
+348,
+353,
+358,
+363,
+369,
+400,
+471,
+493,
+545,
+578,
+607,
+711,
+759,
+859,
+894,
+936,
+1009,
+1074,
+1176,
+1257
+],
+"pos": [
+14.43,
+5.88,
+3.45
+]
+},
+{
+"name": "SHOPS_TV_lagoon_0",
+"ev": "TV_SIGN_02",
+"kind": "neon",
+"fate": "ok",
+"on": 348,
+"off": 1285,
+"hits": [
+348,
+354,
+356,
+363
+],
+"pos": [
+16.16,
+5.87,
+3.5
+]
+},
+{
+"name": "SHOPS_TV_lagoon_1",
+"ev": "TV_SIGN_03",
+"kind": "neon",
+"fate": "ok",
+"on": 352,
+"off": 1297,
+"hits": [
+352,
+359,
+365
+],
+"pos": [
+16.81,
+5.87,
+3.26
+]
+},
+{
+"name": "SHOPS_TV_lagoon_2",
+"ev": "TV_SIGN_03",
+"kind": "neon",
+"fate": "ok",
+"on": 352,
+"off": 1297,
+"hits": [
+352,
+359,
+363,
+369,
+376
+],
+"pos": [
+17.52,
+5.87,
+3.37
+]
+},
+{
+"name": "SHOPS_TV_wave_0",
+"ev": "TV_SIGN_01",
+"kind": "neon",
+"fate": "ok",
+"on": 346,
+"off": 1285,
+"hits": [
+346,
+350,
+354,
+361,
+367
+],
+"pos": [
+15.52,
+5.89,
+3.11
+]
+},
+{
+"name": "SHOPS_TV_wave_1",
+"ev": "TV_SIGN_02",
+"kind": "neon",
+"fate": "ok",
+"on": 348,
+"off": 1285,
+"hits": [
+348,
+351,
+356,
+363,
+370
+],
+"pos": [
+15.5,
+5.89,
+3.08
+]
+},
+{
+"name": "SHOPS_TV_wave_2",
+"ev": "TV_SIGN_03",
+"kind": "neon",
+"fate": "ok",
+"on": 352,
+"off": 1297,
+"hits": [
+352,
+354,
+359,
+363
+],
+"pos": [
+15.46,
+5.89,
+3.05
+]
+},
+{
+"name": "SHOPS_TV_blade_E0",
+"ev": "TV_BLADE",
+"kind": "neon",
+"fate": "ok",
+"on": 349,
+"off": 1297,
+"hits": [
+349,
+351,
+356,
+361,
+363
+],
+"pos": [
+18.69,
+5.0,
+2.85
+]
+},
+{
+"name": "SHOPS_TV_blade_E1",
+"ev": "TV_BLADE",
+"kind": "neon",
+"fate": "ok",
+"on": 349,
+"off": 1297,
+"hits": [
+349,
+353,
+358
+],
+"pos": [
+18.69,
+5.0,
+2.72
+]
+},
+{
+"name": "SHOPS_TV_blade_E2",
+"ev": "TV_BLADE",
+"kind": "neon",
+"fate": "ok",
+"on": 349,
+"off": 1297,
+"hits": [
+349,
+354,
+358,
+362,
+368
+],
+"pos": [
+18.69,
+5.0,
+2.59
+]
+},
+{
+"name": "SHOPS_TV_blade_W0",
+"ev": "TV_BLADE",
+"kind": "neon",
+"fate": "ok",
+"on": 349,
+"off": 1297,
+"hits": [
+349,
+351,
+355,
+360
+],
+"pos": [
+18.55,
+5.0,
+2.85
+]
+},
+{
+"name": "SHOPS_TV_blade_W1",
+"ev": "TV_BLADE",
+"kind": "neon",
+"fate": "ok",
+"on": 349,
+"off": 1297,
+"hits": [
+349,
+355
+],
+"pos": [
+18.55,
+5.0,
+2.72
+]
+},
+{
+"name": "SHOPS_TV_blade_W2",
+"ev": "TV_BLADE",
+"kind": "neon",
+"fate": "ok",
+"on": 349,
+"off": 1297,
+"hits": [
+349,
+353,
+359,
+364
+],
+"pos": [
+18.55,
+5.0,
+2.59
+]
+},
+{
+"name": "SHOPS_FASHION_halo_MARLOWE0",
+"ev": "FASHION_SIGN_01",
+"kind": "sign",
+"fate": "ok",
+"on": 418,
+"off": 1309,
+"hits": [
+418,
+425,
+432,
+436
+],
+"pos": [
+23.66,
+-5.91,
+3.49
+]
+},
+{
+"name": "SHOPS_FASHION_halo_MARLOWE1",
+"ev": "FASHION_SIGN_01",
+"kind": "sign",
+"fate": "ok",
+"on": 418,
+"off": 1309,
+"hits": [
+418,
+421
+],
+"pos": [
+23.22,
+-5.91,
+3.49
+]
+},
+{
+"name": "SHOPS_FASHION_halo_MARLOWE2",
+"ev": "FASHION_SIGN_01",
+"kind": "sign",
+"fate": "ok",
+"on": 418,
+"off": 1309,
+"hits": [
+418,
+423
+],
+"pos": [
+22.82,
+-5.91,
+3.49
+]
+},
+{
+"name": "SHOPS_FASHION_halo_MARLOWE3",
+"ev": "FASHION_SIGN_01",
+"kind": "sign",
+"fate": "ok",
+"on": 418,
+"off": 1309,
+"hits": [
+418,
+424,
+428
+],
+"pos": [
+22.47,
+-5.91,
+3.49
+]
+},
+{
+"name": "SHOPS_FASHION_halo_MARLOWE4",
+"ev": "FASHION_SIGN_01",
+"kind": "sign",
+"fate": "ok",
+"on": 418,
+"off": 1309,
+"hits": [
+418,
+425
+],
+"pos": [
+22.11,
+-5.91,
+3.49
+]
+},
+{
+"name": "SHOPS_FASHION_halo_MARLOWE5",
+"ev": "FASHION_SIGN_01",
+"kind": "sign",
+"fate": "ok",
+"on": 418,
+"off": 1309,
+"hits": [
+418,
+423,
+428
+],
+"pos": [
+21.64,
+-5.91,
+3.49
+]
+},
+{
+"name": "SHOPS_FASHION_halo_MARLOWE6",
+"ev": "FASHION_SIGN_01",
+"kind": "sign",
+"fate": "ok",
+"on": 418,
+"off": 1309,
+"hits": [
+418,
+425,
+430,
+434
+],
+"pos": [
+21.23,
+-5.91,
+3.49
+]
+},
+{
+"name": "SHOPS_FASHION_halo_amp0",
+"ev": "FASHION_SIGN_02",
+"kind": "sign",
+"fate": "ok",
+"on": 420,
+"off": 1309,
+"hits": [
+420,
+425,
+428,
+433
+],
+"pos": [
+20.63,
+-5.91,
+3.49
+]
+},
+{
+"name": "SHOPS_FASHION_halo_VINE0",
+"ev": "FASHION_SIGN_03",
+"kind": "sign",
+"fate": "ok",
+"on": 424,
+"off": 1309,
+"hits": [
+424,
+431,
+435,
+442
+],
+"pos": [
+20.05,
+-5.91,
+3.49
+]
+},
+{
+"name": "SHOPS_FASHION_halo_VINE1",
+"ev": "FASHION_SIGN_03",
+"kind": "sign",
+"fate": "ok",
+"on": 424,
+"off": 1309,
+"hits": [
+424,
+428
+],
+"pos": [
+19.77,
+-5.91,
+3.49
+]
+},
+{
+"name": "SHOPS_FASHION_halo_VINE2",
+"ev": "FASHION_SIGN_03",
+"kind": "sign",
+"fate": "dead",
+"on": 424,
+"off": 1309,
+"hits": [],
+"pos": [
+19.48,
+-5.91,
+3.47
+]
+},
+{
+"name": "SHOPS_FASHION_halo_VINE3",
+"ev": "FASHION_SIGN_03",
+"kind": "sign",
+"fate": "ok",
+"on": 424,
+"off": 1309,
+"hits": [
+424,
+429,
+434
+],
+"pos": [
+19.08,
+-5.91,
+3.49
+]
+},
+{
+"name": "SHOPS_FASHION_vine_0",
+"ev": "FASHION_SIGN_01",
+"kind": "neon",
+"fate": "ok",
+"on": 418,
+"off": 1309,
+"hits": [
+418,
+421,
+426
+],
+"pos": [
+23.25,
+-5.91,
+3.21
+]
+},
+{
+"name": "SHOPS_FASHION_leaf_0",
+"ev": "FASHION_SIGN_01",
+"kind": "neon",
+"fate": "ok",
+"on": 418,
+"off": 1309,
+"hits": [
+418,
+423,
+427,
+433
+],
+"pos": [
+23.19,
+-5.92,
+3.21
+]
+},
+{
+"name": "SHOPS_FASHION_vine_1",
+"ev": "FASHION_SIGN_02",
+"kind": "neon",
+"fate": "ok",
+"on": 420,
+"off": 1309,
+"hits": [
+420,
+426,
+431,
+435
+],
+"pos": [
+21.38,
+-5.91,
+3.21
+]
+},
+{
+"name": "SHOPS_FASHION_leaf_1",
+"ev": "FASHION_SIGN_02",
+"kind": "neon",
+"fate": "ok",
+"on": 420,
+"off": 1309,
+"hits": [
+420,
+423
+],
+"pos": [
+21.32,
+-5.92,
+3.21
+]
+},
+{
+"name": "SHOPS_FASHION_vine_2",
+"ev": "FASHION_SIGN_03",
+"kind": "neon",
+"fate": "ok",
+"on": 424,
+"off": 1309,
+"hits": [
+424,
+427,
+429,
+435
+],
+"pos": [
+19.53,
+-5.91,
+3.22
+]
+},
+{
+"name": "SHOPS_FASHION_leaf_2",
+"ev": "FASHION_SIGN_03",
+"kind": "neon",
+"fate": "ok",
+"on": 424,
+"off": 1309,
+"hits": [
+424,
+429
+],
+"pos": [
+19.47,
+-5.92,
+3.21
+]
+},
+{
+"name": "SHOPS_FASHION_blade_E0",
+"ev": "FASHION_BLADE",
+"kind": "neon",
+"fate": "ok",
+"on": 421,
+"off": 1321,
+"hits": [
+421,
+423
+],
+"pos": [
+24.09,
+-5.0,
+2.72
+]
+},
+{
+"name": "SHOPS_FASHION_blade_E1",
+"ev": "FASHION_BLADE",
+"kind": "neon",
+"fate": "ok",
+"on": 421,
+"off": 1321,
+"hits": [
+421,
+423,
+428,
+432,
+434
+],
+"pos": [
+24.09,
+-5.0,
+2.67
+]
+},
+{
+"name": "SHOPS_FASHION_blade_W0",
+"ev": "FASHION_BLADE",
+"kind": "neon",
+"fate": "ok",
+"on": 421,
+"off": 1321,
+"hits": [
+421,
+428
+],
+"pos": [
+23.95,
+-5.0,
+2.72
+]
+},
+{
+"name": "SHOPS_FASHION_blade_W1",
+"ev": "FASHION_BLADE",
+"kind": "neon",
+"fate": "ok",
+"on": 421,
+"off": 1321,
+"hits": [
+421,
+425
+],
+"pos": [
+23.95,
+-5.0,
+2.67
+]
+},
+{
+"name": "SHOPS_ARCADE_planet",
+"ev": "ARCADE_SIGN_01",
+"kind": "neon",
+"fate": "ok",
+"on": 479,
+"off": 1321,
+"hits": [
+479,
+483,
+485,
+490,
+493
+],
+"pos": [
+22.95,
+5.87,
+3.45
+]
+},
+{
+"name": "SHOPS_ARCADE_ring",
+"ev": "ARCADE_SIGN_01",
+"kind": "neon",
+"fate": "ok",
+"on": 479,
+"off": 1321,
+"hits": [
+479,
+486
+],
+"pos": [
+22.95,
+5.85,
+3.45
+]
+},
+{
+"name": "SHOPS_ARCADE_ring2",
+"ev": "ARCADE_SIGN_01",
+"kind": "neon",
+"fate": "ok",
+"on": 479,
+"off": 1321,
+"hits": [
+479,
+483,
+485
+],
+"pos": [
+22.95,
+5.85,
+3.45
+]
+},
+{
+"name": "SHOPS_ARCADE_cosmic_0C",
+"ev": "ARCADE_SIGN_02",
+"kind": "neon",
+"fate": "ok",
+"on": 481,
+"off": 1321,
+"hits": [
+481,
+486,
+493,
+497,
+499
+],
+"pos": [
+23.7,
+5.88,
+3.45
+]
+},
+{
+"name": "SHOPS_ARCADE_core_0C",
+"ev": "ARCADE_SIGN_02",
+"kind": "neon",
+"fate": "ok",
+"on": 481,
+"off": 1321,
+"hits": [
+481,
+485
+],
+"pos": [
+23.71,
+5.89,
+3.45
+]
+},
+{
+"name": "SHOPS_ARCADE_cosmic_1O",
+"ev": "ARCADE_SIGN_02",
+"kind": "neon",
+"fate": "ok",
+"on": 481,
+"off": 1321,
+"hits": [
+481,
+486
+],
+"pos": [
+24.17,
+5.88,
+3.45
+]
+},
+{
+"name": "SHOPS_ARCADE_core_1O",
+"ev": "ARCADE_SIGN_02",
+"kind": "neon",
+"fate": "ok",
+"on": 481,
+"off": 1321,
+"hits": [
+481,
+486,
+489,
+491
+],
+"pos": [
+24.17,
+5.89,
+3.45
+]
+},
+{
+"name": "SHOPS_ARCADE_cosmic_2S",
+"ev": "ARCADE_SIGN_02",
+"kind": "neon",
+"fate": "ok",
+"on": 481,
+"off": 1321,
+"hits": [
+481,
+484,
+490,
+495
+],
+"pos": [
+24.54,
+5.88,
+3.45
+]
+},
+{
+"name": "SHOPS_ARCADE_cosmic_3M",
+"ev": "ARCADE_SIGN_02",
+"kind": "neon",
+"fate": "flutter",
+"on": 481,
+"off": 1321,
+"hits": [
+481,
+486,
+543,
+647,
+705,
+814,
+895,
+917,
+943,
+1020,
+1056,
+1136,
+1192,
+1233,
+1308
+],
+"pos": [
+24.93,
+5.88,
+3.46
+]
+},
+{
+"name": "SHOPS_ARCADE_core_3M",
+"ev": "ARCADE_SIGN_02",
+"kind": "neon",
+"fate": "ok",
+"on": 481,
+"off": 1321,
+"hits": [
+481,
+483,
+485
+],
+"pos": [
+24.93,
+5.89,
+3.45
+]
+},
+{
+"name": "SHOPS_ARCADE_cosmic_4I",
+"ev": "ARCADE_SIGN_02",
+"kind": "neon",
+"fate": "ok",
+"on": 481,
+"off": 1321,
+"hits": [
+481,
+487
+],
+"pos": [
+25.29,
+5.88,
+3.45
+]
+},
+{
+"name": "SHOPS_ARCADE_core_4I",
+"ev": "ARCADE_SIGN_02",
+"kind": "neon",
+"fate": "ok",
+"on": 481,
+"off": 1321,
+"hits": [
+481,
+483,
+488,
+493
+],
+"pos": [
+25.29,
+5.89,
+3.45
+]
+},
+{
+"name": "SHOPS_ARCADE_cosmic_5C",
+"ev": "ARCADE_SIGN_02",
+"kind": "neon",
+"fate": "ok",
+"on": 481,
+"off": 1321,
+"hits": [
+481,
+485,
+489
+],
+"pos": [
+25.63,
+5.88,
+3.45
+]
+},
+{
+"name": "SHOPS_ARCADE_core_5C",
+"ev": "ARCADE_SIGN_02",
+"kind": "neon",
+"fate": "ok",
+"on": 481,
+"off": 1321,
+"hits": [
+481,
+486,
+490,
+495
+],
+"pos": [
+25.64,
+5.89,
+3.45
+]
+},
+{
+"name": "SHOPS_ARCADE_quarter_0Q",
+"ev": "ARCADE_SIGN_03",
+"kind": "neon",
+"fate": "ok",
+"on": 485,
+"off": 1321,
+"hits": [
+485,
+488,
+492,
+497
+],
+"pos": [
+26.25,
+5.87,
+3.44
+]
+},
+{
+"name": "SHOPS_ARCADE_quarter_1U",
+"ev": "ARCADE_SIGN_03",
+"kind": "neon",
+"fate": "ok",
+"on": 485,
+"off": 1321,
+"hits": [
+485,
+491,
+496,
+500,
+505
+],
+"pos": [
+26.63,
+5.87,
+3.45
+]
+},
+{
+"name": "SHOPS_ARCADE_quarter_2A",
+"ev": "ARCADE_SIGN_03",
+"kind": "neon",
+"fate": "ok",
+"on": 485,
+"off": 1321,
+"hits": [
+485,
+489
+],
+"pos": [
+26.98,
+5.87,
+3.44
+]
+},
+{
+"name": "SHOPS_ARCADE_quarter_3R",
+"ev": "ARCADE_SIGN_03",
+"kind": "neon",
+"fate": "ok",
+"on": 485,
+"off": 1321,
+"hits": [
+485,
+488,
+495,
+499,
+502
+],
+"pos": [
+27.32,
+5.87,
+3.45
+]
+},
+{
+"name": "SHOPS_ARCADE_quarter_5E",
+"ev": "ARCADE_SIGN_03",
+"kind": "neon",
+"fate": "ok",
+"on": 485,
+"off": 1321,
+"hits": [
+485,
+490,
+495
+],
+"pos": [
+27.95,
+5.87,
+3.45
+]
+},
+{
+"name": "SHOPS_ARCADE_quarter_6R",
+"ev": "ARCADE_SIGN_03",
+"kind": "neon",
+"fate": "ok",
+"on": 485,
+"off": 1321,
+"hits": [
+485,
+487,
+494,
+498
+],
+"pos": [
+28.25,
+5.87,
+3.45
+]
+},
+{
+"name": "SHOPS_ARCADE_blade_E0",
+"ev": "ARCADE_BLADE",
+"kind": "neon",
+"fate": "ok",
+"on": 483,
+"off": 1321,
+"hits": [
+483,
+489,
+491,
+498,
+501
+],
+"pos": [
+28.69,
+5.0,
+2.72
+]
+},
+{
+"name": "SHOPS_ARCADE_blade_E1",
+"ev": "ARCADE_BLADE",
+"kind": "neon",
+"fate": "ok",
+"on": 483,
+"off": 1321,
+"hits": [
+483,
+486
+],
+"pos": [
+28.69,
+5.0,
+2.72
+]
+},
+{
+"name": "SHOPS_ARCADE_blade_W0",
+"ev": "ARCADE_BLADE",
+"kind": "neon",
+"fate": "ok",
+"on": 483,
+"off": 1321,
+"hits": [
+483,
+490,
+494,
+498
+],
+"pos": [
+28.55,
+5.0,
+2.72
+]
+},
+{
+"name": "SHOPS_ARCADE_blade_W1",
+"ev": "ARCADE_BLADE",
+"kind": "neon",
+"fate": "ok",
+"on": 483,
+"off": 1321,
+"hits": [
+483,
+488,
+494,
+497,
+499
+],
+"pos": [
+28.55,
+5.0,
+2.72
+]
+},
+{
+"name": "SHOPS_RECORD_troffer_1_3",
+"ev": "RECORD",
+"kind": "tube",
+"fate": "dead",
+"on": 273,
+"off": 1285,
+"hits": [],
+"pos": [
+9.86,
+-8.18,
+3.05
+]
+},
+{
+"name": "SHOPS_RECORD_troffer_2_1",
+"ev": "RECORD",
+"kind": "tube",
+"fate": "ok",
+"on": 273,
+"off": 1285,
+"hits": [
+274,
+280,
+288,
+292,
+298
+],
+"pos": [
+10.5,
+-10.82,
+3.0
+]
+},
+{
+"name": "SHOPS_RECORD_troffer_4_0",
+"ev": "RECORD",
+"kind": "tube",
+"fate": "ok",
+"on": 273,
+"off": 1285,
+"hits": [
+279,
+288,
+292,
+295,
+299,
+304
+],
+"pos": [
+11.78,
+-12.14,
+3.0
+]
+},
+{
+"name": "SHOPS_RECORD_troffer_4_3",
+"ev": "RECORD",
+"kind": "tube",
+"fate": "ok",
+"on": 273,
+"off": 1285,
+"hits": [
+273,
+280,
+287,
+292,
+298
+],
+"pos": [
+11.78,
+-8.18,
+3.0
+]
+},
+{
+"name": "SHOPS_RECORD_troffer_7_1",
+"ev": "RECORD",
+"kind": "tube",
+"fate": "ok",
+"on": 273,
+"off": 1285,
+"hits": [
+273,
+280,
+288,
+294
+],
+"pos": [
+13.7,
+-10.82,
+3.05
+]
+},
+{
+"name": "SHOPS_RECORD_troffer_8_3",
+"ev": "RECORD",
+"kind": "tube",
+"fate": "ok",
+"on": 273,
+"off": 1285,
+"hits": [
+281,
+287,
+296,
+303
+],
+"pos": [
+14.34,
+-8.18,
+3.05
+]
+},
+{
+"name": "SHOPS_RECORD_disc",
+"ev": "RECORD_DISC",
+"kind": "neon",
+"fate": "ok",
+"on": 280,
+"off": 1273,
+"hits": [
+280,
+286,
+288,
+294
+],
+"pos": [
+10.35,
+-6.31,
+2.02
+]
+},
+{
+"name": "SHOPS_RECORD_disc2",
+"ev": "RECORD_DISC",
+"kind": "neon",
+"fate": "ok",
+"on": 280,
+"off": 1273,
+"hits": [
+280,
+285,
+291,
+295
+],
+"pos": [
+10.35,
+-6.31,
+2.02
+]
+},
+{
+"name": "SHOPS_RECORD_note",
+"ev": "RECORD_NOTE",
+"kind": "neon",
+"fate": "ok",
+"on": 287,
+"off": 1273,
+"hits": [
+287,
+291
+],
+"pos": [
+10.29,
+-6.28,
+2.01
+]
+},
+{
+"name": "SHOPS_RECORD_led_0",
+"ev": "LISTEN",
+"kind": "led",
+"fate": "ok",
+"on": 292,
+"off": 1285,
+"hits": [
+292
+],
+"pos": [
+12.69,
+-7.81,
+1.12
+]
+},
+{
+"name": "SHOPS_RECORD_led_1",
+"ev": "LISTEN",
+"kind": "led",
+"fate": "ok",
+"on": 292,
+"off": 1285,
+"hits": [
+292
+],
+"pos": [
+12.56,
+-7.78,
+1.12
+]
+},
+{
+"name": "SHOPS_RECORD_led_2",
+"ev": "LISTEN",
+"kind": "led",
+"fate": "ok",
+"on": 292,
+"off": 1285,
+"hits": [
+292
+],
+"pos": [
+12.43,
+-7.75,
+1.12
+]
+},
+{
+"name": "SHOPS_RECORD_wall_0S",
+"ev": "RECORD",
+"kind": "neon",
+"fate": "ok",
+"on": 273,
+"off": 1285,
+"hits": [
+273,
+275,
+279,
+283
+],
+"pos": [
+13.64,
+-12.66,
+2.38
+]
+},
+{
+"name": "SHOPS_RECORD_wall_1O",
+"ev": "RECORD",
+"kind": "neon",
+"fate": "ok",
+"on": 273,
+"off": 1285,
+"hits": [
+273,
+280,
+285,
+290
+],
+"pos": [
+13.33,
+-12.66,
+2.38
+]
+},
+{
+"name": "SHOPS_RECORD_wall_2U",
+"ev": "RECORD",
+"kind": "neon",
+"fate": "ok",
+"on": 273,
+"off": 1285,
+"hits": [
+273,
+276,
+282,
+287,
+292
+],
+"pos": [
+12.99,
+-12.66,
+2.38
+]
+},
+{
+"name": "SHOPS_RECORD_wall_4D",
+"ev": "RECORD",
+"kind": "neon",
+"fate": "ok",
+"on": 273,
+"off": 1285,
+"hits": [
+273,
+277
+],
+"pos": [
+12.38,
+-12.66,
+2.38
+]
+},
+{
+"name": "SHOPS_RECORD_lamp_bulb",
+"ev": "RECORD",
+"kind": "bulb",
+"fate": "ok",
+"on": 273,
+"off": 1285,
+"hits": [
+273
+],
+"pos": [
+10.7,
+-10.77,
+1.38
+]
+},
+{
+"name": "SHOPS_RECORD_track_0",
+"ev": "RECORD",
+"kind": "halogen",
+"fate": "ok",
+"on": 273,
+"off": 1285,
+"hits": [
+273
+],
+"pos": [
+9.7,
+-6.54,
+2.78
+]
+},
+{
+"name": "SHOPS_RECORD_track_1",
+"ev": "RECORD",
+"kind": "halogen",
+"fate": "ok",
+"on": 273,
+"off": 1285,
+"hits": [
+273
+],
+"pos": [
+11.21,
+-6.54,
+2.78
+]
+},
+{
+"name": "SHOPS_RECORD_track_2",
+"ev": "RECORD",
+"kind": "halogen",
+"fate": "dead",
+"on": 273,
+"off": 1285,
+"hits": [],
+"pos": [
+12.59,
+-6.54,
+2.78
+]
+},
+{
+"name": "SHOPS_RECORD_track_3",
+"ev": "RECORD",
+"kind": "halogen",
+"fate": "ok",
+"on": 273,
+"off": 1285,
+"hits": [
+273
+],
+"pos": [
+14.2,
+-6.54,
+2.78
+]
+},
+{
+"name": "SHOPS_RECORDb_track_0",
+"ev": "RECORD",
+"kind": "halogen",
+"fate": "ok",
+"on": 273,
+"off": 1285,
+"hits": [
+273
+],
+"pos": [
+10.6,
+-10.19,
+2.78
+]
+},
+{
+"name": "SHOPS_RECORDb_track_1",
+"ev": "RECORD",
+"kind": "halogen",
+"fate": "ok",
+"on": 273,
+"off": 1285,
+"hits": [
+273
+],
+"pos": [
+12.6,
+-10.19,
+2.78
+]
+},
+{
+"name": "SHOPS_TV_troffer_2_2",
+"ev": "TV",
+"kind": "tube",
+"fate": "dead",
+"on": 344,
+"off": 1285,
+"hits": [],
+"pos": [
+13.59,
+9.5,
+3.05
+]
+},
+{
+"name": "SHOPS_TV_troffer_5_3",
+"ev": "TV",
+"kind": "tube",
+"fate": "ok",
+"on": 344,
+"off": 1285,
+"hits": [
+345,
+352,
+359
+],
+"pos": [
+15.5,
+10.82,
+3.0
+]
+},
+{
+"name": "SHOPS_TV_troffer_7_4",
+"ev": "TV",
+"kind": "tube",
+"fate": "ok",
+"on": 344,
+"off": 1285,
+"hits": [
+345,
+351,
+360,
+365,
+369,
+373
+],
+"pos": [
+16.77,
+12.14,
+3.05
+]
+},
+{
+"name": "SHOPS_TV_troffer_9_1",
+"ev": "TV",
+"kind": "tube",
+"fate": "ok",
+"on": 344,
+"off": 1285,
+"hits": [
+344,
+350,
+355,
+361,
+367,
+372
+],
+"pos": [
+18.05,
+8.18,
+3.0
+]
+},
+{
+"name": "SHOPS_TV_troffer_9_3",
+"ev": "TV",
+"kind": "tube",
+"fate": "dead",
+"on": 344,
+"off": 1285,
+"hits": [],
+"pos": [
+18.05,
+10.82,
+3.05
+]
+},
+{
+"name": "SHOPS_TV_wall_0R",
+"ev": "TV",
+"kind": "neon",
+"fate": "ok",
+"on": 344,
+"off": 1285,
+"hits": [
+344,
+347
+],
+"pos": [
+17.31,
+12.67,
+2.45
+]
+},
+{
+"name": "SHOPS_TV_wall_1E",
+"ev": "TV",
+"kind": "neon",
+"fate": "ok",
+"on": 344,
+"off": 1285,
+"hits": [
+344,
+346,
+351
+],
+"pos": [
+17.5,
+12.67,
+2.45
+]
+},
+{
+"name": "SHOPS_TV_wall_3A",
+"ev": "TV",
+"kind": "neon",
+"fate": "ok",
+"on": 344,
+"off": 1285,
+"hits": [
+344,
+347,
+352
+],
+"pos": [
+17.92,
+12.66,
+2.45
+]
+},
+{
+"name": "SHOPS_TV_wall_4I",
+"ev": "TV",
+"kind": "neon",
+"fate": "ok",
+"on": 344,
+"off": 1285,
+"hits": [
+344,
+347,
+350,
+352
+],
+"pos": [
+18.06,
+12.66,
+2.45
+]
+},
+{
+"name": "SHOPS_TV_wall_5R",
+"ev": "TV",
+"kind": "neon",
+"fate": "ok",
+"on": 344,
+"off": 1285,
+"hits": [
+344,
+348,
+355,
+359,
+365
+],
+"pos": [
+18.19,
+12.66,
+2.45
+]
+},
+{
+"name": "SHOPS_TV_wall_6S",
+"ev": "TV",
+"kind": "neon",
+"fate": "ok",
+"on": 344,
+"off": 1285,
+"hits": [
+344,
+347
+],
+"pos": [
+18.39,
+12.67,
+2.45
+]
+},
+{
+"name": "SHOPS_TV_lamp_bulb",
+"ev": "TV",
+"kind": "bulb",
+"fate": "ok",
+"on": 344,
+"off": 1285,
+"hits": [
+344
+],
+"pos": [
+17.57,
+9.82,
+1.38
+]
+},
+{
+"name": "SHOPS_TV_track_0",
+"ev": "TV",
+"kind": "halogen",
+"fate": "ok",
+"on": 344,
+"off": 1285,
+"hits": [
+344
+],
+"pos": [
+17.9,
+8.59,
+2.78
+]
+},
+{
+"name": "SHOPS_TV_track_1",
+"ev": "TV",
+"kind": "halogen",
+"fate": "ok",
+"on": 344,
+"off": 1285,
+"hits": [
+344
+],
+"pos": [
+18.5,
+8.59,
+2.78
+]
+},
+{
+"name": "SHOPS_TVb_track_0",
+"ev": "TV",
+"kind": "halogen",
+"fate": "ok",
+"on": 344,
+"off": 1285,
+"hits": [
+344
+],
+"pos": [
+13.59,
+11.59,
+2.78
+]
+},
+{
+"name": "SHOPS_TVb_track_1",
+"ev": "TV",
+"kind": "halogen",
+"fate": "dead",
+"on": 344,
+"off": 1285,
+"hits": [],
+"pos": [
+15.61,
+11.59,
+2.78
+]
+},
+{
+"name": "SHOPS_TVb_track_2",
+"ev": "TV",
+"kind": "halogen",
+"fate": "ok",
+"on": 344,
+"off": 1285,
+"hits": [
+344
+],
+"pos": [
+17.39,
+11.59,
+2.78
+]
+},
+{
+"name": "SHOPS_FASHION_troffer_2_2",
+"ev": "FASHION",
+"kind": "tube",
+"fate": "ok",
+"on": 416,
+"off": 1309,
+"hits": [
+424,
+431,
+436,
+440
+],
+"pos": [
+19.9,
+-9.5,
+3.05
+]
+},
+{
+"name": "SHOPS_FASHION_troffer_4_1",
+"ev": "FASHION",
+"kind": "tube",
+"fate": "ends",
+"on": 416,
+"off": 1309,
+"hits": [
+426,
+432,
+505,
+708,
+901,
+1005,
+1252
+],
+"pos": [
+21.1,
+-10.82,
+3.0
+]
+},
+{
+"name": "SHOPS_FASHION_troffer_7_2",
+"ev": "FASHION",
+"kind": "tube",
+"fate": "ok",
+"on": 416,
+"off": 1309,
+"hits": [
+421,
+431,
+434,
+440,
+444
+],
+"pos": [
+22.9,
+-9.5,
+3.0
+]
+},
+{
+"name": "SHOPS_FASHION_troffer_8_0",
+"ev": "FASHION",
+"kind": "tube",
+"fate": "dead",
+"on": 416,
+"off": 1309,
+"hits": [],
+"pos": [
+23.5,
+-12.14,
+3.05
+]
+},
+{
+"name": "SHOPS_FASHION_track_0",
+"ev": "FASHION",
+"kind": "halogen",
+"fate": "dead",
+"on": 416,
+"off": 1309,
+"hits": [],
+"pos": [
+19.4,
+-6.61,
+2.78
+]
+},
+{
+"name": "SHOPS_FASHION_track_1",
+"ev": "FASHION",
+"kind": "halogen",
+"fate": "dead",
+"on": 416,
+"off": 1309,
+"hits": [],
+"pos": [
+20.4,
+-6.61,
+2.78
+]
+},
+{
+"name": "SHOPS_FASHION_track_2",
+"ev": "FASHION",
+"kind": "halogen",
+"fate": "ok",
+"on": 416,
+"off": 1309,
+"hits": [
+416
+],
+"pos": [
+22.55,
+-6.62,
+2.78
+]
+},
+{
+"name": "SHOPS_FASHION_track_3",
+"ev": "FASHION",
+"kind": "halogen",
+"fate": "ok",
+"on": 416,
+"off": 1309,
+"hits": [
+416
+],
+"pos": [
+24.05,
+-6.61,
+2.78
+]
+},
+{
+"name": "SHOPS_FASHIONb_track_0",
+"ev": "FASHION",
+"kind": "halogen",
+"fate": "ok",
+"on": 416,
+"off": 1309,
+"hits": [
+416
+],
+"pos": [
+20.4,
+-9.59,
+2.78
+]
+},
+{
+"name": "SHOPS_FASHIONb_track_1",
+"ev": "FASHION",
+"kind": "halogen",
+"fate": "ok",
+"on": 416,
+"off": 1309,
+"hits": [
+416
+],
+"pos": [
+22.39,
+-9.59,
+2.78
+]
+},
+{
+"name": "SHOPS_FASHION_mbulb_0",
+"ev": "FASHION",
+"kind": "bulb",
+"fate": "ok",
+"on": 416,
+"off": 1309,
+"hits": [
+416
+],
+"pos": [
+24.0,
+-12.48,
+2.16
+]
+},
+{
+"name": "SHOPS_FASHION_mbulb_1",
+"ev": "FASHION",
+"kind": "bulb",
+"fate": "ok",
+"on": 416,
+"off": 1309,
+"hits": [
+416
+],
+"pos": [
+23.79,
+-12.48,
+2.16
+]
+},
+{
+"name": "SHOPS_FASHION_mbulb_2",
+"ev": "FASHION",
+"kind": "bulb",
+"fate": "dead",
+"on": 416,
+"off": 1309,
+"hits": [],
+"pos": [
+23.58,
+-12.48,
+2.16
+]
+},
+{
+"name": "SHOPS_FASHION_mbulb_3",
+"ev": "FASHION",
+"kind": "bulb",
+"fate": "ok",
+"on": 416,
+"off": 1309,
+"hits": [
+416
+],
+"pos": [
+23.36,
+-12.48,
+2.16
+]
+},
+{
+"name": "SHOPS_FASHION_mbulb_4",
+"ev": "FASHION",
+"kind": "bulb",
+"fate": "ok",
+"on": 416,
+"off": 1309,
+"hits": [
+416
+],
+"pos": [
+23.15,
+-12.48,
+2.16
+]
+},
+{
+"name": "SHOPS_FASHION_mbulb_5",
+"ev": "FASHION",
+"kind": "bulb",
+"fate": "dead",
+"on": 416,
+"off": 1309,
+"hits": [],
+"pos": [
+22.94,
+-12.48,
+2.16
+]
+},
+{
+"name": "SHOPS_FASHION_mbulb_6",
+"ev": "FASHION",
+"kind": "bulb",
+"fate": "ok",
+"on": 416,
+"off": 1309,
+"hits": [
+416
+],
+"pos": [
+22.73,
+-12.48,
+2.16
+]
+},
+{
+"name": "SHOPS_FASHION_mbulb_7",
+"ev": "FASHION",
+"kind": "bulb",
+"fate": "ok",
+"on": 416,
+"off": 1309,
+"hits": [
+416
+],
+"pos": [
+22.51,
+-12.48,
+2.16
+]
+},
+{
+"name": "SHOPS_FASHION_mbulb_8",
+"ev": "FASHION",
+"kind": "bulb",
+"fate": "dead",
+"on": 416,
+"off": 1309,
+"hits": [],
+"pos": [
+22.3,
+-12.48,
+2.16
+]
+},
+{
+"name": "SHOPS_FASHION_wall_0F",
+"ev": "FASHION",
+"kind": "neon",
+"fate": "ok",
+"on": 416,
+"off": 1309,
+"hits": [
+416,
+421
+],
+"pos": [
+19.73,
+-12.62,
+2.42
+]
+},
+{
+"name": "SHOPS_FASHION_wall_1I",
+"ev": "FASHION",
+"kind": "neon",
+"fate": "ok",
+"on": 416,
+"off": 1309,
+"hits": [
+416,
+421,
+424
+],
+"pos": [
+19.64,
+-12.62,
+2.42
+]
+},
+{
+"name": "SHOPS_FASHION_wall_2T",
+"ev": "FASHION",
+"kind": "neon",
+"fate": "ok",
+"on": 416,
+"off": 1309,
+"hits": [
+416,
+421
+],
+"pos": [
+19.54,
+-12.61,
+2.42
+]
+},
+{
+"name": "SHOPS_FASHION_wall_3T",
+"ev": "FASHION",
+"kind": "neon",
+"fate": "ok",
+"on": 416,
+"off": 1309,
+"hits": [
+416,
+423,
+427
+],
+"pos": [
+19.38,
+-12.62,
+2.42
+]
+},
+{
+"name": "SHOPS_FASHION_wall_4I",
+"ev": "FASHION",
+"kind": "neon",
+"fate": "ok",
+"on": 416,
+"off": 1309,
+"hits": [
+416,
+422,
+427,
+431
+],
+"pos": [
+19.28,
+-12.62,
+2.42
+]
+},
+{
+"name": "SHOPS_FASHION_wall_5N",
+"ev": "FASHION",
+"kind": "neon",
+"fate": "ok",
+"on": 416,
+"off": 1309,
+"hits": [
+416,
+420,
+422
+],
+"pos": [
+19.18,
+-12.61,
+2.42
+]
+},
+{
+"name": "SHOPS_FASHION_wall_6G",
+"ev": "FASHION",
+"kind": "neon",
+"fate": "ok",
+"on": 416,
+"off": 1309,
+"hits": [
+416,
+421,
+424
+],
+"pos": [
+19.0,
+-12.61,
+2.42
+]
+},
+{
+"name": "SHOPS_FASHION_lamp_bulb",
+"ev": "FASHION",
+"kind": "bulb",
+"fate": "ok",
+"on": 416,
+"off": 1309,
+"hits": [
+416
+],
+"pos": [
+21.95,
+-11.06,
+1.39
+]
+},
+{
+"name": "SHOPS_ARCADE_troffer_1_2",
+"ev": "ARCADE",
+"kind": "tube",
+"fate": "dead",
+"on": 478,
+"off": 1321,
+"hits": [],
+"pos": [
+22.95,
+9.5,
+3.05
+]
+},
+{
+"name": "SHOPS_ARCADE_troffer_4_3",
+"ev": "ARCADE",
+"kind": "tube",
+"fate": "dead",
+"on": 478,
+"off": 1321,
+"hits": [],
+"pos": [
+24.86,
+10.82,
+3.05
+]
+},
+{
+"name": "SHOPS_ARCADE_troffer_6_1",
+"ev": "ARCADE",
+"kind": "tube",
+"fate": "dead",
+"on": 478,
+"off": 1321,
+"hits": [],
+"pos": [
+26.14,
+8.18,
+3.05
+]
+},
+{
+"name": "SHOPS_ARCADE_carpet",
+"ev": "ARCADE",
+"kind": "sign",
+"fate": "ok",
+"on": 478,
+"off": 1321,
+"hits": [
+478,
+484,
+490
+],
+"pos": [
+25.5,
+9.5,
+0.0
+]
+},
+{
+"name": "SHOPS_ARCADE_uv_0",
+"ev": "ARCADE",
+"kind": "neon",
+"fate": "flutter",
+"on": 478,
+"off": 1321,
+"hits": [
+478,
+484,
+490,
+496,
+499,
+520,
+601,
+657,
+694,
+767,
+819,
+895,
+985,
+1072,
+1106,
+1170,
+1241,
+1281
+],
+"pos": [
+23.6,
+8.3,
+2.88
+]
+},
+{
+"name": "SHOPS_ARCADE_uv_1",
+"ev": "ARCADE",
+"kind": "neon",
+"fate": "ok",
+"on": 478,
+"off": 1321,
+"hits": [
+478,
+482,
+486,
+490,
+495
+],
+"pos": [
+26.6,
+9.0,
+2.88
+]
+},
+{
+"name": "SHOPS_ARCADE_uv_2",
+"ev": "ARCADE",
+"kind": "neon",
+"fate": "ok",
+"on": 478,
+"off": 1321,
+"hits": [
+478,
+485
+],
+"pos": [
+25.2,
+11.2,
+2.88
+]
+},
+{
+"name": "SHOPS_ARCADE_uv_3",
+"ev": "ARCADE",
+"kind": "neon",
+"fate": "flutter",
+"on": 478,
+"off": 1321,
+"hits": [
+478,
+484,
+490,
+494,
+500,
+532,
+614,
+689,
+731,
+828,
+871,
+946,
+1001,
+1039,
+1090,
+1143,
+1197,
+1238
+],
+"pos": [
+28.2,
+11.0,
+2.88
+]
+},
+{
+"name": "SHOPS_ARCADE_tunnel_0",
+"ev": "ARCADE_TUNNEL_01",
+"kind": "neon",
+"fate": "ok",
+"on": 486,
+"off": 1321,
+"hits": [
+486,
+492,
+499
+],
+"pos": [
+25.18,
+6.34,
+1.37
+]
+},
+{
+"name": "SHOPS_ARCADE_tunnel_1",
+"ev": "ARCADE_TUNNEL_02",
+"kind": "neon",
+"fate": "ok",
+"on": 488,
+"off": 1321,
+"hits": [
+488,
+492,
+495
+],
+"pos": [
+25.18,
+6.87,
+1.33
+]
+},
+{
+"name": "SHOPS_ARCADE_tunnel_2",
+"ev": "ARCADE_TUNNEL_03",
+"kind": "neon",
+"fate": "ok",
+"on": 491,
+"off": 1321,
+"hits": [
+491,
+495
+],
+"pos": [
+25.18,
+7.4,
+1.3
+]
+},
+{
+"name": "SHOPS_ARCADE_tunnel_3",
+"ev": "ARCADE_TUNNEL_04",
+"kind": "neon",
+"fate": "ok",
+"on": 493,
+"off": 1321,
+"hits": [
+493,
+497,
+502,
+506,
+508
+],
+"pos": [
+25.18,
+7.93,
+1.26
+]
+},
+{
+"name": "SHOPS_ARCADE_change_top",
+"ev": "ARCADE",
+"kind": "sign",
+"fate": "ok",
+"on": 478,
+"off": 1321,
+"hits": [
+478,
+483,
+489
+],
+"pos": [
+28.36,
+6.7,
+1.86
+]
+},
+{
+"name": "SHOPS_ARCADE_prizes",
+"ev": "ARCADE",
+"kind": "sign",
+"fate": "ok",
+"on": 478,
+"off": 1321,
+"hits": [
+478,
+485
+],
+"pos": [
+23.6,
+10.6,
+2.35
+]
+},
+{
+"name": "SHOPS_JEWEL_troffer_2_0",
+"ev": "JEWEL",
+"kind": "tube",
+"fate": "ok",
+"on": 144,
+"off": 1297,
+"hits": [
+151,
+159,
+163,
+168,
+173
+],
+"pos": [
+17.17,
+-9.53,
+3.0
+]
+},
+{
+"name": "SHOPS_SHOES_troffer_1_1",
+"ev": "SHOES",
+"kind": "tube",
+"fate": "dead",
+"on": 114,
+"off": 1321,
+"hits": [],
+"pos": [
+25.84,
+-10.82,
+3.05
+]
+},
+{
+"name": "SHOPS_SHOES_troffer_2_2",
+"ev": "SHOES",
+"kind": "tube",
+"fate": "ok",
+"on": 114,
+"off": 1321,
+"hits": [
+114,
+119,
+126,
+133,
+137,
+142
+],
+"pos": [
+26.47,
+-9.5,
+3.05
+]
+},
+{
+"name": "SHOPS_SHOES_troffer_5_2",
+"ev": "SHOES",
+"kind": "tube",
+"fate": "ends",
+"on": 114,
+"off": 1321,
+"hits": [
+117,
+160,
+333,
+409,
+621,
+855,
+1080,
+1278
+],
+"pos": [
+28.36,
+-9.5,
+3.0
+]
+},
+{
+"name": "SHOPS_SHOES_sign",
+"ev": "SHOES",
+"kind": "sign",
+"fate": "flutter",
+"on": 114,
+"off": 1321,
+"hits": [
+114,
+118,
+122,
+128
+],
+"pos": [
+27.1,
+-5.79,
+3.45
+]
+},
+{
+"name": "SHOPS_PRETZEL_troffer_1_1",
+"ev": "PRETZEL",
+"kind": "tube",
+"fate": "ok",
+"on": 168,
+"off": 1273,
+"hits": [
+168,
+171,
+175
+],
+"pos": [
+9.44,
+8.0,
+3.0
+]
+},
+{
+"name": "SHOPS_PRETZEL_word_0",
+"ev": "PRETZEL",
+"kind": "sign",
+"fate": "ok",
+"on": 168,
+"off": 1273,
+"hits": [
+168,
+175,
+179,
+182
+],
+"pos": [
+9.4,
+5.95,
+3.32
+]
+},
+{
+"name": "SHOPS_PRETZEL_word_1",
+"ev": "PRETZEL",
+"kind": "sign",
+"fate": "ok",
+"on": 168,
+"off": 1273,
+"hits": [
+168,
+173,
+180
+],
+"pos": [
+9.76,
+5.95,
+3.27
+]
+},
+{
+"name": "SHOPS_PRETZEL_word_2",
+"ev": "PRETZEL",
+"kind": "sign",
+"fate": "ok",
+"on": 168,
+"off": 1273,
+"hits": [
+168,
+171,
+174
+],
+"pos": [
+10.07,
+5.95,
+3.27
+]
+},
+{
+"name": "SHOPS_PRETZEL_word_3",
+"ev": "PRETZEL",
+"kind": "sign",
+"fate": "dead",
+"on": 168,
+"off": 1273,
+"hits": [],
+"pos": [
+10.32,
+5.95,
+3.3
+]
+},
+{
+"name": "SHOPS_PRETZEL_word_4",
+"ev": "PRETZEL",
+"kind": "sign",
+"fate": "ok",
+"on": 168,
+"off": 1273,
+"hits": [
+168,
+172,
+176,
+182
+],
+"pos": [
+10.77,
+5.95,
+3.32
+]
+},
+{
+"name": "SHOPS_PRETZEL_word_5",
+"ev": "PRETZEL",
+"kind": "sign",
+"fate": "ok",
+"on": 168,
+"off": 1273,
+"hits": [
+168,
+174
+],
+"pos": [
+11.13,
+5.95,
+3.27
+]
+},
+{
+"name": "SHOPS_PRETZEL_word_6",
+"ev": "PRETZEL",
+"kind": "sign",
+"fate": "ok",
+"on": 168,
+"off": 1273,
+"hits": [
+168,
+173,
+178,
+184
+],
+"pos": [
+11.41,
+5.95,
+3.3
+]
+},
+{
+"name": "SHOPS_TRAVEL_troffer_1_1",
+"ev": "TRAVEL",
+"kind": "tube",
+"fate": "ok",
+"on": 126,
+"off": 1309,
+"hits": [
+131,
+137,
+142
+],
+"pos": [
+20.23,
+8.3,
+3.0
+]
+},
+{
+"name": "SHOPS_TRAVEL_sign",
+"ev": "TRAVEL",
+"kind": "sign",
+"fate": "ok",
+"on": 126,
+"off": 1309,
+"hits": [
+126,
+132,
+137
+],
+"pos": [
+20.5,
+5.79,
+3.45
+]
+},
+{
+"name": "SHOPS_UP_OPTIC_sign",
+"ev": "OPTIC",
+"kind": "sign",
+"fate": "flutter",
+"on": 144,
+"off": 1297,
+"hits": [
+144,
+150,
+156,
+159
+],
+"pos": [
+17.5,
+6.75,
+8.18
+]
+},
+{
+"name": "SHOPS_UP_BOOKS_sign",
+"ev": "BOOKS",
+"kind": "sign",
+"fate": "ok",
+"on": 125,
+"off": 1321,
+"hits": [
+125,
+128,
+132
+],
+"pos": [
+24.25,
+6.75,
+8.18
+]
+},
+{
+"name": "SHOPS_UP_BOOKS_lamp",
+"ev": "BOOKS",
+"kind": "halogen",
+"fate": "ok",
+"on": 125,
+"off": 1321,
+"hits": [
+125
+],
+"pos": [
+22.08,
+8.45,
+6.74
+]
+},
+{
+"name": "SHOPS_UP_DRUG_sign",
+"ev": "DRUG",
+"kind": "sign",
+"fate": "ok",
+"on": 156,
+"off": 1285,
+"hits": [
+156,
+160,
+164,
+169
+],
+"pos": [
+11.75,
+-6.75,
+8.18
+]
+},
+{
+"name": "SHOPS_UP_DRUG_lamp",
+"ev": "DRUG",
+"kind": "tube",
+"fate": "flutter",
+"on": 156,
+"off": 1285,
+"hits": [
+157,
+165,
+175,
+181,
+188
+],
+"pos": [
+9.2,
+-9.95,
+7.69
+]
+},
+{
+"name": "SHOPS_UP_LUGGAGE_word_0",
+"ev": "LUGGAGE",
+"kind": "sign",
+"fate": "ok",
+"on": 149,
+"off": 1297,
+"hits": [
+149,
+156
+],
+"pos": [
+19.89,
+-6.91,
+8.03
+]
+},
+{
+"name": "SHOPS_UP_LUGGAGE_word_1",
+"ev": "LUGGAGE",
+"kind": "sign",
+"fate": "ok",
+"on": 149,
+"off": 1297,
+"hits": [
+149,
+153,
+158,
+162
+],
+"pos": [
+19.68,
+-6.91,
+7.91
+]
+},
+{
+"name": "SHOPS_UP_LUGGAGE_word_2",
+"ev": "LUGGAGE",
+"kind": "sign",
+"fate": "ok",
+"on": 149,
+"off": 1297,
+"hits": [
+149,
+153
+],
+"pos": [
+19.42,
+-6.91,
+7.91
+]
+},
+{
+"name": "SHOPS_UP_LUGGAGE_word_3",
+"ev": "LUGGAGE",
+"kind": "sign",
+"fate": "ok",
+"on": 149,
+"off": 1297,
+"hits": [
+149,
+155
+],
+"pos": [
+19.12,
+-6.91,
+7.9
+]
+},
+{
+"name": "SHOPS_UP_LUGGAGE_word_4",
+"ev": "LUGGAGE",
+"kind": "sign",
+"fate": "dead",
+"on": 149,
+"off": 1297,
+"hits": [],
+"pos": [
+18.83,
+-6.91,
+8.0
+]
+},
+{
+"name": "SHOPS_UP_LUGGAGE_word_5",
+"ev": "LUGGAGE",
+"kind": "sign",
+"fate": "ok",
+"on": 149,
+"off": 1297,
+"hits": [
+149,
+153,
+159,
+164
+],
+"pos": [
+18.39,
+-6.91,
+8.02
+]
+},
+{
+"name": "SHOPS_UP_LUGGAGE_word_6",
+"ev": "LUGGAGE",
+"kind": "sign",
+"fate": "ok",
+"on": 149,
+"off": 1297,
+"hits": [
+149,
+154
+],
+"pos": [
+18.16,
+-6.91,
+7.91
+]
+},
+{
+"name": "SHOPS_UP_LUGGAGE_word_7",
+"ev": "LUGGAGE",
+"kind": "sign",
+"fate": "ok",
+"on": 149,
+"off": 1297,
+"hits": [
+149,
+156,
+162,
+169
+],
+"pos": [
+17.88,
+-6.91,
+7.9
+]
+},
+{
+"name": "SHOPS_UP_LUGGAGE_word_8",
+"ev": "LUGGAGE",
+"kind": "sign",
+"fate": "ok",
+"on": 149,
+"off": 1297,
+"hits": [
+149,
+154
+],
+"pos": [
+17.62,
+-6.91,
+7.83
+]
+},
+{
+"name": "SHOPS_UP_PHOTO_sign",
+"ev": "PHOTO",
+"kind": "sign",
+"fate": "ok",
+"on": 114,
+"off": 1321,
+"hits": [
+114,
+119,
+125
+],
+"pos": [
+24.25,
+-6.75,
+8.18
+]
+},
+{
+"name": "SHOPS_UP_PHOTO_safelight",
+"ev": "PHOTO",
+"kind": "halogen",
+"fate": "ok",
+"on": 114,
+"off": 1321,
+"hits": [
+114
+],
+"pos": [
+22.2,
+-8.55,
+7.06
+]
+},
+{
+"name": "SHOPS_CASE_0",
+"ev": "ESC",
+"kind": "sign",
+"fate": "ok",
+"on": 97,
+"off": 1333,
+"hits": [
+97,
+101,
+108
+],
+"pos": [
+36.5,
+6.91,
+6.35
+]
+},
+{
+"name": "SHOPS_CASE_1",
+"ev": "ESC",
+"kind": "sign",
+"fate": "flutter",
+"on": 97,
+"off": 1333,
+"hits": [
+97,
+103,
+108,
+111
+],
+"pos": [
+37.74,
+6.91,
+6.36
+]
+},
+{
+"name": "SHOPS_CASE_2",
+"ev": "ESC",
+"kind": "sign",
+"fate": "dead",
+"on": 97,
+"off": 1333,
+"hits": [],
+"pos": [
+34.5,
+6.91,
+6.35
+]
+},
+{
+"name": "SHOPS_HALLORANS_0",
+"ev": "WEST",
+"kind": "sign",
+"fate": "ok",
+"on": 181,
+"off": 1249,
+"hits": [
+181,
+184
+],
+"pos": [
+-20.34,
+-2.24,
+6.42
+]
+},
+{
+"name": "SHOPS_HALLORANS_1",
+"ev": "WEST",
+"kind": "sign",
+"fate": "ok",
+"on": 181,
+"off": 1249,
+"hits": [
+181,
+186,
+193
+],
+"pos": [
+-20.34,
+-1.49,
+6.24
+]
+},
+{
+"name": "SHOPS_HALLORANS_2",
+"ev": "WEST",
+"kind": "sign",
+"fate": "ok",
+"on": 181,
+"off": 1249,
+"hits": [
+181,
+184,
+188
+],
+"pos": [
+-20.34,
+-0.98,
+6.37
+]
+},
+{
+"name": "SHOPS_HALLORANS_3",
+"ev": "WEST",
+"kind": "sign",
+"fate": "ok",
+"on": 181,
+"off": 1249,
+"hits": [
+181,
+187,
+191
+],
+"pos": [
+-20.34,
+-0.6,
+6.37
+]
+},
+{
+"name": "SHOPS_HALLORANS_4",
+"ev": "WEST",
+"kind": "sign",
+"fate": "ok",
+"on": 181,
+"off": 1249,
+"hits": [
+181,
+185,
+189,
+194
+],
+"pos": [
+-20.34,
+0.0,
+6.24
+]
+},
+{
+"name": "SHOPS_HALLORANS_5",
+"ev": "WEST",
+"kind": "sign",
+"fate": "ok",
+"on": 181,
+"off": 1249,
+"hits": [
+181,
+187
+],
+"pos": [
+-20.34,
+0.47,
+6.31
+]
+},
+{
+"name": "SHOPS_HALLORANS_7",
+"ev": "WEST",
+"kind": "sign",
+"fate": "ok",
+"on": 181,
+"off": 1249,
+"hits": [
+181,
+188,
+192,
+198
+],
+"pos": [
+-20.34,
+1.72,
+6.25
+]
+},
+{
+"name": "SHOPS_HALLORANS_8",
+"ev": "WEST",
+"kind": "sign",
+"fate": "dead",
+"on": 181,
+"off": 1249,
+"hits": [],
+"pos": [
+-20.34,
+2.27,
+6.66
+]
+},
+{
+"name": "SHOPS_HALLORANS_9",
+"ev": "WEST",
+"kind": "sign",
+"fate": "ok",
+"on": 181,
+"off": 1249,
+"hits": [
+181,
+187,
+193
+],
+"pos": [
+-20.34,
+2.6,
+6.32
+]
+},
+{
+"name": "SHOPS_BOOTH_header",
+"ev": "ESC",
+"kind": "sign",
+"fate": "flutter",
+"on": 97,
+"off": 1333,
+"hits": [
+97,
+102
+],
+"pos": [
+33.2,
+4.97,
+2.11
+]
+},
+{
+"name": "SHOPS_BOOTH_flash_1",
+"ev": "BOOTH_FLASH",
+"kind": "flash",
+"fate": "ok",
+"on": 668,
+"off": 715,
+"hits": [
+668,
+684,
+699,
+715
+],
+"pos": [
+33.11,
+5.15,
+1.44
+]
+},
+{
+"name": "SHOPS_BOOTH_flash_2",
+"ev": "BOOTH_FLASH",
+"kind": "flash",
+"fate": "ok",
+"on": 668,
+"off": 715,
+"hits": [
+668,
+684,
+699,
+715
+],
+"pos": [
+33.11,
+5.55,
+1.44
+]
+},
+{
+"name": "SHOPS_BOOTH_flash_3",
+"ev": "BOOTH_FLASH",
+"kind": "flash",
+"fate": "ok",
+"on": 668,
+"off": 715,
+"hits": [
+668,
+684,
+699,
+715
+],
+"pos": [
+33.11,
+5.15,
+1.12
+]
+},
+{
+"name": "SHOPS_BOOTH_flash_4",
+"ev": "BOOTH_FLASH",
+"kind": "flash",
+"fate": "ok",
+"on": 668,
+"off": 715,
+"hits": [
+668,
+684,
+699,
+715
+],
+"pos": [
+33.11,
+5.55,
+1.12
+]
+},
+{
+"name": "MACHINES_CLOCK_Enamel diffuser",
+"ev": "CLOCK",
+"kind": "bulb",
+"fate": "ok",
+"on": 97,
+"off": 1261,
+"hits": [
+97
+],
+"pos": [
+-0.42,
+0.0,
+3.4
+]
+},
+{
+"name": "MACHINES_CLOCK_Enamel diffuser.001",
+"ev": "CLOCK",
+"kind": "bulb",
+"fate": "ok",
+"on": 97,
+"off": 1261,
+"hits": [
+97
+],
+"pos": [
+0.0,
+-0.42,
+3.4
+]
+},
+{
+"name": "MACHINES_CLOCK_Enamel diffuser.002",
+"ev": "CLOCK",
+"kind": "bulb",
+"fate": "ok",
+"on": 97,
+"off": 1261,
+"hits": [
+97
+],
+"pos": [
+0.42,
+0.0,
+3.4
+]
+},
+{
+"name": "MACHINES_CLOCK_Enamel diffuser.003",
+"ev": "CLOCK",
+"kind": "bulb",
+"fate": "ok",
+"on": 97,
+"off": 1261,
+"hits": [
+97
+],
+"pos": [
+0.0,
+0.42,
+3.4
+]
+},
+{
+"name": "MACHINES_ESC_Under-rail strip",
+"ev": "ESC",
+"kind": "tube",
+"fate": "ok",
+"on": 97,
+"off": 1333,
+"hits": [
+103,
+111,
+121,
+124,
+131
+],
+"pos": [
+34.65,
+-1.35,
+2.58
+]
+},
+{
+"name": "MACHINES_ESC_Demarcation lamp",
+"ev": "ESC_RUN",
+"kind": "tube",
+"fate": "ok",
+"on": 619,
+"off": 1333,
+"hits": [
+621,
+626,
+634,
+638,
+642,
+646
+],
+"pos": [
+39.59,
+-0.85,
+4.67
+]
+},
+{
+"name": "MACHINES_ESC_Under-rail strip.001",
+"ev": "ESC",
+"kind": "tube",
+"fate": "ok",
+"on": 97,
+"off": 1333,
+"hits": [
+97,
+101,
+109
+],
+"pos": [
+34.65,
+-0.35,
+2.58
+]
+},
+{
+"name": "MACHINES_ESC_Demarcation lamp.001",
+"ev": "ESC_RUN",
+"kind": "tube",
+"fate": "ok",
+"on": 619,
+"off": 1333,
+"hits": [
+629,
+636,
+644
+],
+"pos": [
+29.71,
+-0.85,
+-0.13
+]
+},
+{
+"name": "MACHINES_ESC_Under-rail strip.002",
+"ev": "ESC",
+"kind": "tube",
+"fate": "ok",
+"on": 97,
+"off": 1333,
+"hits": [
+97,
+103,
+110,
+114,
+118
+],
+"pos": [
+34.65,
+0.35,
+2.58
+]
+},
+{
+"name": "MACHINES_ESC_Demarcation lamp.002",
+"ev": "ESC_RUN",
+"kind": "tube",
+"fate": "ok",
+"on": 619,
+"off": 1333,
+"hits": [
+619,
+625,
+633
+],
+"pos": [
+39.59,
+0.85,
+4.67
+]
+},
+{
+"name": "MACHINES_ESC_Under-rail strip.003",
+"ev": "ESC",
+"kind": "tube",
+"fate": "dead",
+"on": 97,
+"off": 1333,
+"hits": [],
+"pos": [
+34.65,
+1.35,
+2.58
+]
+},
+{
+"name": "MACHINES_ESC_Demarcation lamp.003",
+"ev": "ESC_RUN",
+"kind": "tube",
+"fate": "ok",
+"on": 619,
+"off": 1333,
+"hits": [
+626,
+634,
+640
+],
+"pos": [
+29.71,
+0.85,
+-0.13
+]
+},
+{
+"name": "MACHINES_SCREENS_Glass TV_01",
+"ev": "TV_01",
+"kind": "crt",
+"fate": "ok",
+"on": 353,
+"off": 1285,
+"hits": [
+353
+],
+"pos": [
+12.86,
+6.87,
+0.63
+]
+},
+{
+"name": "MACHINES_SCREENS_Pilot",
+"ev": "TV_01",
+"kind": "led",
+"fate": "ok",
+"on": 353,
+"off": 1285,
+"hits": [
+353
+],
+"pos": [
+12.8,
+6.86,
+0.4
+]
+},
+{
+"name": "MACHINES_SCREENS_Glass TV_02",
+"ev": "TV_02",
+"kind": "crt",
+"fate": "ok",
+"on": 358,
+"off": 1285,
+"hits": [
+358
+],
+"pos": [
+13.58,
+6.89,
+0.63
+]
+},
+{
+"name": "MACHINES_SCREENS_Pilot.001",
+"ev": "TV_02",
+"kind": "led",
+"fate": "ok",
+"on": 358,
+"off": 1285,
+"hits": [
+358
+],
+"pos": [
+13.52,
+6.88,
+0.4
+]
+},
+{
+"name": "MACHINES_SCREENS_Glass TV_03",
+"ev": "TV_03",
+"kind": "crt",
+"fate": "ok",
+"on": 358,
+"off": 1285,
+"hits": [
+358
+],
+"pos": [
+14.3,
+6.89,
+0.63
+]
+},
+{
+"name": "MACHINES_SCREENS_Pilot.002",
+"ev": "TV_03",
+"kind": "led",
+"fate": "ok",
+"on": 358,
+"off": 1285,
+"hits": [
+358
+],
+"pos": [
+14.24,
+6.88,
+0.4
+]
+},
+{
+"name": "MACHINES_SCREENS_Glass TV_04",
+"ev": "TV_04",
+"kind": "crt",
+"fate": "ok",
+"on": 363,
+"off": 1285,
+"hits": [
+363
+],
+"pos": [
+15.05,
+6.87,
+0.63
+]
+},
+{
+"name": "MACHINES_SCREENS_Pilot.003",
+"ev": "TV_04",
+"kind": "led",
+"fate": "ok",
+"on": 363,
+"off": 1285,
+"hits": [
+363
+],
+"pos": [
+14.98,
+6.86,
+0.4
+]
+},
+{
+"name": "MACHINES_SCREENS_Glass TV_05",
+"ev": "TV_05",
+"kind": "crt",
+"fate": "ok",
+"on": 368,
+"off": 1297,
+"hits": [
+368
+],
+"pos": [
+15.79,
+6.9,
+0.63
+]
+},
+{
+"name": "MACHINES_SCREENS_Pilot.004",
+"ev": "TV_05",
+"kind": "led",
+"fate": "ok",
+"on": 368,
+"off": 1297,
+"hits": [
+368
+],
+"pos": [
+15.72,
+6.89,
+0.4
+]
+},
+{
+"name": "MACHINES_SCREENS_Glass TV_06",
+"ev": "TV_06",
+"kind": "crt",
+"fate": "ok",
+"on": 368,
+"off": 1297,
+"hits": [
+368
+],
+"pos": [
+16.54,
+6.89,
+0.63
+]
+},
+{
+"name": "MACHINES_SCREENS_Pilot.005",
+"ev": "TV_06",
+"kind": "led",
+"fate": "ok",
+"on": 368,
+"off": 1297,
+"hits": [
+368
+],
+"pos": [
+16.48,
+6.88,
+0.4
+]
+},
+{
+"name": "MACHINES_SCREENS_Glass TV_07",
+"ev": "TV_07",
+"kind": "crt",
+"fate": "ok",
+"on": 373,
+"off": 1297,
+"hits": [
+373
+],
+"pos": [
+17.29,
+6.88,
+0.63
+]
+},
+{
+"name": "MACHINES_SCREENS_Pilot.006",
+"ev": "TV_07",
+"kind": "led",
+"fate": "ok",
+"on": 373,
+"off": 1297,
+"hits": [
+373
+],
+"pos": [
+17.22,
+6.87,
+0.4
+]
+},
+{
+"name": "MACHINES_SCREENS_Glass TV_08",
+"ev": "TV_08",
+"kind": "crt",
+"fate": "ok",
+"on": 353,
+"off": 1285,
+"hits": [
+353
+],
+"pos": [
+12.84,
+7.04,
+1.19
+]
+},
+{
+"name": "MACHINES_SCREENS_Pilot.007",
+"ev": "TV_08",
+"kind": "led",
+"fate": "ok",
+"on": 353,
+"off": 1285,
+"hits": [
+353
+],
+"pos": [
+12.78,
+7.03,
+0.96
+]
+},
+{
+"name": "MACHINES_SCREENS_Glass TV_09",
+"ev": "TV_09",
+"kind": "crt",
+"fate": "ok",
+"on": 353,
+"off": 1285,
+"hits": [
+353
+],
+"pos": [
+13.58,
+7.01,
+1.19
+]
+},
+{
+"name": "MACHINES_SCREENS_Pilot.008",
+"ev": "TV_09",
+"kind": "led",
+"fate": "ok",
+"on": 353,
+"off": 1285,
+"hits": [
+353
+],
+"pos": [
+13.52,
+7.0,
+0.96
+]
+},
+{
+"name": "MACHINES_SCREENS_Glass TV_10",
+"ev": "TV_10",
+"kind": "crt",
+"fate": "ok",
+"on": 358,
+"off": 1285,
+"hits": [
+358
+],
+"pos": [
+14.34,
+7.01,
+1.19
+]
+},
+{
+"name": "MACHINES_SCREENS_Pilot.009",
+"ev": "TV_10",
+"kind": "led",
+"fate": "ok",
+"on": 358,
+"off": 1285,
+"hits": [
+358
+],
+"pos": [
+14.28,
+7.0,
+0.96
+]
+},
+{
+"name": "MACHINES_SCREENS_Glass TV_11",
+"ev": "TV_11",
+"kind": "crt",
+"fate": "ok",
+"on": 363,
+"off": 1285,
+"hits": [
+363
+],
+"pos": [
+15.07,
+7.02,
+1.19
+]
+},
+{
+"name": "MACHINES_SCREENS_Pilot.010",
+"ev": "TV_11",
+"kind": "led",
+"fate": "ok",
+"on": 363,
+"off": 1285,
+"hits": [
+363
+],
+"pos": [
+15.01,
+7.01,
+0.96
+]
+},
+{
+"name": "MACHINES_SCREENS_Glass TV_12",
+"ev": "TV_12",
+"kind": "crt",
+"fate": "ok",
+"on": 363,
+"off": 1297,
+"hits": [
+363
+],
+"pos": [
+15.78,
+7.01,
+1.19
+]
+},
+{
+"name": "MACHINES_SCREENS_Pilot.011",
+"ev": "TV_12",
+"kind": "led",
+"fate": "ok",
+"on": 363,
+"off": 1297,
+"hits": [
+363
+],
+"pos": [
+15.72,
+7.0,
+0.96
+]
+},
+{
+"name": "MACHINES_SCREENS_Glass TV_13",
+"ev": "TV_13",
+"kind": "crt",
+"fate": "ok",
+"on": 368,
+"off": 1297,
+"hits": [
+368
+],
+"pos": [
+16.53,
+7.02,
+1.19
+]
+},
+{
+"name": "MACHINES_SCREENS_Pilot.012",
+"ev": "TV_13",
+"kind": "led",
+"fate": "ok",
+"on": 368,
+"off": 1297,
+"hits": [
+368
+],
+"pos": [
+16.47,
+7.01,
+0.96
+]
+},
+{
+"name": "MACHINES_SCREENS_Glass TV_14",
+"ev": "TV_14",
+"kind": "crt",
+"fate": "ok",
+"on": 368,
+"off": 1297,
+"hits": [
+368
+],
+"pos": [
+17.27,
+7.02,
+1.19
+]
+},
+{
+"name": "MACHINES_SCREENS_Pilot.013",
+"ev": "TV_14",
+"kind": "led",
+"fate": "ok",
+"on": 368,
+"off": 1297,
+"hits": [
+368
+],
+"pos": [
+17.2,
+7.01,
+0.96
+]
+},
+{
+"name": "MACHINES_SCREENS_Glass TV_15",
+"ev": "TV_15",
+"kind": "crt",
+"fate": "ok",
+"on": 348,
+"off": 1285,
+"hits": [
+348
+],
+"pos": [
+12.86,
+7.17,
+1.75
+]
+},
+{
+"name": "MACHINES_SCREENS_Pilot.014",
+"ev": "TV_15",
+"kind": "led",
+"fate": "ok",
+"on": 348,
+"off": 1285,
+"hits": [
+348
+],
+"pos": [
+12.79,
+7.16,
+1.52
+]
+},
+{
+"name": "MACHINES_SCREENS_Glass TV_16",
+"ev": "TV_16",
+"kind": "crt",
+"fate": "ok",
+"on": 353,
+"off": 1285,
+"hits": [
+353
+],
+"pos": [
+13.61,
+7.17,
+1.75
+]
+},
+{
+"name": "MACHINES_SCREENS_Pilot.015",
+"ev": "TV_16",
+"kind": "led",
+"fate": "ok",
+"on": 353,
+"off": 1285,
+"hits": [
+353
+],
+"pos": [
+13.55,
+7.15,
+1.52
+]
+},
+{
+"name": "MACHINES_SCREENS_Glass TV_17",
+"ev": "TV_17",
+"kind": "crt",
+"fate": "ok",
+"on": 358,
+"off": 1285,
+"hits": [
+358
+],
+"pos": [
+14.35,
+7.16,
+1.75
+]
+},
+{
+"name": "MACHINES_SCREENS_Pilot.016",
+"ev": "TV_17",
+"kind": "led",
+"fate": "ok",
+"on": 358,
+"off": 1285,
+"hits": [
+358
+],
+"pos": [
+14.29,
+7.14,
+1.52
+]
+},
+{
+"name": "MACHINES_SCREENS_Glass TV_18",
+"ev": "TV_18",
+"kind": "crt",
+"fate": "ok",
+"on": 358,
+"off": 1285,
+"hits": [
+358
+],
+"pos": [
+15.06,
+7.16,
+1.75
+]
+},
+{
+"name": "MACHINES_SCREENS_Pilot.017",
+"ev": "TV_18",
+"kind": "led",
+"fate": "ok",
+"on": 358,
+"off": 1285,
+"hits": [
+358
+],
+"pos": [
+15.0,
+7.15,
+1.52
+]
+},
+{
+"name": "MACHINES_SCREENS_Glass TV_19",
+"ev": "TV_19",
+"kind": "crt",
+"fate": "ok",
+"on": 363,
+"off": 1297,
+"hits": [
+363
+],
+"pos": [
+15.78,
+7.17,
+1.75
+]
+},
+{
+"name": "MACHINES_SCREENS_Pilot.018",
+"ev": "TV_19",
+"kind": "led",
+"fate": "ok",
+"on": 363,
+"off": 1297,
+"hits": [
+363
+],
+"pos": [
+15.71,
+7.16,
+1.52
+]
+},
+{
+"name": "MACHINES_SCREENS_Glass TV_20",
+"ev": "TV_20",
+"kind": "crt",
+"fate": "ok",
+"on": 363,
+"off": 1297,
+"hits": [
+363
+],
+"pos": [
+16.54,
+7.18,
+1.75
+]
+},
+{
+"name": "MACHINES_SCREENS_Pilot.019",
+"ev": "TV_20",
+"kind": "led",
+"fate": "ok",
+"on": 363,
+"off": 1297,
+"hits": [
+363
+],
+"pos": [
+16.48,
+7.16,
+1.52
+]
+},
+{
+"name": "MACHINES_SCREENS_Glass TV_21",
+"ev": "TV_21",
+"kind": "crt",
+"fate": "ok",
+"on": 368,
+"off": 1297,
+"hits": [
+368
+],
+"pos": [
+17.29,
+7.16,
+1.75
+]
+},
+{
+"name": "MACHINES_SCREENS_Pilot.020",
+"ev": "TV_21",
+"kind": "led",
+"fate": "ok",
+"on": 368,
+"off": 1297,
+"hits": [
+368
+],
+"pos": [
+17.22,
+7.15,
+1.52
+]
+},
+{
+"name": "MACHINES_SCREENS_Glass TV_22",
+"ev": "TV_22",
+"kind": "crt",
+"fate": "ok",
+"on": 348,
+"off": 1285,
+"hits": [
+348
+],
+"pos": [
+12.86,
+7.31,
+2.31
+]
+},
+{
+"name": "MACHINES_SCREENS_Pilot.021",
+"ev": "TV_22",
+"kind": "led",
+"fate": "ok",
+"on": 348,
+"off": 1285,
+"hits": [
+348
+],
+"pos": [
+12.8,
+7.3,
+2.08
+]
+},
+{
+"name": "MACHINES_SCREENS_Glass TV_23",
+"ev": "TV_23",
+"kind": "crt",
+"fate": "ok",
+"on": 353,
+"off": 1285,
+"hits": [
+353
+],
+"pos": [
+13.6,
+7.32,
+2.31
+]
+},
+{
+"name": "MACHINES_SCREENS_Pilot.022",
+"ev": "TV_23",
+"kind": "led",
+"fate": "ok",
+"on": 353,
+"off": 1285,
+"hits": [
+353
+],
+"pos": [
+13.54,
+7.31,
+2.08
+]
+},
+{
+"name": "MACHINES_SCREENS_Glass TV_24",
+"ev": "TV_24",
+"kind": "crt",
+"fate": "ok",
+"on": 353,
+"off": 1285,
+"hits": [
+353
+],
+"pos": [
+14.34,
+7.29,
+2.31
+]
+},
+{
+"name": "MACHINES_SCREENS_Pilot.023",
+"ev": "TV_24",
+"kind": "led",
+"fate": "ok",
+"on": 353,
+"off": 1285,
+"hits": [
+353
+],
+"pos": [
+14.28,
+7.27,
+2.08
+]
+},
+{
+"name": "MACHINES_SCREENS_Glass TV_25",
+"ev": "TV_25",
+"kind": "crt",
+"fate": "ok",
+"on": 358,
+"off": 1285,
+"hits": [
+358
+],
+"pos": [
+15.08,
+7.33,
+2.31
+]
+},
+{
+"name": "MACHINES_SCREENS_Pilot.024",
+"ev": "TV_25",
+"kind": "led",
+"fate": "ok",
+"on": 358,
+"off": 1285,
+"hits": [
+358
+],
+"pos": [
+15.02,
+7.31,
+2.08
+]
+},
+{
+"name": "MACHINES_SCREENS_Glass TV_26",
+"ev": "TV_26",
+"kind": "crt",
+"fate": "ok",
+"on": 358,
+"off": 1297,
+"hits": [
+358
+],
+"pos": [
+15.8,
+7.3,
+2.31
+]
+},
+{
+"name": "MACHINES_SCREENS_Pilot.025",
+"ev": "TV_26",
+"kind": "led",
+"fate": "ok",
+"on": 358,
+"off": 1297,
+"hits": [
+358
+],
+"pos": [
+15.74,
+7.29,
+2.08
+]
+},
+{
+"name": "MACHINES_SCREENS_Glass TV_27",
+"ev": "TV_27",
+"kind": "crt",
+"fate": "ok",
+"on": 363,
+"off": 1297,
+"hits": [
+363
+],
+"pos": [
+16.51,
+7.3,
+2.31
+]
+},
+{
+"name": "MACHINES_SCREENS_Pilot.026",
+"ev": "TV_27",
+"kind": "led",
+"fate": "ok",
+"on": 363,
+"off": 1297,
+"hits": [
+363
+],
+"pos": [
+16.45,
+7.3,
+2.08
+]
+},
+{
+"name": "MACHINES_SCREENS_Glass TV_28",
+"ev": "TV_28",
+"kind": "crt",
+"fate": "ok",
+"on": 368,
+"off": 1297,
+"hits": [
+368
+],
+"pos": [
+17.27,
+7.29,
+2.31
+]
+},
+{
+"name": "MACHINES_SCREENS_Pilot.027",
+"ev": "TV_28",
+"kind": "led",
+"fate": "ok",
+"on": 368,
+"off": 1297,
+"hits": [
+368
+],
+"pos": [
+17.21,
+7.27,
+2.08
+]
+},
+{
+"name": "MACHINES_SCREENS_Game tube CAB_01",
+"ev": "CAB_01",
+"kind": "crt",
+"fate": "ok",
+"on": 513,
+"off": 1309,
+"hits": [
+513
+],
+"pos": [
+22.72,
+6.87,
+1.33
+]
+},
+{
+"name": "MACHINES_SCREENS_Marquee CAB_01",
+"ev": "CAB_01",
+"kind": "sign",
+"fate": "ok",
+"on": 513,
+"off": 1309,
+"hits": [
+513,
+516
+],
+"pos": [
+22.73,
+6.72,
+1.74
+]
+},
+{
+"name": "MACHINES_SCREENS_Reject",
+"ev": "CAB_01",
+"kind": "led",
+"fate": "ok",
+"on": 513,
+"off": 1309,
+"hits": [
+513
+],
+"pos": [
+22.65,
+6.63,
+0.65
+]
+},
+{
+"name": "MACHINES_SCREENS_Reject.001",
+"ev": "CAB_01",
+"kind": "led",
+"fate": "ok",
+"on": 513,
+"off": 1309,
+"hits": [
+513
+],
+"pos": [
+22.82,
+6.63,
+0.65
+]
+},
+{
+"name": "MACHINES_SCREENS_Game tube CAB_02",
+"ev": "CAB_02",
+"kind": "crt",
+"fate": "ok",
+"on": 509,
+"off": 1321,
+"hits": [
+509
+],
+"pos": [
+23.52,
+6.84,
+1.33
+]
+},
+{
+"name": "MACHINES_SCREENS_Marquee CAB_02",
+"ev": "CAB_02",
+"kind": "sign",
+"fate": "ok",
+"on": 509,
+"off": 1321,
+"hits": [
+509,
+514
+],
+"pos": [
+23.51,
+6.69,
+1.74
+]
+},
+{
+"name": "MACHINES_SCREENS_Reject.002",
+"ev": "CAB_02",
+"kind": "led",
+"fate": "ok",
+"on": 509,
+"off": 1321,
+"hits": [
+509
+],
+"pos": [
+23.42,
+6.61,
+0.65
+]
+},
+{
+"name": "MACHINES_SCREENS_Reject.003",
+"ev": "CAB_02",
+"kind": "led",
+"fate": "ok",
+"on": 509,
+"off": 1321,
+"hits": [
+509
+],
+"pos": [
+23.59,
+6.6,
+0.65
+]
+},
+{
+"name": "MACHINES_SCREENS_Game tube CAB_03",
+"ev": "CAB_03",
+"kind": "crt",
+"fate": "ok",
+"on": 489,
+"off": 1321,
+"hits": [
+489
+],
+"pos": [
+25.25,
+10.27,
+1.33
+]
+},
+{
+"name": "MACHINES_SCREENS_Marquee CAB_03",
+"ev": "CAB_03",
+"kind": "sign",
+"fate": "ok",
+"on": 489,
+"off": 1321,
+"hits": [
+489,
+493,
+497
+],
+"pos": [
+25.25,
+10.12,
+1.74
+]
+},
+{
+"name": "MACHINES_SCREENS_Reject.004",
+"ev": "CAB_03",
+"kind": "led",
+"fate": "ok",
+"on": 489,
+"off": 1321,
+"hits": [
+489
+],
+"pos": [
+25.16,
+10.03,
+0.65
+]
+},
+{
+"name": "MACHINES_SCREENS_Reject.005",
+"ev": "CAB_03",
+"kind": "led",
+"fate": "ok",
+"on": 489,
+"off": 1321,
+"hits": [
+489
+],
+"pos": [
+25.34,
+10.03,
+0.65
+]
+},
+{
+"name": "MACHINES_SCREENS_Game tube CAB_04",
+"ev": "CAB_04",
+"kind": "crt",
+"fate": "ok",
+"on": 494,
+"off": 1321,
+"hits": [
+494
+],
+"pos": [
+26.1,
+10.32,
+1.33
+]
+},
+{
+"name": "MACHINES_SCREENS_Marquee CAB_04",
+"ev": "CAB_04",
+"kind": "sign",
+"fate": "ok",
+"on": 494,
+"off": 1321,
+"hits": [
+494,
+501,
+508
+],
+"pos": [
+26.09,
+10.17,
+1.74
+]
+},
+{
+"name": "MACHINES_SCREENS_Reject.006",
+"ev": "CAB_04",
+"kind": "led",
+"fate": "ok",
+"on": 494,
+"off": 1321,
+"hits": [
+494
+],
+"pos": [
+26.0,
+10.08,
+0.65
+]
+},
+{
+"name": "MACHINES_SCREENS_Reject.007",
+"ev": "CAB_04",
+"kind": "led",
+"fate": "ok",
+"on": 494,
+"off": 1321,
+"hits": [
+494
+],
+"pos": [
+26.17,
+10.08,
+0.65
+]
+},
+{
+"name": "MACHINES_SCREENS_Game tube CAB_05",
+"ev": "CAB_05",
+"kind": "crt",
+"fate": "ok",
+"on": 496,
+"off": 1321,
+"hits": [
+496
+],
+"pos": [
+26.95,
+10.25,
+1.33
+]
+},
+{
+"name": "MACHINES_SCREENS_Marquee CAB_05",
+"ev": "CAB_05",
+"kind": "sign",
+"fate": "ok",
+"on": 496,
+"off": 1321,
+"hits": [
+496,
+500,
+503,
+508
+],
+"pos": [
+26.95,
+10.1,
+1.74
+]
+},
+{
+"name": "MACHINES_SCREENS_Reject.008",
+"ev": "CAB_05",
+"kind": "led",
+"fate": "ok",
+"on": 496,
+"off": 1321,
+"hits": [
+496
+],
+"pos": [
+26.87,
+10.01,
+0.65
+]
+},
+{
+"name": "MACHINES_SCREENS_Reject.009",
+"ev": "CAB_05",
+"kind": "led",
+"fate": "ok",
+"on": 496,
+"off": 1321,
+"hits": [
+496
+],
+"pos": [
+27.04,
+10.01,
+0.65
+]
+},
+{
+"name": "MACHINES_SCREENS_Game tube CAB_06",
+"ev": "CAB_06",
+"kind": "crt",
+"fate": "ok",
+"on": 502,
+"off": 1321,
+"hits": [
+502
+],
+"pos": [
+27.8,
+10.3,
+1.33
+]
+},
+{
+"name": "MACHINES_SCREENS_Marquee CAB_06",
+"ev": "CAB_06",
+"kind": "sign",
+"fate": "ok",
+"on": 502,
+"off": 1321,
+"hits": [
+502,
+509,
+516,
+522
+],
+"pos": [
+27.8,
+10.15,
+1.74
+]
+},
+{
+"name": "MACHINES_SCREENS_Reject.010",
+"ev": "CAB_06",
+"kind": "led",
+"fate": "ok",
+"on": 502,
+"off": 1321,
+"hits": [
+502
+],
+"pos": [
+27.71,
+10.06,
+0.65
+]
+},
+{
+"name": "MACHINES_SCREENS_Reject.011",
+"ev": "CAB_06",
+"kind": "led",
+"fate": "ok",
+"on": 502,
+"off": 1321,
+"hits": [
+502
+],
+"pos": [
+27.89,
+10.06,
+0.65
+]
+},
+{
+"name": "MACHINES_SCREENS_Letter board",
+"ev": "CLAW",
+"kind": "sign",
+"fate": "ok",
+"on": 497,
+"off": 1321,
+"hits": [
+497,
+503,
+508
+],
+"pos": [
+27.11,
+6.48,
+1.76
+]
+},
+{
+"name": "MACHINES_SCREENS_Prize chase",
+"ev": "CLAW",
+"kind": "bulb",
+"fate": "ok",
+"on": 497,
+"off": 1321,
+"hits": [
+497
+],
+"pos": [
+26.71,
+6.51,
+0.84
+]
+},
+{
+"name": "MACHINES_SCREENS_Prize chase.001",
+"ev": "CLAW",
+"kind": "bulb",
+"fate": "dead",
+"on": 497,
+"off": 1321,
+"hits": [],
+"pos": [
+26.71,
+6.51,
+0.92
+]
+},
+{
+"name": "MACHINES_SCREENS_Prize chase.002",
+"ev": "CLAW",
+"kind": "bulb",
+"fate": "ok",
+"on": 497,
+"off": 1321,
+"hits": [
+497
+],
+"pos": [
+26.71,
+6.51,
+0.99
+]
+},
+{
+"name": "MACHINES_SCREENS_Prize chase.003",
+"ev": "CLAW",
+"kind": "bulb",
+"fate": "dead",
+"on": 497,
+"off": 1321,
+"hits": [],
+"pos": [
+26.71,
+6.51,
+1.07
+]
+},
+{
+"name": "MACHINES_SCREENS_Prize chase.004",
+"ev": "CLAW",
+"kind": "bulb",
+"fate": "ok",
+"on": 497,
+"off": 1321,
+"hits": [
+497
+],
+"pos": [
+26.71,
+6.51,
+1.14
+]
+},
+{
+"name": "MACHINES_SCREENS_Prize chase.005",
+"ev": "CLAW",
+"kind": "bulb",
+"fate": "ok",
+"on": 497,
+"off": 1321,
+"hits": [
+497
+],
+"pos": [
+26.71,
+6.51,
+1.22
+]
+},
+{
+"name": "MACHINES_SCREENS_Prize chase.006",
+"ev": "CLAW",
+"kind": "bulb",
+"fate": "dead",
+"on": 497,
+"off": 1321,
+"hits": [],
+"pos": [
+26.71,
+6.51,
+1.29
+]
+},
+{
+"name": "MACHINES_SCREENS_Prize chase.007",
+"ev": "CLAW",
+"kind": "bulb",
+"fate": "ok",
+"on": 497,
+"off": 1321,
+"hits": [
+497
+],
+"pos": [
+26.71,
+6.51,
+1.37
+]
+},
+{
+"name": "MACHINES_SCREENS_Prize chase.008",
+"ev": "CLAW",
+"kind": "bulb",
+"fate": "ok",
+"on": 497,
+"off": 1321,
+"hits": [
+497
+],
+"pos": [
+26.71,
+6.51,
+1.45
+]
+},
+{
+"name": "MACHINES_SCREENS_Prize chase.009",
+"ev": "CLAW",
+"kind": "bulb",
+"fate": "ok",
+"on": 497,
+"off": 1321,
+"hits": [
+497
+],
+"pos": [
+26.71,
+6.51,
+1.52
+]
+},
+{
+"name": "MACHINES_SCREENS_Prize chase.010",
+"ev": "CLAW",
+"kind": "bulb",
+"fate": "ok",
+"on": 497,
+"off": 1321,
+"hits": [
+497
+],
+"pos": [
+26.71,
+6.51,
+1.6
+]
+},
+{
+"name": "MACHINES_SCREENS_Prize chase.011",
+"ev": "CLAW",
+"kind": "bulb",
+"fate": "ok",
+"on": 497,
+"off": 1321,
+"hits": [
+497
+],
+"pos": [
+27.51,
+6.5,
+0.84
+]
+},
+{
+"name": "MACHINES_SCREENS_Prize chase.012",
+"ev": "CLAW",
+"kind": "bulb",
+"fate": "ok",
+"on": 497,
+"off": 1321,
+"hits": [
+497
+],
+"pos": [
+27.51,
+6.5,
+0.92
+]
+},
+{
+"name": "MACHINES_SCREENS_Prize chase.013",
+"ev": "CLAW",
+"kind": "bulb",
+"fate": "ok",
+"on": 497,
+"off": 1321,
+"hits": [
+497
+],
+"pos": [
+27.51,
+6.5,
+0.99
+]
+},
+{
+"name": "MACHINES_SCREENS_Prize chase.014",
+"ev": "CLAW",
+"kind": "bulb",
+"fate": "ok",
+"on": 497,
+"off": 1321,
+"hits": [
+497
+],
+"pos": [
+27.51,
+6.5,
+1.07
+]
+},
+{
+"name": "MACHINES_SCREENS_Prize chase.015",
+"ev": "CLAW",
+"kind": "bulb",
+"fate": "ok",
+"on": 497,
+"off": 1321,
+"hits": [
+497
+],
+"pos": [
+27.51,
+6.5,
+1.14
+]
+},
+{
+"name": "MACHINES_SCREENS_Prize chase.016",
+"ev": "CLAW",
+"kind": "bulb",
+"fate": "ok",
+"on": 497,
+"off": 1321,
+"hits": [
+497
+],
+"pos": [
+27.51,
+6.5,
+1.22
+]
+},
+{
+"name": "MACHINES_SCREENS_Prize chase.017",
+"ev": "CLAW",
+"kind": "bulb",
+"fate": "dead",
+"on": 497,
+"off": 1321,
+"hits": [],
+"pos": [
+27.51,
+6.5,
+1.29
+]
+},
+{
+"name": "MACHINES_SCREENS_Prize chase.018",
+"ev": "CLAW",
+"kind": "bulb",
+"fate": "ok",
+"on": 497,
+"off": 1321,
+"hits": [
+497
+],
+"pos": [
+27.51,
+6.5,
+1.37
+]
+},
+{
+"name": "MACHINES_SCREENS_Prize chase.019",
+"ev": "CLAW",
+"kind": "bulb",
+"fate": "ok",
+"on": 497,
+"off": 1321,
+"hits": [
+497
+],
+"pos": [
+27.51,
+6.5,
+1.45
+]
+},
+{
+"name": "MACHINES_SCREENS_Prize chase.020",
+"ev": "CLAW",
+"kind": "bulb",
+"fate": "ok",
+"on": 497,
+"off": 1321,
+"hits": [
+497
+],
+"pos": [
+27.51,
+6.5,
+1.52
+]
+},
+{
+"name": "MACHINES_SCREENS_Prize chase.021",
+"ev": "CLAW",
+"kind": "bulb",
+"fate": "ok",
+"on": 497,
+"off": 1321,
+"hits": [
+497
+],
+"pos": [
+27.51,
+6.5,
+1.6
+]
+},
+{
+"name": "MACHINES_SCREENS_Drop",
+"ev": "CLAW",
+"kind": "led",
+"fate": "ok",
+"on": 497,
+"off": 1321,
+"hits": [
+497
+],
+"pos": [
+27.04,
+6.45,
+0.8
+]
+},
+{
+"name": "MACHINES_RIDE_Start button",
+"ev": "ROCKET",
+"kind": "bulb",
+"fate": "dead",
+"on": 503,
+"off": 1321,
+"hits": [],
+"pos": [
+27.29,
+3.82,
+1.1
+]
+},
+{
+"name": "MACHINES_RIDE_Running light",
+"ev": "ROCKET",
+"kind": "bulb",
+"fate": "dead",
+"on": 503,
+"off": 1321,
+"hits": [],
+"pos": [
+27.71,
+4.44,
+0.86
+]
+},
+{
+"name": "MACHINES_RIDE_Running light.001",
+"ev": "ROCKET",
+"kind": "bulb",
+"fate": "ok",
+"on": 503,
+"off": 1321,
+"hits": [
+503
+],
+"pos": [
+27.64,
+4.51,
+0.85
+]
+},
+{
+"name": "MACHINES_RIDE_Running light.002",
+"ev": "ROCKET",
+"kind": "bulb",
+"fate": "dead",
+"on": 503,
+"off": 1321,
+"hits": [],
+"pos": [
+27.58,
+4.58,
+0.84
+]
+},
+{
+"name": "MACHINES_RIDE_Running light.003",
+"ev": "ROCKET",
+"kind": "bulb",
+"fate": "ok",
+"on": 503,
+"off": 1321,
+"hits": [
+503
+],
+"pos": [
+27.5,
+4.65,
+0.84
+]
+},
+{
+"name": "MACHINES_RIDE_Running light.004",
+"ev": "ROCKET",
+"kind": "bulb",
+"fate": "ok",
+"on": 503,
+"off": 1321,
+"hits": [
+503
+],
+"pos": [
+27.43,
+4.7,
+0.85
+]
+},
+{
+"name": "MACHINES_RIDE_Running light.005",
+"ev": "ROCKET",
+"kind": "bulb",
+"fate": "ok",
+"on": 503,
+"off": 1321,
+"hits": [
+503
+],
+"pos": [
+27.35,
+4.74,
+0.85
+]
+},
+{
+"name": "MACHINES_RIDE_Running light.006",
+"ev": "ROCKET",
+"kind": "bulb",
+"fate": "dead",
+"on": 503,
+"off": 1321,
+"hits": [],
+"pos": [
+27.27,
+4.79,
+0.86
+]
+},
+{
+"name": "MACHINES_RIDE_Running light.007",
+"ev": "ROCKET",
+"kind": "bulb",
+"fate": "ok",
+"on": 503,
+"off": 1321,
+"hits": [
+503
+],
+"pos": [
+27.19,
+4.83,
+0.87
+]
+},
+{
+"name": "MACHINES_RIDE_Running light.008",
+"ev": "ROCKET",
+"kind": "bulb",
+"fate": "ok",
+"on": 503,
+"off": 1321,
+"hits": [
+503
+],
+"pos": [
+27.11,
+4.86,
+0.88
+]
+},
+{
+"name": "MACHINES_RIDE_Running light.009",
+"ev": "ROCKET",
+"kind": "bulb",
+"fate": "ok",
+"on": 503,
+"off": 1321,
+"hits": [
+503
+],
+"pos": [
+27.02,
+4.9,
+0.89
+]
+},
+{
+"name": "MACHINES_RIDE_Running light.010",
+"ev": "ROCKET",
+"kind": "bulb",
+"fate": "ok",
+"on": 503,
+"off": 1321,
+"hits": [
+503
+],
+"pos": [
+26.94,
+4.93,
+0.9
+]
+},
+{
+"name": "MACHINES_RIDE_Running light.011",
+"ev": "ROCKET",
+"kind": "bulb",
+"fate": "ok",
+"on": 503,
+"off": 1321,
+"hits": [
+503
+],
+"pos": [
+26.85,
+4.96,
+0.91
+]
+},
+{
+"name": "MACHINES_RIDE_Running light.012",
+"ev": "ROCKET",
+"kind": "bulb",
+"fate": "dead",
+"on": 503,
+"off": 1321,
+"hits": [],
+"pos": [
+26.76,
+4.98,
+0.93
+]
+},
+{
+"name": "MACHINES_RIDE_Running light.013",
+"ev": "ROCKET",
+"kind": "bulb",
+"fate": "dead",
+"on": 503,
+"off": 1321,
+"hits": [],
+"pos": [
+26.67,
+4.99,
+0.94
+]
+},
+{
+"name": "MACHINES_RIDE_Running light.014",
+"ev": "ROCKET",
+"kind": "bulb",
+"fate": "ok",
+"on": 503,
+"off": 1321,
+"hits": [
+503
+],
+"pos": [
+27.52,
+4.01,
+0.86
+]
+},
+{
+"name": "MACHINES_RIDE_Running light.015",
+"ev": "ROCKET",
+"kind": "bulb",
+"fate": "dead",
+"on": 503,
+"off": 1321,
+"hits": [],
+"pos": [
+27.42,
+4.02,
+0.85
+]
+},
+{
+"name": "MACHINES_RIDE_Running light.016",
+"ev": "ROCKET",
+"kind": "bulb",
+"fate": "ok",
+"on": 503,
+"off": 1321,
+"hits": [
+503
+],
+"pos": [
+27.32,
+4.02,
+0.84
+]
+},
+{
+"name": "MACHINES_RIDE_Running light.017",
+"ev": "ROCKET",
+"kind": "bulb",
+"fate": "ok",
+"on": 503,
+"off": 1321,
+"hits": [
+503
+],
+"pos": [
+27.23,
+4.03,
+0.84
+]
+},
+{
+"name": "MACHINES_RIDE_Running light.018",
+"ev": "ROCKET",
+"kind": "bulb",
+"fate": "ok",
+"on": 503,
+"off": 1321,
+"hits": [
+503
+],
+"pos": [
+27.14,
+4.05,
+0.85
+]
+},
+{
+"name": "MACHINES_RIDE_Running light.019",
+"ev": "ROCKET",
+"kind": "bulb",
+"fate": "ok",
+"on": 503,
+"off": 1321,
+"hits": [
+503
+],
+"pos": [
+27.05,
+4.08,
+0.85
+]
+},
+{
+"name": "MACHINES_RIDE_Running light.020",
+"ev": "ROCKET",
+"kind": "bulb",
+"fate": "ok",
+"on": 503,
+"off": 1321,
+"hits": [
+503
+],
+"pos": [
+26.97,
+4.11,
+0.86
+]
+},
+{
+"name": "MACHINES_RIDE_Running light.021",
+"ev": "ROCKET",
+"kind": "bulb",
+"fate": "dead",
+"on": 503,
+"off": 1321,
+"hits": [],
+"pos": [
+26.88,
+4.14,
+0.87
+]
+},
+{
+"name": "MACHINES_RIDE_Running light.022",
+"ev": "ROCKET",
+"kind": "bulb",
+"fate": "dead",
+"on": 503,
+"off": 1321,
+"hits": [],
+"pos": [
+26.8,
+4.18,
+0.88
+]
+},
+{
+"name": "MACHINES_RIDE_Running light.023",
+"ev": "ROCKET",
+"kind": "bulb",
+"fate": "ok",
+"on": 503,
+"off": 1321,
+"hits": [
+503
+],
+"pos": [
+26.72,
+4.22,
+0.89
+]
+},
+{
+"name": "MACHINES_RIDE_Running light.024",
+"ev": "ROCKET",
+"kind": "bulb",
+"fate": "dead",
+"on": 503,
+"off": 1321,
+"hits": [],
+"pos": [
+26.64,
+4.26,
+0.9
+]
+},
+{
+"name": "MACHINES_RIDE_Running light.025",
+"ev": "ROCKET",
+"kind": "bulb",
+"fate": "ok",
+"on": 503,
+"off": 1321,
+"hits": [
+503
+],
+"pos": [
+26.56,
+4.31,
+0.91
+]
+},
+{
+"name": "MACHINES_RIDE_Running light.026",
+"ev": "ROCKET",
+"kind": "bulb",
+"fate": "ok",
+"on": 503,
+"off": 1321,
+"hits": [
+503
+],
+"pos": [
+26.48,
+4.36,
+0.93
+]
+},
+{
+"name": "MACHINES_RIDE_Running light.027",
+"ev": "ROCKET",
+"kind": "bulb",
+"fate": "ok",
+"on": 503,
+"off": 1321,
+"hits": [
+503
+],
+"pos": [
+26.41,
+4.42,
+0.94
+]
+},
+{
+"name": "MACHINES_RIDE_Furnace",
+"ev": "ROCKET",
+"kind": "bulb",
+"fate": "ok",
+"on": 503,
+"off": 1321,
+"hits": [
+503
+],
+"pos": [
+27.93,
+4.08,
+0.95
+]
+},
+{
+"name": "MACHINES_SMALL_Pilot",
+"ev": "SECURITY",
+"kind": "led",
+"fate": "ok",
+"on": 261,
+"off": 295,
+"hits": [
+261
+],
+"pos": [
+15.24,
+-3.79,
+3.79
+]
+},
+{
+"name": "TABLE_bulb",
+"ev": "ALWAYS",
+"kind": "bulb",
+"fate": "ok",
+"on": -10000,
+"off": 1000000,
+"hits": [],
+"pos": [
+51.28,
+-1.2,
+6.76
+]
+},
+{
+"name": "TABLE_menu_1",
+"ev": "MENU_01",
+"kind": "sign",
+"fate": "ok",
+"on": 923,
+"off": 1345,
+"hits": [
+923,
+930,
+935
+],
+"pos": [
+45.5,
+12.02,
+7.46
+]
+},
+{
+"name": "TABLE_menu_1_tube0",
+"ev": "MENU_01",
+"kind": "tube",
+"fate": "ends",
+"on": 923,
+"off": 1345,
+"hits": [
+923,
+930,
+975,
+1031,
+1176
+],
+"pos": [
+47.1,
+12.12,
+7.26
+]
+},
+{
+"name": "TABLE_menu_1_tube1",
+"ev": "MENU_01",
+"kind": "tube",
+"fate": "ok",
+"on": 923,
+"off": 1345,
+"hits": [
+928,
+933,
+941,
+945
+],
+"pos": [
+47.1,
+12.12,
+7.62
+]
+},
+{
+"name": "TABLE_menu_2",
+"ev": "MENU_02",
+"kind": "sign",
+"fate": "ok",
+"on": 932,
+"off": 1357,
+"hits": [
+932,
+938,
+941,
+946
+],
+"pos": [
+53.5,
+12.02,
+7.46
+]
+},
+{
+"name": "TABLE_menu_2_weak",
+"ev": "MENU_02",
+"kind": "sign",
+"fate": "flutter",
+"on": 932,
+"off": 1357,
+"hits": [
+932,
+937,
+942,
+947
+],
+"pos": [
+54.3,
+12.02,
+7.46
+]
+},
+{
+"name": "TABLE_menu_3",
+"ev": "MENU_03",
+"kind": "sign",
+"fate": "ok",
+"on": 946,
+"off": 1357,
+"hits": [
+946,
+950,
+953,
+956
+],
+"pos": [
+61.5,
+12.02,
+7.46
+]
+},
+{
+"name": "TABLE_menu_3_tube0",
+"ev": "MENU_03",
+"kind": "tube",
+"fate": "ends",
+"on": 946,
+"off": 1357,
+"hits": [
+951,
+957,
+983,
+1035,
+1212
+],
+"pos": [
+59.9,
+12.12,
+7.26
+]
+},
+{
+"name": "TABLE_menu_3_tube1",
+"ev": "MENU_03",
+"kind": "tube",
+"fate": "ok",
+"on": 946,
+"off": 1357,
+"hits": [
+951,
+957,
+964,
+970
+],
+"pos": [
+59.9,
+12.12,
+7.62
+]
+},
+{
+"name": "TABLE_name_3",
+"ev": "MENU_03",
+"kind": "sign",
+"fate": "ok",
+"on": 946,
+"off": 1357,
+"hits": [
+946,
+951,
+956,
+960
+],
+"pos": [
+61.51,
+11.97,
+8.32
+]
+},
+{
+"name": "TABLE_menu_4",
+"ev": "MENU_04",
+"kind": "sign",
+"fate": "ok",
+"on": 960,
+"off": 1357,
+"hits": [
+960,
+965,
+971,
+978
+],
+"pos": [
+65.52,
+6.0,
+7.46
+]
+},
+{
+"name": "TABLE_menu_4_weak",
+"ev": "MENU_04",
+"kind": "sign",
+"fate": "dead",
+"on": 960,
+"off": 1357,
+"hits": [],
+"pos": [
+65.52,
+6.8,
+7.46
+]
+},
+{
+"name": "TABLE_menu_5",
+"ev": "MENU_05",
+"kind": "sign",
+"fate": "ok",
+"on": 972,
+"off": 1357,
+"hits": [
+972,
+979,
+985,
+989
+],
+"pos": [
+65.52,
+-6.0,
+7.46
+]
+},
+{
+"name": "TABLE_menu_5_weak",
+"ev": "MENU_05",
+"kind": "sign",
+"fate": "flutter",
+"on": 972,
+"off": 1357,
+"hits": [
+972,
+977
+],
+"pos": [
+65.52,
+-6.0,
+7.46
+]
+},
+{
+"name": "TABLE_name_5",
+"ev": "MENU_05",
+"kind": "sign",
+"fate": "ok",
+"on": 972,
+"off": 1357,
+"hits": [
+972,
+976,
+981
+],
+"pos": [
+65.47,
+-6.0,
+8.32
+]
+},
+{
+"name": "TABLE_menu_6",
+"ev": "MENU_06",
+"kind": "sign",
+"fate": "ok",
+"on": 983,
+"off": 1357,
+"hits": [
+983,
+990,
+995
+],
+"pos": [
+61.5,
+-12.02,
+7.46
+]
+},
+{
+"name": "TABLE_menu_6_tube0",
+"ev": "MENU_06",
+"kind": "tube",
+"fate": "ends",
+"on": 983,
+"off": 1357,
+"hits": [
+983,
+989,
+995,
+1023,
+1139,
+1229
+],
+"pos": [
+60.7,
+-12.12,
+7.26
+]
+},
+{
+"name": "TABLE_menu_6_tube1",
+"ev": "MENU_06",
+"kind": "tube",
+"fate": "ok",
+"on": 983,
+"off": 1357,
+"hits": [
+992,
+1000,
+1007,
+1012
+],
+"pos": [
+60.7,
+-12.12,
+7.62
+]
+},
+{
+"name": "TABLE_menu_7",
+"ev": "MENU_07",
+"kind": "sign",
+"fate": "ok",
+"on": 993,
+"off": 1357,
+"hits": [
+993,
+999
+],
+"pos": [
+53.1,
+-12.02,
+7.46
+]
+},
+{
+"name": "TABLE_menu_7_weak",
+"ev": "MENU_07",
+"kind": "sign",
+"fate": "flutter",
+"on": 993,
+"off": 1357,
+"hits": [
+993,
+998
+],
+"pos": [
+55.9,
+-12.02,
+7.46
+]
+},
+{
+"name": "TABLE_name_7",
+"ev": "MENU_07",
+"kind": "sign",
+"fate": "ok",
+"on": 993,
+"off": 1357,
+"hits": [
+993,
+999,
+1004
+],
+"pos": [
+53.5,
+-11.97,
+8.35
+]
+},
+{
+"name": "TABLE_menu_8",
+"ev": "MENU_08",
+"kind": "sign",
+"fate": "ok",
+"on": 1006,
+"off": 1345,
+"hits": [
+1006,
+1010,
+1013,
+1017
+],
+"pos": [
+45.9,
+-12.02,
+7.46
+]
+},
+{
+"name": "TABLE_menu_8_tube0",
+"ev": "MENU_08",
+"kind": "tube",
+"fate": "ends",
+"on": 1006,
+"off": 1345,
+"hits": [
+1016,
+1022,
+1066,
+1303
+],
+"pos": [
+43.1,
+-12.12,
+7.26
+]
+},
+{
+"name": "TABLE_menu_8_tube1",
+"ev": "MENU_08",
+"kind": "tube",
+"fate": "ok",
+"on": 1006,
+"off": 1345,
+"hits": [
+1014,
+1018,
+1023,
+1027
+],
+"pos": [
+43.1,
+-12.12,
+7.62
+]
+},
+{
+"name": "TABLE_brewer_led",
+"ev": "ALWAYS",
+"kind": "led",
+"fate": "ok",
+"on": -10000,
+"off": 1000000,
+"hits": [],
+"pos": [
+67.48,
+-6.78,
+6.24
+]
+},
+{
+"name": "TABLE_palm_trunk",
+"ev": "PALM",
+"kind": "neon",
+"fate": "ok",
+"on": 885,
+"off": 1345,
+"hits": [
+885,
+887
+],
+"pos": [
+45.6,
+2.84,
+6.38
+]
+},
+{
+"name": "TABLE_frond_1",
+"ev": "FROND_01",
+"kind": "neon",
+"fate": "ok",
+"on": 890,
+"off": 1345,
+"hits": [
+890,
+893,
+895
+],
+"pos": [
+45.32,
+3.06,
+7.01
+]
+},
+{
+"name": "TABLE_frond_2",
+"ev": "FROND_02",
+"kind": "neon",
+"fate": "ok",
+"on": 894,
+"off": 1345,
+"hits": [
+894,
+897,
+903,
+908,
+913
+],
+"pos": [
+45.14,
+3.2,
+7.35
+]
+},
+{
+"name": "TABLE_frond_3",
+"ev": "FROND_03",
+"kind": "neon",
+"fate": "ok",
+"on": 896,
+"off": 1345,
+"hits": [
+896,
+898
+],
+"pos": [
+45.16,
+3.18,
+7.73
+]
+},
+{
+"name": "TABLE_frond_4",
+"ev": "FROND_04",
+"kind": "neon",
+"fate": "ok",
+"on": 900,
+"off": 1345,
+"hits": [
+900,
+904,
+906,
+910,
+913
+],
+"pos": [
+45.43,
+2.98,
+8.02
+]
+},
+{
+"name": "TABLE_frond_5",
+"ev": "FROND_05",
+"kind": "neon",
+"fate": "ok",
+"on": 905,
+"off": 1345,
+"hits": [
+905,
+911
+],
+"pos": [
+45.86,
+2.64,
+8.02
+]
+},
+{
+"name": "TABLE_frond_6",
+"ev": "FROND_06",
+"kind": "neon",
+"fate": "ok",
+"on": 909,
+"off": 1345,
+"hits": [
+909,
+911
+],
+"pos": [
+46.13,
+2.44,
+7.73
+]
+},
+{
+"name": "TABLE_frond_7",
+"ev": "FROND_07",
+"kind": "neon",
+"fate": "ok",
+"on": 914,
+"off": 1345,
+"hits": [
+914,
+916,
+919,
+923
+],
+"pos": [
+46.15,
+2.42,
+7.35
+]
+},
+{
+"name": "TABLE_frond_8",
+"ev": "FROND_08",
+"kind": "neon",
+"fate": "ok",
+"on": 920,
+"off": 1345,
+"hits": [
+920,
+923
+],
+"pos": [
+45.96,
+2.56,
+7.01
+]
+},
+{
+"name": "TABLE_raft_1_tube0",
+"ev": "F1",
+"kind": "tube",
+"fate": "ok",
+"on": 875,
+"off": 1345,
+"hits": [
+875,
+881,
+890,
+896
+],
+"pos": [
+42.7,
+-2.25,
+8.35
+]
+},
+{
+"name": "TABLE_raft_1_tube1",
+"ev": "F1",
+"kind": "tube",
+"fate": "ok",
+"on": 875,
+"off": 1345,
+"hits": [
+885,
+891,
+896,
+899,
+904,
+908
+],
+"pos": [
+43.4,
+-2.25,
+8.35
+]
+},
+{
+"name": "TABLE_raft_1_tube2",
+"ev": "F1",
+"kind": "tube",
+"fate": "ok",
+"on": 875,
+"off": 1345,
+"hits": [
+881,
+887,
+896,
+901,
+905,
+911
+],
+"pos": [
+44.15,
+-2.25,
+8.35
+]
+},
+{
+"name": "TABLE_raft_1_tube3",
+"ev": "F2",
+"kind": "tube",
+"fate": "ok",
+"on": 951,
+"off": 1357,
+"hits": [
+951,
+956,
+962,
+969,
+974,
+980
+],
+"pos": [
+45.0,
+-2.25,
+8.35
+]
+},
+{
+"name": "TABLE_raft_2_tube0",
+"ev": "F3",
+"kind": "tube",
+"fate": "ok",
+"on": 1009,
+"off": 1357,
+"hits": [
+1009,
+1012,
+1019,
+1024,
+1027
+],
+"pos": [
+54.26,
+-4.6,
+8.28
+]
+},
+{
+"name": "TABLE_raft_2_tube1",
+"ev": "F3",
+"kind": "tube",
+"fate": "flutter",
+"on": 1009,
+"off": 1357,
+"hits": [
+1010,
+1015,
+1018,
+1023,
+1028,
+1032
+],
+"pos": [
+54.76,
+-4.59,
+8.35
+]
+},
+{
+"name": "TABLE_raft_2_tube2",
+"ev": "F3",
+"kind": "tube",
+"fate": "ends",
+"on": 1009,
+"off": 1357,
+"hits": [
+1009,
+1069,
+1284
+],
+"pos": [
+55.25,
+-4.59,
+8.42
+]
+},
+{
+"name": "TABLE_raft_3_tube0",
+"ev": "F2",
+"kind": "tube",
+"fate": "ok",
+"on": 951,
+"off": 1357,
+"hits": [
+952,
+957,
+965,
+971,
+976,
+979
+],
+"pos": [
+52.65,
+5.62,
+8.36
+]
+},
+{
+"name": "TABLE_raft_3_tube1",
+"ev": "F2",
+"kind": "tube",
+"fate": "dead",
+"on": 951,
+"off": 1357,
+"hits": [],
+"pos": [
+53.15,
+5.61,
+8.36
+]
+},
+{
+"name": "TABLE_raft_3_tube2",
+"ev": "F3",
+"kind": "tube",
+"fate": "ok",
+"on": 1009,
+"off": 1357,
+"hits": [
+1011,
+1019,
+1027
+],
+"pos": [
+53.65,
+5.59,
+8.36
+]
+},
+{
+"name": "TABLE_raft_3_tube3",
+"ev": "F3",
+"kind": "tube",
+"fate": "ok",
+"on": 1009,
+"off": 1357,
+"hits": [
+1009,
+1018,
+1023,
+1028,
+1033
+],
+"pos": [
+54.15,
+5.58,
+8.36
+]
+}
+]

@@ -1,0 +1,32 @@
+"""SPINDRIFT: thin snow the wind drags low over the empty field (B5b-B7), lit from behind by the castle.  Owner: WORLD.  Called by core/snow.py.
+Two skins that follow the ground (8 and 20 cm: the snakes one sees looking down) and some standing veils (what one sees against the light).  Pattern runs on path.tw.  No shadows, no bounces."""
+import bpy, math
+import numpy as np
+from world import NT
+from ground import terrain, fbm, ss, ground_z
+RANGE = (440, 816); V = (-.9, 3.6)          # m/s of the blown snow (the air above is slower than the gusts at the ground look)
+def _mat(S, name, stand):
+    m = bpy.data.materials.new(name); m.use_nodes = True; m.node_tree.nodes.clear(); n = NT(m.node_tree); tw = S.clock(m.node_tree, "tw").outputs[0]; pos = n.node("ShaderNodeNewGeometry").outputs["Position"]; X, Y, Z = n.node("ShaderNodeSeparateXYZ", {0: pos}).outputs; at = n.node("ShaderNodeAttribute", attribute_name="fade"); fade = at.outputs["Fac"]; h = n.node("ShaderNodeAttribute", attribute_name="h").outputs["Fac"]
+    L = math.hypot(*V); ux, uy = V[0] / L, V[1] / L; a = n.math('SUBTRACT', n.math('ADD', n.math('MULTIPLY', X, ux), n.math('MULTIPLY', Y, uy)), n.math('MULTIPLY', tw, L)); b = n.math('SUBTRACT', n.math('MULTIPLY', X, uy), n.math('MULTIPLY', Y, ux)); cv = lambda p, q, r=0.: n.node("ShaderNodeCombineXYZ", {0: p, 1: q, 2: r}).outputs[0]; k = n.math('MULTIPLY', tw, .9)
+    warp = n.math('SUBTRACT', n.noise(cv(n.math('MULTIPLY', a, .55), n.math('MULTIPLY', b, .5), k), 1., 3), .5); b2 = n.math('ADD', b, n.math('MULTIPLY', warp, 2.3))
+    if stand: v = n.math('MULTIPLY', Z, 3.2); s = n.noise(cv(n.math('MULTIPLY', a, .42), n.math('ADD', v, n.math('MULTIPLY', a, .22)), n.math('ADD', b, k)), 1.25, 5, .60); f = n.noise(cv(n.math('MULTIPLY', a, 2.6), n.math('MULTIPLY', Z, 26.), b), 1., 4, .65)
+    else: s = n.noise(cv(n.math('MULTIPLY', a, .30), n.math('MULTIPLY', b2, 2.1), k), 1., 5, .58); f = n.noise(cv(n.math('MULTIPLY', a, 1.7), n.math('MULTIPLY', b2, 19.), k), 1., 4, .68)
+    gust = n.map(n.noise(cv(n.math('MULTIPLY', a, .13), n.math('MULTIPLY', b, .16), 7.), 1., 2), .36, .60, .10, 1.); al = n.math('MULTIPLY', n.math('MULTIPLY', n.map(s, .41 if stand else .455, .63 if stand else .625), n.map(f, .25, .70, .30, 1.)), n.math('MULTIPLY', gust, fade)); dist = n.node("ShaderNodeCameraData").outputs["View Distance"]
+    if stand: al = n.math('MULTIPLY', al, n.math('MULTIPLY', n.map(h, 0., 1., 1., 0.), n.map(dist, 2.2, 6.5))); al = n.math('MULTIPLY', al, n.map(n.math('ABSOLUTE', n.vmath('DOT_PRODUCT', n.node("ShaderNodeNewGeometry").outputs["Incoming"], (1., 0., 0.))), .45, .9)); top = .52
+    else: al = n.math('MULTIPLY', al, n.map(dist, 1.1, 2.6)); g = n.math('ABSOLUTE', n.vmath('DOT_PRODUCT', n.node("ShaderNodeNewGeometry").outputs["Incoming"], (0., 0., 1.))); al = n.math('MULTIPLY', al, n.map(g, .015, .10)); top = .62
+    fac = n.math('MULTIPLY', al, top, clamp=True); c = (.84, .87, .91); sh = n.node("ShaderNodeMixShader", {0: .62 if stand else .35, 1: n.node("ShaderNodeBsdfDiffuse", {"Color": c}).outputs[0], 2: n.node("ShaderNodeBsdfTranslucent", {"Color": c}).outputs[0]}).outputs[0]
+    look = n.vmath('SCALE', n.node("ShaderNodeNewGeometry").outputs["Incoming"], scale=-1.); band = n.map(n.vmath('DOT_PRODUCT', look, (.985, 0., .17)), .55, .99); em = n.node("ShaderNodeEmission", {"Color": n.mix(band, (.62, .74, 1.), (1., .70, .45)), "Strength": n.math('MULTIPLY_ADD', band, .72, .035)}).outputs[0]; sh = n.node("ShaderNodeAddShader", {0: sh, 1: em}).outputs[0]; m.cycles.emission_sampling = 'NONE'          # ice dust throws the castle's light forward
+    n.node("ShaderNodeOutputMaterial", {"Surface": n.node("ShaderNodeMixShader", {0: fac, 1: n.node("ShaderNodeBsdfTransparent").outputs[0], 2: sh}).outputs[0]}); m.use_backface_culling = False; return m
+def _grid(name, P3, fade, h, mat, C):
+    n, m = P3.shape[:2]; me = bpy.data.meshes.new(name); me.vertices.add(n * m); me.vertices.foreach_set("co", P3.astype(np.float32).ravel()); i, j = np.meshgrid(np.arange(n - 1), np.arange(m - 1), indexing="ij"); a = (i * m + j).ravel(); q = np.stack([a, a + m, a + m + 1, a + 1], 1).astype(np.int32); me.loops.add(q.size); me.loops.foreach_set("vertex_index", q.ravel()); me.polygons.add(len(q)); me.polygons.foreach_set("loop_start", np.arange(0, q.size, 4, dtype=np.int32)); me.update(calc_edges=True); me.shade_smooth()
+    for k, v in (("fade", fade), ("h", h)): t = me.attributes.new(k, 'FLOAT', 'POINT'); t.data.foreach_set("value", np.broadcast_to(v, (n, m)).astype(np.float32).ravel())
+    me.materials.append(mat); o = bpy.data.objects.new(name, me); C.objects.link(o); o["nolod"] = True; o.cycles.use_motion_blur = False; o.visible_shadow = o.visible_diffuse = o.visible_glossy = o.visible_transmission = o.visible_volume_scatter = False; return o
+def build(S, C):
+    if not S.needs(*RANGE): return
+    out = []; low, up = _mat(S, "WORLD_drift_low", False), _mat(S, "WORLD_drift_up", True); X = np.arange(52, 112, .5); Y = np.arange(-30, 30.1, .5); XX, YY = np.meshgrid(X, Y, indexing="ij"); G = np.asarray(ground_z(XX.ravel(), YY.ravel()), float).reshape(XX.shape)
+    man = 1 - .85 * np.exp(-(((XX - 80.1) / 1.6) ** 2 + (YY / 1.6) ** 2)); ed = ss(52, 58, XX) * (1 - ss(71.5, 77., XX + 2.2 * fbm(XX / 3., YY / 3.4, 330, 3))) * (1 - ss(20, 30, np.abs(YY)))          # none round the men: level streaks over their feet read as water
+    for k, (z, w) in enumerate(((.075, 1.), (.19, .75))): P3 = np.stack([XX, YY, G + z * (1 + .5 * fbm(XX / 2.3, YY / 3.1, 300 + k, 3))], 2); out.append(_grid(f"WORLD_drift_low{k}", P3, ed * man * w, 0., low, C))
+    u = np.linspace(0, 1, 9)
+    for k, (x, hh, w) in enumerate(((60.5, .42, .8), (64.5, .55, 1.), (69., .5, .9), (74., .6, 1.), (86., .8, .30), (94., 1.0, .35), (104., 1.3, .5))):          # each stands across the view, wavy in plan, higher the farther away
+        y = np.arange(-26, 26.1, .4); xx = x + 1.3 * fbm(y / 5., 0 * y + k, 310, 3) + .02 * y; H = hh * (1 + .6 * fbm(y / 2.2, 0 * y + k, 320, 3)); g = np.asarray(ground_z(xx, y), float); P3 = np.stack([np.repeat(xx[:, None], 9, 1) + .15 * u * H[:, None], np.repeat(y[:, None], 9, 1), (g - .03)[:, None] + u[None] * H[:, None]], 2); f = w * (1 - ss(17, 26, np.abs(y))); f = f * (1 - .9 * np.exp(-((y / 1.3) ** 2))) if abs(x - 79.5) < 1 else f; out.append(_grid(f"WORLD_drift_up{k}", P3, f[:, None], u[None], up, C))
+    S.show(out, *RANGE); print("SNOW spindrift", len(out), "cards", flush=True); return out

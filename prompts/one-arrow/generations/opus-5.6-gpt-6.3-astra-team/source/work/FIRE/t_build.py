@@ -1,0 +1,4 @@
+"""builds FIRE and B5 without rendering, reports what fails: q.py cpu --gb 4 -- --python work/FIRE/t_build.py [-- frames modules]"""
+import sys, os; sys.path[:0] = ["core"]; import bpy; import film
+a = sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else []; fr = [int(x) for x in (a[0] if a else "300,446,464,474,482,500").split(",")]; mo = (a[1] if len(a) > 1 else "FIRE,B5").split(",")
+S = film.build(fr, None, {}, mo, []); import shot; print("OBJECTS", len(bpy.data.objects), [o.name for o in bpy.data.objects if o.name.startswith(("FIRE_B", "FIRE_D", "FIRE_P"))][:40]); m = bpy.data.materials.get("FIRE_BANNER"); print("NODES", len(m.node_tree.nodes) if m else None, "invalid", [l.from_node.name for l in m.node_tree.links if not l.is_valid] if m else ""); print("T_BUILD WARN", film.WARNINGS if hasattr(film, "WARNINGS") else shot.WARNINGS, flush=True)

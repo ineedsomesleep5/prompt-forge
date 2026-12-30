@@ -1,0 +1,5 @@
+"""finish.py TAG [first_frame=1] [last_frame=846] : preview_TAG.mp4 + SOUND's mix from that film frame on (black tail to 864 if it ends at 846) -> stills/ASM/preview_TAG_sound.mp4"""
+import subprocess,sys; t=sys.argv[1]; a=int(sys.argv[2]) if len(sys.argv)>2 else 1; b=int(sys.argv[3]) if len(sys.argv)>3 else 846; b=864 if b>=845 else b; n=b-a+1; i=f"stills/ASM/preview_{t}.mp4"; o=f"stills/ASM/preview_{t}_sound.mp4"
+T=["-colorspace","bt709","-color_primaries","bt709","-color_trc","bt709","-color_range","tv"]
+subprocess.run(["ffmpeg","-y","-loglevel","error","-i",i,"-ss",f"{(a-1)/24:.6f}","-i","sound/one_arrow_mix.wav","-filter_complex",f"[0:v]tpad=stop_mode=add:stop_duration=2:color=black,trim=end_frame={n},setpts=PTS-STARTPTS[v]","-map","[v]","-map","1:a","-c:v","libx264","-crf","17","-pix_fmt","yuv420p",*T,"-c:a","aac","-b:a","384k","-t",f"{n/24:.6f}","-movflags","+faststart",o],check=True)
+print(o,n,subprocess.run(["ffprobe","-v","error","-count_frames","-show_entries","stream=codec_type,nb_read_frames,duration,color_space","-of","csv",o],capture_output=True,text=True).stdout)

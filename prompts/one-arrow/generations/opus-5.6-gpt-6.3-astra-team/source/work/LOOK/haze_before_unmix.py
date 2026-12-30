@@ -1,0 +1,57 @@
+"""LOOK: the winter air, computed from the Mist pass (antialiased, lens-blurred) instead of a rendered volume. Pure function of (pixels, frame).
+Height fog (density falls off with height) lit by the baked sky, plus the glow of every fire in the air (exact single-scatter integral of a point light along each camera ray).
+add(rgb, mist, frame, C) -> rgb      C = settings (see DEF).    Camera: core/cams/FILM.json.   Fires: cache/LOOK/lamps.json (written by core/look.py)"""
+import os, json, math, numpy as np, cv2
+from functools import lru_cache
+from numba import njit, prange
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+MIST = 300.; SKY = 2.2                       # must match core/look.py
+DEF = dict(vis=135., height=26., sky=1.0, fire=1.0, g=.55, floor=.32, low=70., lowh=1.1)      # floor: nothing (sky, great fire) keeps less than this, so edges against the sky get no halo
+@lru_cache(None)
+def cams():
+    try: d = json.load(open(os.path.join(ROOT, "core", "cams", "FILM.json"), encoding="utf-8")); return {int(e["n"]): e for e in d["f"]}
+    except Exception: return {}
+@lru_cache(None)
+def air():
+    """colour of thick haze per direction = the low sky, smoothed the way haze smooths it. (180 az x 24 el, 0..60 deg)"""
+    s = np.load(os.path.join(ROOT, "publish", "tex", "LOOK_sky_lo.npy")) * SKY; h, w = s.shape[:2]                   # row 0 = zenith, centre = +X
+    up = np.concatenate([s[:h // 2], s[:h // 2][::-1]], 0); p = w // 4; q = np.concatenate([up[:, -p:], up, up[:, :p]], 1)
+    n = cv2.GaussianBlur(q, (0, 0), sigmaX=16, sigmaY=6)[:, p:-p]; b = cv2.GaussianBlur(q, (0, 0), sigmaX=70, sigmaY=24)[:, p:-p]
+    a = (.22 * n + .78 * b) * np.float32([.80, .99, 1.11])[:h // 2][::-1]; return np.ascontiguousarray(a, np.float32)                               # row 0 = horizon, row h/2 = zenith
+@lru_cache(None)
+def fires():
+    try: return json.load(open(os.path.join(ROOT, "cache", "LOOK", "lamps.json")))
+    except Exception: return []
+def rot(q):
+    w, x, y, z = q; return np.array([[1 - 2 * (y * y + z * z), 2 * (x * y - w * z), 2 * (x * z + w * y)], [2 * (x * y + w * z), 1 - 2 * (x * x + z * z), 2 * (y * z - w * x)], [2 * (x * z - w * y), 2 * (y * z + w * x), 1 - 2 * (x * x + y * y)]])
+@njit(cache=True, fastmath=True, parallel=True)
+def lay(a, mist, o, M, fx, A, F, sig, hs, sky, fire, g, fl, slow, hl):
+    H, W, _ = a.shape; ah, aw, _ = A.shape; nf = F.shape[0]
+    for y in prange(H):
+        for x in range(W):
+            cx = (x + .5 - W / 2) / W * fx; cy = -(y + .5 - H / 2) / W * fx
+            dx = M[0, 0] * cx + M[0, 1] * cy - M[0, 2]; dy = M[1, 0] * cx + M[1, 1] * cy - M[1, 2]; dz = M[2, 0] * cx + M[2, 1] * cy - M[2, 2]
+            n = 1 / math.sqrt(dx * dx + dy * dy + dz * dz); dx *= n; dy *= n; dz *= n
+            m = min(1., max(0., mist[y, x])); d = m * m * 300.
+            k = dz * d / hs; e = (1 - math.exp(-k)) / k if abs(k) > 1e-4 else 1.
+            kl = dz * d / hl; el = (1 - math.exp(-min(kl, 60.))) / kl if kl > 1e-4 else (1. if kl > -1e-4 else (math.exp(min(-kl, 12.)) - 1) / -kl)
+            tau = sig * math.exp(-max(o[2], 0.) / hs) * d * e + slow * min(d, math.exp(-max(o[2], 0.) / hl) * d * el); T = max(fl, math.exp(-max(tau, 0.)))
+            u = (.5 - math.atan2(dy, dx) / (2 * math.pi)) * aw - .5; v = max(0., math.asin(max(-1., min(1., dz))) / (.5 * math.pi) * ah); iv = min(ah - 2, int(v)); tv = min(1., v - iv); iu = int(math.floor(u)); tu = u - iu
+            r = [0., 0., 0.]
+            for i in range(nf):
+                qx = F[i, 0] - o[0]; qy = F[i, 1] - o[1]; qz = F[i, 2] - o[2]; t0 = qx * dx + qy * dy + qz * dz; r2 = qx * qx + qy * qy + qz * qz
+                h2 = max(r2 - t0 * t0, 0.) + F[i, 7]; h = math.sqrt(h2); dd = min(d, 400.); I = (math.atan((dd - t0) / h) + math.atan(t0 / h)) / h
+                if I <= 0: continue
+                c = t0 / math.sqrt(r2 + 1e-6); ph = (1 - g * g) / (4 * math.pi * (1 + g * g - 2 * g * c) ** 1.5); R = math.sqrt(r2); s = I * ph * F[i, 3] * math.exp(-sig * R) * sig * fire
+                for j in range(3): r[j] += s * F[i, 4 + j]
+            for j in range(3):
+                q = (A[iv, iu % aw, j] * (1 - tu) + A[iv, (iu + 1) % aw, j] * tu) * (1 - tv) + (A[iv + 1, iu % aw, j] * (1 - tu) + A[iv + 1, (iu + 1) % aw, j] * tu) * tv
+                a[y, x, j] = a[y, x, j] * T + q * sky * (1 - T) + r[j]
+def add(rgb, mist, frame, C=None):
+    C = {**DEF, **(C or {})}; K = cams(); a = np.ascontiguousarray(rgb, np.float32).copy()
+    if K: c = K[max(min(K), min(max(K), int(round(frame))))]; o, M, lens = np.array(c["loc"], float), rot(c["quat"]), c["lens"]
+    else: o, M, lens = np.array([0, 0, 1.7]), np.array([[0, 0, -1.], [-1, 0, 0], [0, 1, 0]]), 26.
+    F = []
+    for l in fires():
+        k = l["k"]; f = [p[0] for p in k]; F.append([*l["at"], np.interp(frame, f, [p[1] for p in k]) / (4 * math.pi), *l["col"], l["r"] ** 2])
+    F = np.array(F, float).reshape(-1, 8); lay(a, np.ascontiguousarray(mist, np.float32), o, M, 36. / lens, air(), F, 1. / C["vis"], C["height"], C["sky"], C["fire"], C["g"], C["floor"], 1. / C["low"], C["lowh"]); return a

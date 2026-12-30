@@ -1,0 +1,5 @@
+# Facade light and occupancy atlas
+
+[All assignments](README.md) · [Direction and revisions](../feedback.md)
+
+Write code only. Do NOT generate any images, textures, renders, audio, previews or bakes, no children. Own {{FOLDER}}\src\facade_atlas.py Blender 5.2 NumPy code for a procedural 4096² lighting texture. Read CONTRACT.md. Define make(root) that ONLY when director calls AFTER 3pm Chicago will create a PNG to project/downloads/facade.png. Use Blender Python bundled numpy + stdlib, no deps. 128 bays x128 floors, 32px each, seamless wrap and no outer border, V upwards. RGB sRGB interior emission from dim to lit apartments and offices, dark unlit panes, nuanced clusters of warm amber and neutral blue-white, interrupted runs of strip lights, ceiling fixtures, varied roller shade heights, furniture silhouettes, mullions, dark spandrels, correlated floors and units, realistic photograph at night, NO bloom. Lighting map only, no perspective. Write src/facade_atlas.md with precise call and UV mapping for lead (other agent). No editing other files. Verify via code review only.

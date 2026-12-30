@@ -1,0 +1,39 @@
+{
+ "base": {
+  "samples": 96,
+  "adaptive_threshold": 0.008,
+  "adaptive_min_samples": 16,
+  "max_bounces": 8,
+  "diffuse_bounces": 2,
+  "glossy_bounces": 3,
+  "transmission_bounces": 6,
+  "transparent_max_bounces": 32,
+  "volume_bounces": 0,
+  "sample_clamp_direct": 0,
+  "sample_clamp_indirect": 4,
+  "blur_glossy": 0.5,
+  "denoiser": "OPENIMAGEDENOISE",
+  "denoising_input_passes": "RGB_ALBEDO_NORMAL",
+  "denoising_prefilter": "ACCURATE",
+  "percent": 100,
+  "_despeckle": 1,
+  "denoising_use_gpu": true,
+  "denoising_quality": "HIGH"
+ },
+ "R10": {
+  "samples": 192,
+  "adaptive_threshold": 0.004
+ },
+ "R11": {
+  "samples": 192,
+  "adaptive_threshold": 0.004
+ },
+ "R01": {
+  "samples": 96,
+  "_curves": "THICK_LINEAR"
+ },
+ "R02": {
+  "samples": 96,
+  "_curves": "THICK_LINEAR"
+ }
+}

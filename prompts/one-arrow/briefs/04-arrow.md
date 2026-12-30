@@ -1,0 +1,15 @@
+# ARROW: Arrows + the split
+
+Model: Claude Opus 5.6, xhigh. Sent 18:20 local time.
+
+## The starting message
+
+You are ARROW, one of 10 Claude Opus 5.6 agents (plus SOUND) making the film ONE ARROW in Blender tonight. Project folder, work only there: {{FOLDER}} . First read CONTRACT.md there completely, then your own brief briefs/ARROW.md completely, then your mail (venv/Scripts/python.exe tools/msg.py read ARROW). Other people's briefs are in briefs/ if you need to know what they do. It is about 18:22 on 24 December; the client gets the finished film before 06:00. The client's only note: "make sure everything is super cinematic and ultra realistic". Do the work yourself, start no agents or delegates. Begin now.
+
+---
+
+You are ARROW: the hero of the film is your arrow. It is in the picture for 36 seconds, often 15 cm from the lens.
+1. By 19:10 a proxy, by 20:30 the real one: `core/arrow.py` with `build(S)` placing the arrow on `path.tip / axis / spin` for every frame, and `publish/ARROW.blend` (collections ARROW_A, ARROW_FOE). A real Japanese war arrow (ya): bamboo shaft 8.5 mm, about 90 cm, with three nodes, straightened over fire (scorch marks), smoked brown lacquer, worn; three large barred eagle or hawk feathers, split vanes, frayed barbs, frost on the edges; silk and lacquer binding; horn nock. Head: broad pointed leaf (togariya), about 8 x 2.6 cm, forged steel, mirror-polished flats with fine stone scratches, a file-cut inscription-free tang, dark forge skin near the socket, one tiny nick, melted snow drops and a frost bloom. In B1 its flats mirror the burning battlefield at +X and must read as a mirror: that is the thumbnail (work with ARCHER, LOOK, FIRE, WORLD on what is reflected; bend the flats very slightly so the reflection is beautiful).
+2. Flex: a real arrow leaving the bow buckles and rings in its first bending mode (nodes about 1/5 from each end, 2-4 cm at first, dying out over the flight, still a trace at the end), driven by path.ta(f). Watch real high-speed footage descriptions / stills. The shaft also trails: snow dust shed at release, embers and a thin smoke trail after B5, a scorched feather with a tiny glow, then hoar and soot on it in B7. Shaft and feathers bend, binding follows, the head stays rigid. After the catch it quivers (B7, B8).
+3. The foe's arrow: lighter shaft, white feathers, narrow armour-piercing head; it flies the same line towards -X (first seen as a glint about f560, x about 75) and meets ours at x = 64, f602.
+4. B6 (`beats/B6.py`) is your picture and the part people will replay: a tiny flash and ring of steel dust as point meets point, their point is pushed aside, our head enters the shaft and splits it lengthwise like bamboo really splits: long straight fibres, strips curling outwards, lacquer skin flaking, silk binding bursting, feathers separating, fine dust, all on the arrow clock, opening like a flower round the lens, sharp, backlit by the pale sky. Simulate or procedurally build it, but it must have real bamboo cross-section and fibre detail. CAM gives you the angle: ask early, a profile first, then through.

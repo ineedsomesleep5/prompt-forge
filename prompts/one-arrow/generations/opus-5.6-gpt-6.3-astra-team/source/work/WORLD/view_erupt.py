@@ -1,0 +1,6 @@
+"""close look at the eruption and the hero pieces in fire light: q.py gpu --gb 5 -- --python work/WORLD/view_erupt.py -- out.png kind"""
+import sys; sys.path.insert(0, "core"); from common import *
+a = args(); reset(); setup_render(w=1280, h=760, spp=40); s = bpy.context.scene; w = bpy.data.worlds.new("w"); s.world = w; w.use_nodes = True; bg = next(x for x in w.node_tree.nodes if x.type == 'BACKGROUND'); bg.inputs[0].default_value = (.035, .045, .06, 1)
+for nm, X, Y in ((("big0", .1, 0),) if a[1] == "big" else (("foot0", -1.0, 0), ("foot1", -.15, .2), ("foot2", .85, 0))): c = append_collection("publish/CLODS_HERO.blend", "CLE_" + nm); [setattr(o, "location", (X, Y, 0)) for o in c.objects]
+bpy.ops.mesh.primitive_plane_add(size=12); p = bpy.context.object; m = bpy.data.materials.new("g"); m.use_nodes = True; next(n for n in m.node_tree.nodes if n.type == 'BSDF_PRINCIPLED').inputs[0].default_value = (.10, .09, .085, 1); p.data.materials.append(m)
+area("K", (2.4, 3.0, 1.6), (0, 0, .5), 1.2, 520, (1, .47, .17)); area("K2", (-3.2, 2.0, 1.2), (0, 0, .4), 1.2, 260, (1, .47, .17)); area("F", (-1, -3, 4.5), (0, 0, .5), 4, 210, (.6, .76, 1)); camera((0, -2.3, .85), (0, 0, .46), 26, 9, 2.3); render(a[0])

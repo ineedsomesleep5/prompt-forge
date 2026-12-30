@@ -1,0 +1,5 @@
+# Story edit · three unmistakable beats
+
+[All assignments](README.md) · [Direction and revisions](../feedback.md)
+
+Work as a film trailer editor and writer in {{FOLDER}}. Audience will see an original 60s 4:5 sci-fi short on X. User wants it cinematically spectacular and self-explanatory immediately, even before voice or a score. All cuts 30fps. Study the real stills under delivery/Stills (view at phone size), the current rough cut trailer/proof/motion01/intercut.mp4, trailer/EDIT.json and delivery/edit_map.py intercut=True. Return a decisive alternate micro-treatment with the minimal exact words and placements, if any, that could make this minute feel like an unmissable movie without spoiling the mechanical eye. Need a compelling causal story, a cold-open hook, the turning point, and a payoff. Criticize the actual edit. Solution must preserve the reveal at 52.5s and lid shut at 56.65s, 45s handoff. Don't pad with slogan lists, brands, logos or random numbers. No file edits, no Blender, no render launch, no audio or new assets, no subagents. Provide concrete one-paragraph solution and suggested timings, concise.

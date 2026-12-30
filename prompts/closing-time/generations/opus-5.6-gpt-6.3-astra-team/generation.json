@@ -1,0 +1,128 @@
+{
+  "label": "Claude Opus 5.6 + GPT-6.3 Astra (agent team)",
+  "model_requested": "Claude Opus 5.6 (orchestrator and five agents) and GPT-6.3 Astra (five agents)",
+  "model_reported": [
+    "claude-opus-5-6",
+    "gpt-6.3-astra"
+  ],
+  "harness": "Claude Code and Codex via T3 Code, one orchestrator and ten delegated agents",
+  "reasoning_effort": "xhigh",
+  "date": "2026-12-29",
+  "timeline_local": {
+    "started": "2026-12-29T22:22-06:00",
+    "orchestrator_started": "2026-12-29T22:44-06:00",
+    "all_agents_started": "2026-12-29T22:51-06:00",
+    "last_frame_rendered": "2026-12-30T04:30-06:00",
+    "film_delivered": "2026-12-30T04:32:34-06:00",
+    "approved": "2026-12-30T04:35-06:00"
+  },
+  "build_time_minutes": 370,
+  "orchestrator_to_film_minutes": 348,
+  "gpu": "One local NVIDIA GeForce RTX 4070 Ti for all 1,440 main frames and all 701 air passes. The two requested Modal L4s never started.",
+  "blender": "5.2.3 LTS, background mode only",
+  "renderer": "Blender Cycles (OptiX), OpenImageDenoise, 96 or 64 samples per pixel, separate air pass at 12 or 24 samples",
+  "agent_count": 11,
+  "agents": {
+    "claude-opus-5-6": [
+      "orchestrator",
+      "SHELL",
+      "LIGHT",
+      "SHOPS",
+      "DECAY",
+      "TABLE"
+    ],
+    "gpt-6.3-astra": [
+      "CAMERA",
+      "MACHINES",
+      "RENDER",
+      "FOLEY",
+      "MIX"
+    ]
+  },
+  "prompter": "A separate Claude Opus 5.6 session wrote the brief and gave notes. It is outside the eleven-agent count and usage totals.",
+  "follow_up_messages": [
+    "../../messages/prompter_messages.md",
+    "../../messages/DIRECTOR_NOTES.md",
+    "../../messages/CHANGES.md"
+  ],
+  "api_cost_usd": 608.99,
+  "tokens": {
+    "orchestrator_opus": {
+      "input": 810,
+      "cache_write_1h": 1556242,
+      "cache_read": 69739775,
+      "output": 268653,
+      "api_cost_usd": 31.77
+    },
+    "agents_1_to_5_opus": {
+      "input": 3568,
+      "cache_write_1h": 7878355,
+      "cache_read": 370431428,
+      "output": 2384256,
+      "api_cost_usd": 184.81
+    },
+    "agents_6_to_10_astra": {
+      "input": 745930355,
+      "input_cached": 740804652,
+      "output": 1376792,
+      "api_cost_usd": 392.4
+    },
+    "total": 1199570234,
+    "note": "T3 Code per-turn usage across all 114 completed turns of the eleven production sessions, including checks through 04:37. The 106 Opus turns were cross-checked against the six Claude session logs, counting each message ID once. Astra input includes cached input. Reasoning is part of output. Excludes the separate prompter and publication work. The total cost is rounded after summing unrounded group prices."
+  },
+  "price_basis": "List prices. Claude Opus 5.6: $4 / 1M input, $20 / 1M output, $8 / 1M one-hour cache write, $0.20 / 1M cache read. GPT-6.3 Astra: $8 / 1M input, $0.40 / 1M cached input, $40 / 1M output",
+  "video": {
+    "file": "closing-time.mp4",
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "frames": 1440,
+    "duration_seconds": 60.0,
+    "codec": "H.264 High, yuv420p, BT.709, two-pass 12.9 Mbit/s from the finished PNG frames",
+    "audio": "AAC stereo, 48 kHz, -16.61 LUFS, copied unchanged from the original MP4",
+    "size_bytes": 99190241,
+    "sha256": "15f6b97d5c0628b49afd0107f789d48d7e2cb8798e7a2cc7a04883e2893346e3"
+  },
+  "release": {
+    "url": "https://github.com/RezAIT00/agent-demos/releases/tag/closing-time-scene",
+    "original": "closing-time-full-quality.mp4",
+    "size_bytes": 152416931,
+    "sha256": "55c86b049461f8cb4567de5dbaafa2ecee16466acde1536bf65e7e7bb2707aae",
+    "sound": "closing-time-sound.zip",
+    "section_frames": {
+      "A": [
+        1,
+        96
+      ],
+      "B": [
+        97,
+        276
+      ],
+      "C": [
+        277,
+        420
+      ],
+      "D": [
+        421,
+        576
+      ],
+      "E": [
+        577,
+        744
+      ],
+      "F": [
+        745,
+        867
+      ],
+      "G": [
+        868,
+        1104
+      ],
+      "H": [
+        1105,
+        1440
+      ]
+    }
+  },
+  "notes": "Wall-clock time from the go message to the finished MP4, including the brief and rendering. See NOTES.md for the release scene tests and CHECKS.md for the original film. Flashing lights include the moving escalator and four photo booth flashes."
+}

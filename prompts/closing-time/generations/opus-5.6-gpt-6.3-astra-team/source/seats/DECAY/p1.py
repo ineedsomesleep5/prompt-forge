@@ -1,0 +1,4 @@
+import bpy
+g=bpy.data.node_groups.new("x","GeometryNodeTree"); g.interface.new_socket("Geometry",in_out="INPUT",socket_type="NodeSocketGeometry"); g.interface.new_socket("A",in_out="INPUT",socket_type="NodeSocketFloat"); g.interface.new_socket("Geometry",in_out="OUTPUT",socket_type="NodeSocketGeometry")
+bpy.ops.mesh.primitive_cube_add(); o=bpy.context.object; m=o.modifiers.new("s","NODES"); m.node_group=g
+print([a for a in dir(m) if not a.startswith("_")][-30:]); p=m.properties; print(type(p),[a for a in dir(p) if not a.startswith("_")]); i=p.inputs; print([a for a in dir(i) if not a.startswith("_")]); s=getattr(i,g.interface.items_tree[1].identifier if g.interface.items_tree[1].name=="A" else g.interface.items_tree[2].identifier); print([a for a in dir(s) if not a.startswith("_")]); s.value=3; print(s.value)

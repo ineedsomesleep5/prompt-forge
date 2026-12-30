@@ -1,0 +1,285 @@
+{
+ "_": "x,y,rot = where the GROUP stands (rot turns it, degrees). members: name -> [pose, side B(red, attacks +X) | A(indigo, faces -X), variant, dx, dy, heading, z]. CAM may edit x,y,rot of every group except C (its crossing is solved for the path) and dx,dy,heading of members. 0 = faces +X, 180 = faces the camera.",
+ "groups": {
+  "G1": {
+   "x": 27.4,
+   "y": -1.8,
+   "rot": 0,
+   "members": {
+    "cut1": [
+     "CUT",
+     "B",
+     1,
+     -0.3,
+     0.7,
+     -70,
+     0
+    ],
+    "guard1": [
+     "GUARD",
+     "A",
+     1,
+     0.3,
+     -0.7,
+     110,
+     0
+    ]
+   }
+  },
+  "G2": {
+   "x": 29.9,
+   "y": 1.9,
+   "rot": 0,
+   "members": {
+    "thrust1": [
+     "THRUST",
+     "B",
+     2,
+     -0.75,
+     -0.85,
+     50,
+     0
+    ],
+    "parry1": [
+     "PARRY",
+     "A",
+     2,
+     0.75,
+     0.85,
+     230,
+     0
+    ]
+   }
+  },
+  "G4": {
+   "x": 32.3,
+   "y": -1.9,
+   "rot": 0,
+   "members": {
+    "kick1": [
+     "KICK",
+     "B",
+     3,
+     -0.4,
+     0.7,
+     -60,
+     0
+    ],
+    "thrown1": [
+     "THROWN",
+     "A",
+     3,
+     0.4,
+     -0.7,
+     120,
+     0
+    ]
+   }
+  },
+  "G5": {
+   "x": 34.6,
+   "y": 1.8,
+   "rot": 0,
+   "members": {
+    "smash1": [
+     "SMASH",
+     "B",
+     5,
+     -0.3,
+     0.65,
+     -65,
+     0
+    ],
+    "kneel1": [
+     "KNEEL",
+     "A",
+     5,
+     0.3,
+     -0.65,
+     115,
+     0
+    ]
+   }
+  },
+  "C": {
+   "x": 38.0,
+   "y": 0,
+   "rot": 0,
+   "members": {
+    "cross1": [
+     "CROSS_1",
+     "B",
+     4,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cross2": [
+     "CROSS_2",
+     "A",
+     4,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "G7": {
+   "x": 41.0,
+   "y": -1.8,
+   "rot": 0,
+   "members": {
+    "grap1": [
+     "GRAP_1",
+     "B",
+     6,
+     0,
+     0.34,
+     -90,
+     0
+    ],
+    "grap2": [
+     "GRAP_2",
+     "A",
+     2,
+     0,
+     -0.34,
+     90,
+     0
+    ]
+   }
+  },
+  "G6": {
+   "x": 42.6,
+   "y": 1.25,
+   "rot": 0,
+   "members": {
+    "charge1": [
+     "CHARGE",
+     "A",
+     6,
+     0,
+     0,
+     190,
+     0
+    ]
+   }
+  },
+  "G8": {
+   "x": 43.9,
+   "y": -1.5,
+   "rot": 0,
+   "members": {
+    "stagger1": [
+     "STAGGER",
+     "B",
+     1,
+     0,
+     0,
+     150,
+     0
+    ]
+   }
+  },
+  "G9": {
+   "x": 36.2,
+   "y": -3.6,
+   "rot": 0,
+   "members": {
+    "cut2": [
+     "CUT",
+     "A",
+     3,
+     0.95,
+     0,
+     185,
+     0
+    ],
+    "guard2": [
+     "GUARD",
+     "B",
+     2,
+     -0.95,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "G10": {
+   "x": 40.4,
+   "y": 3.4,
+   "rot": 0,
+   "members": {
+    "thrust2": [
+     "THRUST",
+     "A",
+     1,
+     1.5,
+     0.2,
+     186,
+     0
+    ],
+    "parry2": [
+     "PARRY",
+     "B",
+     6,
+     -1.4,
+     0,
+     8,
+     0
+    ]
+   }
+  },
+  "G11": {
+   "x": 31.25,
+   "y": 0.55,
+   "rot": 0,
+   "members": {
+    "fallen1": [
+     "FALLEN",
+     "B",
+     5,
+     0,
+     0,
+     28,
+     0
+    ]
+   }
+  },
+  "G12": {
+   "x": 36.1,
+   "y": -0.95,
+   "rot": 0,
+   "members": {
+    "crawl1": [
+     "CRAWL",
+     "A",
+     2,
+     0,
+     0,
+     152,
+     0
+    ]
+   }
+  },
+  "G13": {
+   "x": 40.0,
+   "y": 1.55,
+   "rot": 0,
+   "members": {
+    "run1": [
+     "RUN",
+     "B",
+     3,
+     0,
+     0,
+     196,
+     0
+    ]
+   }
+  }
+ }
+}

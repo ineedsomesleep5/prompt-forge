@@ -1,0 +1,412 @@
+{
+ "version": 1,
+ "note": "pos = bottom centre of the model, metres world. yaw in degrees, local +X is the front. TV shelves are 25 mm carpeted risers right below each row, 0.56 m pitch, front edge 0.03 m before the set. SHOPS builds risers, counters, carpets. SPINNER and TURNTABLE: SHOPS builds everything on an empty (names below); MACHINES gives the rotation curve.",
+ "placements": [
+  {
+   "asset": "TV",
+   "pos": [
+    12.856,
+    7.106,
+    0.34
+   ],
+   "yaw": -88.8,
+   "event": "TV_01"
+  },
+  {
+   "asset": "TV",
+   "pos": [
+    13.585,
+    7.121,
+    0.34
+   ],
+   "yaw": -91.1,
+   "event": "TV_02"
+  },
+  {
+   "asset": "TV",
+   "pos": [
+    14.319,
+    7.12,
+    0.34
+   ],
+   "yaw": -93.7,
+   "event": "TV_03"
+  },
+  {
+   "asset": "TV",
+   "pos": [
+    15.063,
+    7.103,
+    0.34
+   ],
+   "yaw": -93.3,
+   "event": "TV_04"
+  },
+  {
+   "asset": "TV",
+   "pos": [
+    15.798,
+    7.133,
+    0.34
+   ],
+   "yaw": -93.0,
+   "event": "TV_05"
+  },
+  {
+   "asset": "TV",
+   "pos": [
+    16.528,
+    7.125,
+    0.34
+   ],
+   "yaw": -86.4,
+   "event": "TV_06"
+  },
+  {
+   "asset": "TV",
+   "pos": [
+    17.272,
+    7.116,
+    0.34
+   ],
+   "yaw": -86.2,
+   "event": "TV_07"
+  },
+  {
+   "asset": "TV",
+   "pos": [
+    12.849,
+    7.274,
+    0.9
+   ],
+   "yaw": -91.7,
+   "event": "TV_08"
+  },
+  {
+   "asset": "TV",
+   "pos": [
+    13.586,
+    7.245,
+    0.9
+   ],
+   "yaw": -91.5,
+   "event": "TV_09"
+  },
+  {
+   "asset": "TV",
+   "pos": [
+    14.338,
+    7.247,
+    0.9
+   ],
+   "yaw": -89.3,
+   "event": "TV_10"
+  },
+  {
+   "asset": "TV",
+   "pos": [
+    15.068,
+    7.255,
+    0.9
+   ],
+   "yaw": -89.6,
+   "event": "TV_11"
+  },
+  {
+   "asset": "TV",
+   "pos": [
+    15.79,
+    7.242,
+    0.9
+   ],
+   "yaw": -92.4,
+   "event": "TV_12"
+  },
+  {
+   "asset": "TV",
+   "pos": [
+    16.539,
+    7.257,
+    0.9
+   ],
+   "yaw": -91.5,
+   "event": "TV_13"
+  },
+  {
+   "asset": "TV",
+   "pos": [
+    17.272,
+    7.258,
+    0.9
+   ],
+   "yaw": -91.6,
+   "event": "TV_14"
+  },
+  {
+   "asset": "TV",
+   "pos": [
+    12.867,
+    7.408,
+    1.46
+   ],
+   "yaw": -92.0,
+   "event": "TV_15"
+  },
+  {
+   "asset": "TV",
+   "pos": [
+    13.597,
+    7.401,
+    1.46
+   ],
+   "yaw": -87.0,
+   "event": "TV_16"
+  },
+  {
+   "asset": "TV",
+   "pos": [
+    14.336,
+    7.392,
+    1.46
+   ],
+   "yaw": -86.2,
+   "event": "TV_17"
+  },
+  {
+   "asset": "TV",
+   "pos": [
+    15.056,
+    7.397,
+    1.46
+   ],
+   "yaw": -87.9,
+   "event": "TV_18"
+  },
+  {
+   "asset": "TV",
+   "pos": [
+    15.792,
+    7.4,
+    1.46
+   ],
+   "yaw": -93.7,
+   "event": "TV_19"
+  },
+  {
+   "asset": "TV",
+   "pos": [
+    16.539,
+    7.411,
+    1.46
+   ],
+   "yaw": -89.4,
+   "event": "TV_20"
+  },
+  {
+   "asset": "TV",
+   "pos": [
+    17.279,
+    7.393,
+    1.46
+   ],
+   "yaw": -88.4,
+   "event": "TV_21"
+  },
+  {
+   "asset": "TV",
+   "pos": [
+    12.862,
+    7.543,
+    2.02
+   ],
+   "yaw": -90.4,
+   "event": "TV_22"
+  },
+  {
+   "asset": "TV",
+   "pos": [
+    13.603,
+    7.558,
+    2.02
+   ],
+   "yaw": -90.2,
+   "event": "TV_23"
+  },
+  {
+   "asset": "TV",
+   "pos": [
+    14.334,
+    7.522,
+    2.02
+   ],
+   "yaw": -88.4,
+   "event": "TV_24"
+  },
+  {
+   "asset": "TV",
+   "pos": [
+    15.069,
+    7.56,
+    2.02
+   ],
+   "yaw": -87.4,
+   "event": "TV_25"
+  },
+  {
+   "asset": "TV",
+   "pos": [
+    15.795,
+    7.535,
+    2.02
+   ],
+   "yaw": -88.7,
+   "event": "TV_26"
+  },
+  {
+   "asset": "TV",
+   "pos": [
+    16.524,
+    7.538,
+    2.02
+   ],
+   "yaw": -92.7,
+   "event": "TV_27"
+  },
+  {
+   "asset": "TV",
+   "pos": [
+    17.261,
+    7.522,
+    2.02
+   ],
+   "yaw": -87.9,
+   "event": "TV_28"
+  },
+  {
+   "asset": "CAB",
+   "pos": [
+    22.72,
+    6.95,
+    0.0
+   ],
+   "yaw": -88,
+   "event": "CAB_01"
+  },
+  {
+   "asset": "CAB",
+   "pos": [
+    23.52,
+    6.92,
+    0.0
+   ],
+   "yaw": -93,
+   "event": "CAB_02"
+  },
+  {
+   "asset": "CAB",
+   "pos": [
+    25.25,
+    10.35,
+    0.0
+   ],
+   "yaw": -90,
+   "event": "CAB_03"
+  },
+  {
+   "asset": "CAB",
+   "pos": [
+    26.1,
+    10.4,
+    0.0
+   ],
+   "yaw": -92,
+   "event": "CAB_04"
+  },
+  {
+   "asset": "CAB",
+   "pos": [
+    26.95,
+    10.33,
+    0.0
+   ],
+   "yaw": -89,
+   "event": "CAB_05"
+  },
+  {
+   "asset": "CAB",
+   "pos": [
+    27.8,
+    10.38,
+    0.0
+   ],
+   "yaw": -90,
+   "event": "CAB_06"
+  },
+  {
+   "asset": "CLAW",
+   "pos": [
+    27.12,
+    6.98,
+    0.0
+   ],
+   "yaw": -91,
+   "event": "CLAW"
+  },
+  {
+   "asset": "RIDE",
+   "pos": [
+    27.0,
+    4.5,
+    0.0
+   ],
+   "yaw": -160,
+   "event": "ROCKET"
+  }
+ ],
+ "pivots": [
+  {
+   "empty": "SHOPS_pivot_SPINNER",
+   "pos": [
+    13.7,
+    -7.15,
+    0.0
+   ],
+   "axis": "Z",
+   "event": "SPINNER"
+  },
+  {
+   "empty": "SHOPS_pivot_TURNTABLE",
+   "pos": [
+    21.55,
+    -7.05,
+    0.0
+   ],
+   "axis": "Z",
+   "event": "TURNTABLE",
+   "rest_yaw": 0,
+   "note": "mannequin faces +Y (to the concourse) at rotation 0. Please start turned away about 150 deg and come round so she faces the camera at about 19.8 s"
+  }
+ ],
+ "points": {
+  "LISTEN": [
+   12.55,
+   -6.55,
+   1.24
+  ],
+  "RECEIPT": [
+   11.6,
+   -9.6,
+   0.98
+  ],
+  "RECORD_DISC": [
+   10.35,
+   -6.35,
+   2.05
+  ],
+  "RECORD_NOTE": [
+   10.35,
+   -6.33,
+   2.05
+  ]
+ }
+}

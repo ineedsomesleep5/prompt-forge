@@ -1,0 +1,164 @@
+{
+  "created": "2026-12-30 00:58:30",
+  "sources": {
+    "A": "v2ab",
+    "B": "v2d",
+    "C": "v2b",
+    "D": "v2f",
+    "E": "v2e",
+    "F": "v2d",
+    "G": "v2f",
+    "H": "v2e"
+  },
+  "sections": {
+    "A": {
+      "conform": {
+        "camera_version": "1.7",
+        "camera": "7ab812db309fe3d5810ada800a8511062eace2000af3e947be5afddcf96e2eb3",
+        "checked_with_handles": [
+          1,
+          99
+        ],
+        "other_part_cues": [
+          "DIRECTORY"
+        ]
+      },
+      "version": "v2ab",
+      "sha256": "4f03d6de422c69ad427a3fc4600802eb557e550dd97dbc2958f4ac83e371f256",
+      "master": "1195312c06abc8c8d5154e0f5a17e83433eb9c905ee679d3699623f63c2e74aa",
+      "built": "2026-12-30 00:16:00",
+      "first": 1,
+      "last": 96,
+      "cached": 0
+    },
+    "B": {
+      "conform": {
+        "camera_version": "1.8",
+        "camera": "f4b4dd79cc9dbb3d7e98e522e35e67129d6c3be2aa087d2167be880de6830bdc",
+        "checked_with_handles": [
+          94,
+          279
+        ],
+        "other_part_cues": []
+      },
+      "version": "v2d",
+      "sha256": "b26e11835c9a89722a8482a45736c54b74f34900014056050273321f34cd30d6",
+      "master": "589818494e8cd179ad32129f79b873e6bf66c4d6cf4e442ac3d5930b349c3ef7",
+      "built": "2026-12-30 00:37:39",
+      "first": 97,
+      "last": 276,
+      "cached": 96
+    },
+    "C": {
+      "conform": {
+        "camera_version": "1.7",
+        "camera": "7ab812db309fe3d5810ada800a8511062eace2000af3e947be5afddcf96e2eb3",
+        "checked_with_handles": [
+          274,
+          423
+        ],
+        "other_part_cues": [
+          "DIRECTORY"
+        ]
+      },
+      "version": "v2b",
+      "sha256": "26f004e22b7fc1d6c6f74501f4b8ee774025b39fa67e7e264a6308e2721420e1",
+      "master": "1195312c06abc8c8d5154e0f5a17e83433eb9c905ee679d3699623f63c2e74aa",
+      "built": "2026-12-30 00:16:00",
+      "first": 277,
+      "last": 420,
+      "cached": 0
+    },
+    "D": {
+      "conform": {
+        "camera_version": "1.7",
+        "camera": "7ab812db309fe3d5810ada800a8511062eace2000af3e947be5afddcf96e2eb3",
+        "checked_with_handles": [
+          418,
+          579
+        ],
+        "other_part_cues": []
+      },
+      "version": "v2f",
+      "sha256": "aa7f11f335e9695649bff0e8fb11459722911aebf1e84feb31a6cd132c6f870b",
+      "master": "171616491fbb7f038e78560fb36e2972833a943c435bcaf16601711b2caa1af3",
+      "built": "2026-12-30 00:52:23",
+      "first": 421,
+      "last": 576,
+      "cached": 0
+    },
+    "E": {
+      "conform": {
+        "camera_version": "1.7",
+        "camera": "7ab812db309fe3d5810ada800a8511062eace2000af3e947be5afddcf96e2eb3",
+        "checked_with_handles": [
+          574,
+          747
+        ],
+        "other_part_cues": []
+      },
+      "version": "v2e",
+      "sha256": "d997d47733a518dfee602c4bf1d20b868bb518514a859987aa9ff9684689127c",
+      "master": "171616491fbb7f038e78560fb36e2972833a943c435bcaf16601711b2caa1af3",
+      "built": "2026-12-30 00:52:23",
+      "first": 577,
+      "last": 744,
+      "cached": 0
+    },
+    "F": {
+      "conform": {
+        "camera_version": "1.7",
+        "camera": "7ab812db309fe3d5810ada800a8511062eace2000af3e947be5afddcf96e2eb3",
+        "checked_with_handles": [
+          742,
+          867
+        ],
+        "other_part_cues": []
+      },
+      "version": "v2d",
+      "sha256": "21b87dffa42bc7a5892728626538dddaaf0578b76161b9b505c121e99019e475",
+      "master": "589818494e8cd179ad32129f79b873e6bf66c4d6cf4e442ac3d5930b349c3ef7",
+      "built": "2026-12-30 00:37:39",
+      "first": 745,
+      "last": 864,
+      "cached": 0
+    },
+    "G": {
+      "conform": {
+        "camera_version": "1.7",
+        "camera": "7ab812db309fe3d5810ada800a8511062eace2000af3e947be5afddcf96e2eb3",
+        "checked_with_handles": [
+          862,
+          1107
+        ],
+        "other_part_cues": []
+      },
+      "version": "v2f",
+      "sha256": "b8c345a8e749fb7d2383302742cda1114eb417d2600fcbef57eadff7a19516bd",
+      "master": "171616491fbb7f038e78560fb36e2972833a943c435bcaf16601711b2caa1af3",
+      "built": "2026-12-30 00:52:23",
+      "first": 865,
+      "last": 1104,
+      "cached": 0
+    },
+    "H": {
+      "conform": {
+        "camera_version": "1.7",
+        "camera": "7ab812db309fe3d5810ada800a8511062eace2000af3e947be5afddcf96e2eb3",
+        "checked_with_handles": [
+          1102,
+          1440
+        ],
+        "other_part_cues": []
+      },
+      "version": "v2e",
+      "sha256": "7c7ecb82ccc7020b91ea417fc8de93d431c78b714c4e84e288dfeac7a81be43d",
+      "master": "171616491fbb7f038e78560fb36e2972833a943c435bcaf16601711b2caa1af3",
+      "built": "2026-12-30 00:52:23",
+      "first": 1105,
+      "last": 1440,
+      "cached": 0
+    }
+  },
+  "overlap_folder": "preview_25pct_8spp_bfddacd651"
+}

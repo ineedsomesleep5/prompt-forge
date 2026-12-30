@@ -1,0 +1,1399 @@
+{
+ "food.exr": {
+  "action": "unlink with owner",
+  "reason": "omit SHELL_floor_food only, upstairs top concealed by landing from below. Keep opaque underside and shell.",
+  "save_MiB": 64.0,
+  "direct_px": 1429,
+  "without_handles_px": 1379,
+  "wet_floor_px": 1425,
+  "glass_px": 1249,
+  "decoded_MiB": 64.0,
+  "shape": [
+   2048,
+   2048,
+   4,
+   32
+  ],
+  "owners": [
+   "SHELL_floor_food"
+  ],
+  "probes": {}
+ },
+ "wheelchair_01_metal.png.001": {
+  "action": "unlink with owner",
+  "reason": "omit with off-camera prop",
+  "save_MiB": 16.0,
+  "direct_px": 0,
+  "without_handles_px": 0,
+  "wet_floor_px": 0,
+  "glass_px": 0,
+  "decoded_MiB": 16.0,
+  "shape": [
+   1024,
+   1024,
+   4,
+   32
+  ],
+  "owners": [
+   "DECAY_wheelchair_01"
+  ],
+  "probes": {}
+ },
+ "wheelchair_01_nor_gl.png": {
+  "action": "unlink with owner",
+  "reason": "omit with off-camera prop",
+  "save_MiB": 16.0,
+  "direct_px": 0,
+  "without_handles_px": 0,
+  "wet_floor_px": 0,
+  "glass_px": 0,
+  "decoded_MiB": 16.0,
+  "shape": [
+   1024,
+   1024,
+   4,
+   32
+  ],
+  "owners": [
+   "DECAY_wheelchair_01"
+  ],
+  "probes": {}
+ },
+ "plastic_broom_alpha.png": {
+  "action": "cap longest side at 512",
+  "reason": "retain prop, cap maps above visible projection",
+  "save_MiB": 12.0,
+  "direct_px": 393,
+  "without_handles_px": 393,
+  "wet_floor_px": 246,
+  "glass_px": 378,
+  "decoded_MiB": 16.0,
+  "shape": [
+   1024,
+   1024,
+   4,
+   32
+  ],
+  "owners": [
+   "DECAY_plastic_broom"
+  ],
+  "probes": {
+   "direct": {
+    "first": 265,
+    "last": 390,
+    "sampled_span_px": 334.3
+   },
+   "floor": {
+    "first": 265,
+    "last": 390,
+    "sampled_span_px": 200.8
+   },
+   "window+": {
+    "first": 367,
+    "last": 381,
+    "sampled_span_px": 287.3
+   }
+  }
+ },
+ "plastic_broom_metal.png": {
+  "action": "cap longest side at 512",
+  "reason": "retain prop, cap maps above visible projection",
+  "save_MiB": 12.0,
+  "direct_px": 393,
+  "without_handles_px": 393,
+  "wet_floor_px": 246,
+  "glass_px": 378,
+  "decoded_MiB": 16.0,
+  "shape": [
+   1024,
+   1024,
+   4,
+   32
+  ],
+  "owners": [
+   "DECAY_plastic_broom"
+  ],
+  "probes": {
+   "direct": {
+    "first": 265,
+    "last": 390,
+    "sampled_span_px": 334.3
+   },
+   "floor": {
+    "first": 265,
+    "last": 390,
+    "sampled_span_px": 200.8
+   },
+   "window+": {
+    "first": 367,
+    "last": 381,
+    "sampled_span_px": 287.3
+   }
+  }
+ },
+ "plastic_broom_nor_gl.png": {
+  "action": "cap longest side at 512",
+  "reason": "retain prop, cap maps above visible projection",
+  "save_MiB": 12.0,
+  "direct_px": 393,
+  "without_handles_px": 393,
+  "wet_floor_px": 246,
+  "glass_px": 378,
+  "decoded_MiB": 16.0,
+  "shape": [
+   1024,
+   1024,
+   4,
+   32
+  ],
+  "owners": [
+   "DECAY_plastic_broom"
+  ],
+  "probes": {
+   "direct": {
+    "first": 265,
+    "last": 390,
+    "sampled_span_px": 334.3
+   },
+   "floor": {
+    "first": 265,
+    "last": 390,
+    "sampled_span_px": 200.8
+   },
+   "window+": {
+    "first": 367,
+    "last": 381,
+    "sampled_span_px": 287.3
+   }
+  }
+ },
+ "plastic_broom_rough.png": {
+  "action": "cap longest side at 512",
+  "reason": "retain prop, cap maps above visible projection",
+  "save_MiB": 12.0,
+  "direct_px": 393,
+  "without_handles_px": 393,
+  "wet_floor_px": 246,
+  "glass_px": 378,
+  "decoded_MiB": 16.0,
+  "shape": [
+   1024,
+   1024,
+   4,
+   32
+  ],
+  "owners": [
+   "DECAY_plastic_broom"
+  ],
+  "probes": {
+   "direct": {
+    "first": 265,
+    "last": 390,
+    "sampled_span_px": 334.3
+   },
+   "floor": {
+    "first": 265,
+    "last": 390,
+    "sampled_span_px": 200.8
+   },
+   "window+": {
+    "first": 367,
+    "last": 381,
+    "sampled_span_px": 287.3
+   }
+  }
+ },
+ "WetFloorSign_01_metallic.png": {
+  "action": "cap longest side at 512",
+  "reason": "retain prop, cap maps above visible projection",
+  "save_MiB": 12.0,
+  "direct_px": 253,
+  "without_handles_px": 253,
+  "wet_floor_px": 254,
+  "glass_px": 115,
+  "decoded_MiB": 16.0,
+  "shape": [
+   1024,
+   1024,
+   4,
+   32
+  ],
+  "owners": [
+   "DECAY_WetFloorSign_01"
+  ],
+  "probes": {
+   "direct": {
+    "first": 265,
+    "last": 335,
+    "sampled_span_px": 215.1
+   },
+   "floor": {
+    "first": 265,
+    "last": 333,
+    "sampled_span_px": 147.4
+   }
+  }
+ },
+ "WetFloorSign_01_nor_gl.png": {
+  "action": "cap longest side at 512",
+  "reason": "retain prop, cap maps above visible projection",
+  "save_MiB": 12.0,
+  "direct_px": 253,
+  "without_handles_px": 253,
+  "wet_floor_px": 254,
+  "glass_px": 115,
+  "decoded_MiB": 16.0,
+  "shape": [
+   1024,
+   1024,
+   4,
+   32
+  ],
+  "owners": [
+   "DECAY_WetFloorSign_01"
+  ],
+  "probes": {
+   "direct": {
+    "first": 265,
+    "last": 335,
+    "sampled_span_px": 215.1
+   },
+   "floor": {
+    "first": 265,
+    "last": 333,
+    "sampled_span_px": 147.4
+   }
+  }
+ },
+ "directory_lit.png": {
+  "action": "cap longest side at 512",
+  "reason": "retain light output, use fit1 limits",
+  "save_MiB": 7.842,
+  "direct_px": 0,
+  "without_handles_px": 0,
+  "wet_floor_px": 0,
+  "glass_px": 0,
+  "decoded_MiB": 8.392,
+  "shape": [
+   1100,
+   2000,
+   4,
+   8
+  ],
+  "owners": [
+   "SHELL_DIRECTORY"
+  ],
+  "probes": {}
+ },
+ "banner0.jpg": {
+  "action": "cap longest side at 512",
+  "reason": "upper banners, preserve geometry and lettering",
+  "save_MiB": 6.098,
+  "direct_px": 219,
+  "without_handles_px": 219,
+  "wet_floor_px": 124,
+  "glass_px": 290,
+  "decoded_MiB": 6.628,
+  "shape": [
+   960,
+   1810,
+   4,
+   8
+  ],
+  "owners": [
+   "SHELL_BANNER_1"
+  ],
+  "probes": {
+   "direct": {
+    "first": 266,
+    "last": 345,
+    "sampled_span_px": 199.2
+   },
+   "floor": {
+    "first": 265,
+    "last": 272,
+    "sampled_span_px": 95.4
+   }
+  }
+ },
+ "banner1.jpg": {
+  "action": "cap longest side at 512",
+  "reason": "upper banners, preserve geometry and lettering",
+  "save_MiB": 6.098,
+  "direct_px": 223,
+  "without_handles_px": 223,
+  "wet_floor_px": 122,
+  "glass_px": 259,
+  "decoded_MiB": 6.628,
+  "shape": [
+   960,
+   1810,
+   4,
+   8
+  ],
+  "owners": [
+   "SHELL_BANNER_2"
+  ],
+  "probes": {
+   "direct": {
+    "first": 265,
+    "last": 391,
+    "sampled_span_px": 159.1
+   },
+   "floor": {
+    "first": 265,
+    "last": 272,
+    "sampled_span_px": 92.2
+   }
+  }
+ },
+ "banner2.jpg": {
+  "action": "cap longest side at 512",
+  "reason": "upper banners, preserve geometry and lettering",
+  "save_MiB": 6.098,
+  "direct_px": 0,
+  "without_handles_px": 0,
+  "wet_floor_px": 0,
+  "glass_px": 0,
+  "decoded_MiB": 6.628,
+  "shape": [
+   960,
+   1810,
+   4,
+   8
+  ],
+  "owners": [
+   "SHELL_BANNER_3"
+  ],
+  "probes": {}
+ },
+ "dust_food.png": {
+  "action": "unlink with owner",
+  "reason": "omit SHELL_floor_food only, upstairs top concealed by landing from below. Keep opaque underside and shell.",
+  "save_MiB": 4.0,
+  "direct_px": 1429,
+  "without_handles_px": 1379,
+  "wet_floor_px": 1425,
+  "glass_px": 1249,
+  "decoded_MiB": 4.0,
+  "shape": [
+   1024,
+   1024,
+   4,
+   8
+  ],
+  "owners": [
+   "SHELL_floor_food"
+  ],
+  "probes": {}
+ },
+ "wheelchair_01_diff.png.001": {
+  "action": "unlink with owner",
+  "reason": "omit with off-camera prop",
+  "save_MiB": 4.0,
+  "direct_px": 0,
+  "without_handles_px": 0,
+  "wet_floor_px": 0,
+  "glass_px": 0,
+  "decoded_MiB": 4.0,
+  "shape": [
+   1024,
+   1024,
+   4,
+   8
+  ],
+  "owners": [
+   "DECAY_wheelchair_01"
+  ],
+  "probes": {}
+ },
+ "wheelchair_01_rough.png.001": {
+  "action": "unlink with owner",
+  "reason": "omit with off-camera prop",
+  "save_MiB": 4.0,
+  "direct_px": 0,
+  "without_handles_px": 0,
+  "wet_floor_px": 0,
+  "glass_px": 0,
+  "decoded_MiB": 4.0,
+  "shape": [
+   1024,
+   1024,
+   4,
+   8
+  ],
+  "owners": [
+   "DECAY_wheelchair_01"
+  ],
+  "probes": {}
+ },
+ "LOD_round_spectacles_alpha.png": {
+  "action": "cap longest side at 128",
+  "reason": "64 px maximum with handles, retain visible silhouette",
+  "save_MiB": 3.75,
+  "direct_px": 64,
+  "without_handles_px": 50,
+  "wet_floor_px": 64,
+  "glass_px": 51,
+  "decoded_MiB": 4.0,
+  "shape": [
+   512,
+   512,
+   4,
+   32
+  ],
+  "owners": [
+   "DECAY_round_spectacles"
+  ],
+  "probes": {
+   "direct": {
+    "first": 265,
+    "last": 427,
+    "sampled_span_px": 34.6
+   },
+   "floor": {
+    "first": 265,
+    "last": 427,
+    "sampled_span_px": 0.8
+   },
+   "window+": {
+    "first": 388,
+    "last": 394,
+    "sampled_span_px": 0.7
+   },
+   "window-": {
+    "first": 280,
+    "last": 334,
+    "sampled_span_px": 12.8
+   }
+  }
+ },
+ "LOD_round_spectacles_metal.png": {
+  "action": "cap longest side at 128",
+  "reason": "64 px maximum with handles, retain visible silhouette",
+  "save_MiB": 3.75,
+  "direct_px": 64,
+  "without_handles_px": 50,
+  "wet_floor_px": 64,
+  "glass_px": 51,
+  "decoded_MiB": 4.0,
+  "shape": [
+   512,
+   512,
+   4,
+   32
+  ],
+  "owners": [
+   "DECAY_round_spectacles"
+  ],
+  "probes": {
+   "direct": {
+    "first": 265,
+    "last": 427,
+    "sampled_span_px": 34.6
+   },
+   "floor": {
+    "first": 265,
+    "last": 427,
+    "sampled_span_px": 0.8
+   },
+   "window+": {
+    "first": 388,
+    "last": 394,
+    "sampled_span_px": 0.7
+   },
+   "window-": {
+    "first": 280,
+    "last": 334,
+    "sampled_span_px": 12.8
+   }
+  }
+ },
+ "LOD_round_spectacles_nor_gl.png": {
+  "action": "cap longest side at 128",
+  "reason": "64 px maximum with handles, retain visible silhouette",
+  "save_MiB": 3.75,
+  "direct_px": 64,
+  "without_handles_px": 50,
+  "wet_floor_px": 64,
+  "glass_px": 51,
+  "decoded_MiB": 4.0,
+  "shape": [
+   512,
+   512,
+   4,
+   32
+  ],
+  "owners": [
+   "DECAY_round_spectacles"
+  ],
+  "probes": {
+   "direct": {
+    "first": 265,
+    "last": 427,
+    "sampled_span_px": 34.6
+   },
+   "floor": {
+    "first": 265,
+    "last": 427,
+    "sampled_span_px": 0.8
+   },
+   "window+": {
+    "first": 388,
+    "last": 394,
+    "sampled_span_px": 0.7
+   },
+   "window-": {
+    "first": 280,
+    "last": 334,
+    "sampled_span_px": 12.8
+   }
+  }
+ },
+ "LOD_round_spectacles_rough.png": {
+  "action": "cap longest side at 128",
+  "reason": "64 px maximum with handles, retain visible silhouette",
+  "save_MiB": 3.75,
+  "direct_px": 64,
+  "without_handles_px": 50,
+  "wet_floor_px": 64,
+  "glass_px": 51,
+  "decoded_MiB": 4.0,
+  "shape": [
+   512,
+   512,
+   4,
+   32
+  ],
+  "owners": [
+   "DECAY_round_spectacles"
+  ],
+  "probes": {
+   "direct": {
+    "first": 265,
+    "last": 427,
+    "sampled_span_px": 34.6
+   },
+   "floor": {
+    "first": 265,
+    "last": 427,
+    "sampled_span_px": 0.8
+   },
+   "window+": {
+    "first": 388,
+    "last": 394,
+    "sampled_span_px": 0.7
+   },
+   "window-": {
+    "first": 280,
+    "last": 334,
+    "sampled_span_px": 12.8
+   }
+  }
+ },
+ "LOD_trashbag_nor_gl.png": {
+  "action": "cap longest side at 128",
+  "reason": "background behind escalators",
+  "save_MiB": 3.75,
+  "direct_px": 81,
+  "without_handles_px": 81,
+  "wet_floor_px": 81,
+  "glass_px": 86,
+  "decoded_MiB": 4.0,
+  "shape": [
+   512,
+   512,
+   4,
+   32
+  ],
+  "owners": [
+   "DECAY_trashbag",
+   "DECAY_trashbag2"
+  ],
+  "probes": {
+   "direct": {
+    "first": 265,
+    "last": 432,
+    "sampled_span_px": 46.4
+   },
+   "floor": {
+    "first": 265,
+    "last": 432,
+    "sampled_span_px": 45.5
+   },
+   "window+": {
+    "first": 265,
+    "last": 417,
+    "sampled_span_px": 32.4
+   },
+   "window-": {
+    "first": 265,
+    "last": 432,
+    "sampled_span_px": 39.9
+   }
+  }
+ },
+ "LOD_trashbag_rough.png": {
+  "action": "cap longest side at 128",
+  "reason": "background behind escalators",
+  "save_MiB": 3.75,
+  "direct_px": 81,
+  "without_handles_px": 81,
+  "wet_floor_px": 81,
+  "glass_px": 86,
+  "decoded_MiB": 4.0,
+  "shape": [
+   512,
+   512,
+   4,
+   32
+  ],
+  "owners": [
+   "DECAY_trashbag",
+   "DECAY_trashbag2"
+  ],
+  "probes": {
+   "direct": {
+    "first": 265,
+    "last": 432,
+    "sampled_span_px": 46.4
+   },
+   "floor": {
+    "first": 265,
+    "last": 432,
+    "sampled_span_px": 45.5
+   },
+   "window+": {
+    "first": 265,
+    "last": 417,
+    "sampled_span_px": 32.4
+   },
+   "window-": {
+    "first": 265,
+    "last": 432,
+    "sampled_span_px": 39.9
+   }
+  }
+ },
+ "DECAY_wheelchair_01": {
+  "action": "omit non-emitting geometry",
+  "reason": "no direct or mirror projection including handles. Retain any light driver, shadow or skylight blocker.",
+  "save_MiB": 3.65,
+  "direct_px": 0,
+  "without_handles_px": 0,
+  "wet_floor_px": 0,
+  "glass_px": 0,
+  "triangles": 40252,
+  "base_MiB": 3.64954,
+  "instances": 1,
+  "hidden": false,
+  "fit1_cut": true,
+  "collection": "DECAY.COURT",
+  "probes": {}
+ },
+ "DECAY_trashbag": {
+  "action": "render_levels=1",
+  "reason": "render-only SUBSURF is level 2 on a distant prop",
+  "save_MiB": 3.012,
+  "direct_px": 81,
+  "without_handles_px": 81,
+  "wet_floor_px": 81,
+  "glass_px": 86,
+  "triangles": 71984,
+  "base_MiB": 4.01601,
+  "instances": 1,
+  "hidden": false,
+  "fit1_cut": false,
+  "collection": "DECAY.ESC",
+  "probes": {
+   "direct": {
+    "first": 265,
+    "last": 432,
+    "sampled_span_px": 46.4
+   },
+   "floor": {
+    "first": 265,
+    "last": 432,
+    "sampled_span_px": 45.5
+   },
+   "window+": {
+    "first": 265,
+    "last": 417,
+    "sampled_span_px": 32.4
+   },
+   "window-": {
+    "first": 265,
+    "last": 432,
+    "sampled_span_px": 39.9
+   }
+  }
+ },
+ "DECAY_trashbag2": {
+  "action": "render_levels=1",
+  "reason": "render-only SUBSURF is level 2 on a distant prop",
+  "save_MiB": 3.012,
+  "direct_px": 67,
+  "without_handles_px": 67,
+  "wet_floor_px": 67,
+  "glass_px": 70,
+  "triangles": 71984,
+  "base_MiB": 4.01601,
+  "instances": 1,
+  "hidden": false,
+  "fit1_cut": false,
+  "collection": "DECAY.ESC",
+  "probes": {
+   "direct": {
+    "first": 265,
+    "last": 432,
+    "sampled_span_px": 38.5
+   },
+   "floor": {
+    "first": 265,
+    "last": 432,
+    "sampled_span_px": 36.3
+   },
+   "window+": {
+    "first": 265,
+    "last": 414,
+    "sampled_span_px": 22.5
+   },
+   "window-": {
+    "first": 410,
+    "last": 431,
+    "sampled_span_px": 27.7
+   }
+  }
+ },
+ "acoustic.png": {
+  "action": "cap longest side at 512",
+  "reason": "retain light output, use fit1 limits",
+  "save_MiB": 3.0,
+  "direct_px": 1920,
+  "without_handles_px": 1920,
+  "wet_floor_px": 1920,
+  "glass_px": 1920,
+  "decoded_MiB": 4.0,
+  "shape": [
+   1024,
+   1024,
+   4,
+   8
+  ],
+  "owners": [
+   "SHELL_ceiling_tiles"
+  ]
+ },
+ "booth.png": {
+  "action": "cap longest side at 512",
+  "reason": "retain light output, use fit1 limits",
+  "save_MiB": 3.0,
+  "direct_px": 204,
+  "without_handles_px": 173,
+  "wet_floor_px": 219,
+  "glass_px": 218,
+  "decoded_MiB": 4.0,
+  "shape": [
+   1024,
+   1024,
+   4,
+   8
+  ],
+  "owners": [
+   "SHOPS_BOOTH_body"
+  ]
+ },
+ "plastic_broom_diff.png": {
+  "action": "cap longest side at 512",
+  "reason": "retain prop, cap maps above visible projection",
+  "save_MiB": 3.0,
+  "direct_px": 393,
+  "without_handles_px": 393,
+  "wet_floor_px": 246,
+  "glass_px": 378,
+  "decoded_MiB": 4.0,
+  "shape": [
+   1024,
+   1024,
+   4,
+   8
+  ],
+  "owners": [
+   "DECAY_plastic_broom"
+  ],
+  "probes": {
+   "direct": {
+    "first": 265,
+    "last": 390,
+    "sampled_span_px": 334.3
+   },
+   "floor": {
+    "first": 265,
+    "last": 390,
+    "sampled_span_px": 200.8
+   },
+   "window+": {
+    "first": 367,
+    "last": 381,
+    "sampled_span_px": 287.3
+   }
+  }
+ },
+ "WetFloorSign_01_diff.png": {
+  "action": "cap longest side at 512",
+  "reason": "retain prop, cap maps above visible projection",
+  "save_MiB": 3.0,
+  "direct_px": 253,
+  "without_handles_px": 253,
+  "wet_floor_px": 254,
+  "glass_px": 115,
+  "decoded_MiB": 4.0,
+  "shape": [
+   1024,
+   1024,
+   4,
+   8
+  ],
+  "owners": [
+   "DECAY_WetFloorSign_01"
+  ],
+  "probes": {
+   "direct": {
+    "first": 265,
+    "last": 335,
+    "sampled_span_px": 215.1
+   },
+   "floor": {
+    "first": 265,
+    "last": 333,
+    "sampled_span_px": 147.4
+   }
+  }
+ },
+ "WetFloorSign_01_roughness.png": {
+  "action": "cap longest side at 512",
+  "reason": "retain prop, cap maps above visible projection",
+  "save_MiB": 3.0,
+  "direct_px": 253,
+  "without_handles_px": 253,
+  "wet_floor_px": 254,
+  "glass_px": 115,
+  "decoded_MiB": 4.0,
+  "shape": [
+   1024,
+   1024,
+   4,
+   8
+  ],
+  "owners": [
+   "DECAY_WetFloorSign_01"
+  ],
+  "probes": {
+   "direct": {
+    "first": 265,
+    "last": 335,
+    "sampled_span_px": 215.1
+   },
+   "floor": {
+    "first": 265,
+    "last": 333,
+    "sampled_span_px": 147.4
+   }
+  }
+ },
+ "MACHINES_ESC_Eastlight crushed": {
+  "action": "use a 10 percent silhouette mesh",
+  "reason": "white fleck at 14 direct pixels, keep silhouette",
+  "save_MiB": 2.91,
+  "direct_px": 14,
+  "without_handles_px": 14,
+  "wet_floor_px": 14,
+  "glass_px": 18,
+  "triangles": 64480,
+  "base_MiB": 3.23383,
+  "instances": 1,
+  "hidden": false,
+  "fit1_cut": true,
+  "collection": "ESC.ESC",
+  "probes": {
+   "direct": {
+    "first": 265,
+    "last": 432,
+    "sampled_span_px": 9.1
+   },
+   "floor": {
+    "first": 265,
+    "last": 432,
+    "sampled_span_px": 8.5
+   },
+   "window+": {
+    "first": 265,
+    "last": 413,
+    "sampled_span_px": 5.4
+   },
+   "window-": {
+    "first": 265,
+    "last": 432,
+    "sampled_span_px": 8.5
+   }
+  }
+ },
+ "LOD_mural.png": {
+  "action": "cap longest side at 512",
+  "reason": "retain light output, use fit1 limits",
+  "save_MiB": 2.701,
+  "direct_px": 1444,
+  "without_handles_px": 1404,
+  "wet_floor_px": 1451,
+  "glass_px": 1272,
+  "decoded_MiB": 3.602,
+  "shape": [
+   1024,
+   922,
+   4,
+   8
+  ],
+  "owners": [
+   "SHELL_food_shell"
+  ]
+ },
+ "LOD_ladder_sectioned_01_metal.png": {
+  "action": "cap longest side at 384",
+  "reason": "upright near closed store",
+  "save_MiB": 1.75,
+  "direct_px": 238,
+  "without_handles_px": 238,
+  "wet_floor_px": 250,
+  "glass_px": 236,
+  "decoded_MiB": 4.0,
+  "shape": [
+   512,
+   512,
+   4,
+   32
+  ],
+  "owners": [
+   "DECAY_ladder_section_01"
+  ],
+  "probes": {
+   "direct": {
+    "first": 265,
+    "last": 432,
+    "sampled_span_px": 218.9
+   },
+   "floor": {
+    "first": 265,
+    "last": 432,
+    "sampled_span_px": 224.1
+   },
+   "window+": {
+    "first": 265,
+    "last": 414,
+    "sampled_span_px": 158.3
+   },
+   "window-": {
+    "first": 265,
+    "last": 432,
+    "sampled_span_px": 139.3
+   }
+  }
+ },
+ "LOD_ladder_sectioned_01_nor_gl.png": {
+  "action": "cap longest side at 384",
+  "reason": "upright near closed store",
+  "save_MiB": 1.75,
+  "direct_px": 238,
+  "without_handles_px": 238,
+  "wet_floor_px": 250,
+  "glass_px": 236,
+  "decoded_MiB": 4.0,
+  "shape": [
+   512,
+   512,
+   4,
+   32
+  ],
+  "owners": [
+   "DECAY_ladder_section_01"
+  ],
+  "probes": {
+   "direct": {
+    "first": 265,
+    "last": 432,
+    "sampled_span_px": 218.9
+   },
+   "floor": {
+    "first": 265,
+    "last": 432,
+    "sampled_span_px": 224.1
+   },
+   "window+": {
+    "first": 265,
+    "last": 414,
+    "sampled_span_px": 158.3
+   },
+   "window-": {
+    "first": 265,
+    "last": 432,
+    "sampled_span_px": 139.3
+   }
+  }
+ },
+ "LOD_ladder_sectioned_01_rough.png": {
+  "action": "cap longest side at 384",
+  "reason": "upright near closed store",
+  "save_MiB": 1.75,
+  "direct_px": 238,
+  "without_handles_px": 238,
+  "wet_floor_px": 250,
+  "glass_px": 236,
+  "decoded_MiB": 4.0,
+  "shape": [
+   512,
+   512,
+   4,
+   32
+  ],
+  "owners": [
+   "DECAY_ladder_section_01"
+  ],
+  "probes": {
+   "direct": {
+    "first": 265,
+    "last": 432,
+    "sampled_span_px": 218.9
+   },
+   "floor": {
+    "first": 265,
+    "last": 432,
+    "sampled_span_px": 224.1
+   },
+   "window+": {
+    "first": 265,
+    "last": 414,
+    "sampled_span_px": 158.3
+   },
+   "window-": {
+    "first": 265,
+    "last": 432,
+    "sampled_span_px": 139.3
+   }
+  }
+ },
+ "LOD_round_spectacles_diff.png": {
+  "action": "cap longest side at 128",
+  "reason": "64 px maximum with handles, retain visible silhouette",
+  "save_MiB": 0.938,
+  "direct_px": 64,
+  "without_handles_px": 50,
+  "wet_floor_px": 64,
+  "glass_px": 51,
+  "decoded_MiB": 1.0,
+  "shape": [
+   512,
+   512,
+   4,
+   8
+  ],
+  "owners": [
+   "DECAY_round_spectacles"
+  ],
+  "probes": {
+   "direct": {
+    "first": 265,
+    "last": 427,
+    "sampled_span_px": 34.6
+   },
+   "floor": {
+    "first": 265,
+    "last": 427,
+    "sampled_span_px": 0.8
+   },
+   "window+": {
+    "first": 388,
+    "last": 394,
+    "sampled_span_px": 0.7
+   },
+   "window-": {
+    "first": 280,
+    "last": 334,
+    "sampled_span_px": 12.8
+   }
+  }
+ },
+ "LOD_trashbag_diff.png": {
+  "action": "cap longest side at 128",
+  "reason": "background behind escalators",
+  "save_MiB": 0.938,
+  "direct_px": 81,
+  "without_handles_px": 81,
+  "wet_floor_px": 81,
+  "glass_px": 86,
+  "decoded_MiB": 1.0,
+  "shape": [
+   512,
+   512,
+   4,
+   8
+  ],
+  "owners": [
+   "DECAY_trashbag",
+   "DECAY_trashbag2"
+  ],
+  "probes": {
+   "direct": {
+    "first": 265,
+    "last": 432,
+    "sampled_span_px": 46.4
+   },
+   "floor": {
+    "first": 265,
+    "last": 432,
+    "sampled_span_px": 45.5
+   },
+   "window+": {
+    "first": 265,
+    "last": 417,
+    "sampled_span_px": 32.4
+   },
+   "window-": {
+    "first": 265,
+    "last": 432,
+    "sampled_span_px": 39.9
+   }
+  }
+ },
+ "SHELL_BANNER_3": {
+  "action": "omit non-emitting geometry",
+  "reason": "no direct or mirror projection including handles. Retain any light driver, shadow or skylight blocker.",
+  "save_MiB": 0.929,
+  "direct_px": 0,
+  "without_handles_px": 0,
+  "wet_floor_px": 0,
+  "glass_px": 0,
+  "triangles": 17740,
+  "base_MiB": 0.92869,
+  "instances": 1,
+  "hidden": false,
+  "fit1_cut": false,
+  "collection": "SHELL.UPPER",
+  "probes": {}
+ },
+ "LOD_directory.png": {
+  "action": "cap longest side at 512",
+  "reason": "retain light output, use fit1 limits",
+  "save_MiB": 0.687,
+  "direct_px": 1920,
+  "without_handles_px": 1920,
+  "wet_floor_px": 1920,
+  "glass_px": 1920,
+  "decoded_MiB": 1.236,
+  "shape": [
+   422,
+   768,
+   4,
+   8
+  ],
+  "owners": [
+   "SHELL_furniture",
+   "SHELL_landing"
+  ]
+ },
+ "LOD_ladder_sectioned_01_diff.png": {
+  "action": "cap longest side at 384",
+  "reason": "upright near closed store",
+  "save_MiB": 0.438,
+  "direct_px": 238,
+  "without_handles_px": 238,
+  "wet_floor_px": 250,
+  "glass_px": 236,
+  "decoded_MiB": 1.0,
+  "shape": [
+   512,
+   512,
+   4,
+   8
+  ],
+  "owners": [
+   "DECAY_ladder_section_01"
+  ],
+  "probes": {
+   "direct": {
+    "first": 265,
+    "last": 432,
+    "sampled_span_px": 218.9
+   },
+   "floor": {
+    "first": 265,
+    "last": 432,
+    "sampled_span_px": 224.1
+   },
+   "window+": {
+    "first": 265,
+    "last": 414,
+    "sampled_span_px": 158.3
+   },
+   "window-": {
+    "first": 265,
+    "last": 432,
+    "sampled_span_px": 139.3
+   }
+  }
+ },
+ "SHELL_ledge": {
+  "action": "use a simple fascia only if matched across joins",
+  "reason": "long visible upper edge, repeated small hardware may be simplified, preserve silhouette",
+  "save_MiB": 0.0,
+  "direct_px": 1920,
+  "without_handles_px": 1920,
+  "wet_floor_px": 1920,
+  "glass_px": 1920,
+  "triangles": 128440,
+  "base_MiB": 5.11196,
+  "instances": 1,
+  "hidden": false,
+  "fit1_cut": true,
+  "collection": "SHELL.UPPER",
+  "probes": {}
+ },
+ "SHELL_floor_food": {
+  "action": "omit surface",
+  "reason": "upstairs, occluded by landing, keep underside and building",
+  "save_MiB": 0.0,
+  "direct_px": 1429,
+  "without_handles_px": 1379,
+  "wet_floor_px": 1425,
+  "glass_px": 1249,
+  "triangles": 2,
+  "base_MiB": 0.00013,
+  "instances": 1,
+  "hidden": false,
+  "fit1_cut": true,
+  "collection": "SHELL.FOOD",
+  "probes": {}
+ },
+ "SHOPS_FASHION_mann_A": {
+  "action": "retain B, use silhouettes for hidden rack positions",
+  "reason": "mannequin enters at edge by f422, retain first model, wall and reflection. Do not remove from D.",
+  "save_MiB": 0.0,
+  "direct_px": 282,
+  "without_handles_px": 205,
+  "wet_floor_px": 297,
+  "glass_px": 139,
+  "triangles": 54625,
+  "base_MiB": 3.77932,
+  "instances": 1,
+  "hidden": false,
+  "fit1_cut": true,
+  "collection": "SHOPS.CONC.FASHION",
+  "probes": {
+   "direct": {
+    "first": 265,
+    "last": 432,
+    "sampled_span_px": 258.2
+   },
+   "floor": {
+    "first": 265,
+    "last": 432,
+    "sampled_span_px": 226.5
+   },
+   "window+": {
+    "first": 361,
+    "last": 403,
+    "sampled_span_px": 128.2
+   }
+  }
+ },
+ "SHOPS_FASHION_mann_B": {
+  "action": "retain B, use silhouettes for hidden rack positions",
+  "reason": "mannequin enters at edge by f422, retain first model, wall and reflection. Do not remove from D.",
+  "save_MiB": 0.0,
+  "direct_px": 241,
+  "without_handles_px": 241,
+  "wet_floor_px": 260,
+  "glass_px": 135,
+  "triangles": 63909,
+  "base_MiB": 4.12983,
+  "instances": 1,
+  "hidden": false,
+  "fit1_cut": true,
+  "collection": "SHOPS.CONC.FASHION",
+  "probes": {
+   "direct": {
+    "first": 265,
+    "last": 432,
+    "sampled_span_px": 222.1
+   },
+   "floor": {
+    "first": 265,
+    "last": 432,
+    "sampled_span_px": 188.2
+   },
+   "window+": {
+    "first": 358,
+    "last": 406,
+    "sampled_span_px": 126.0
+   }
+  }
+ },
+ "SHOPS_FASHION_mann_C": {
+  "action": "retain B, use silhouettes for hidden rack positions",
+  "reason": "mannequin enters at edge by f422, retain first model, wall and reflection. Do not remove from D.",
+  "save_MiB": 0.0,
+  "direct_px": 245,
+  "without_handles_px": 184,
+  "wet_floor_px": 268,
+  "glass_px": 131,
+  "triangles": 55273,
+  "base_MiB": 3.69062,
+  "instances": 1,
+  "hidden": false,
+  "fit1_cut": true,
+  "collection": "SHOPS.CONC.FASHION"
+ },
+ "SHOPS_FASHION_mann_D": {
+  "action": "retain B, use silhouettes for hidden rack positions",
+  "reason": "mannequin enters at edge by f422, retain first model, wall and reflection. Do not remove from D.",
+  "save_MiB": 0.0,
+  "direct_px": 212,
+  "without_handles_px": 212,
+  "wet_floor_px": 224,
+  "glass_px": 133,
+  "triangles": 35955,
+  "base_MiB": 2.70632,
+  "instances": 1,
+  "hidden": false,
+  "fit1_cut": true,
+  "collection": "SHOPS.CONC.FASHION"
+ },
+ "SHOPS_FASHION_mann_G": {
+  "action": "retain B, use silhouettes for hidden rack positions",
+  "reason": "mannequin enters at edge by f422, retain first model, wall and reflection. Do not remove from D.",
+  "save_MiB": 0.0,
+  "direct_px": 208,
+  "without_handles_px": 208,
+  "wet_floor_px": 217,
+  "glass_px": 137,
+  "triangles": 52035,
+  "base_MiB": 3.52196,
+  "instances": 1,
+  "hidden": false,
+  "fit1_cut": true,
+  "collection": "SHOPS.CONC.FASHION"
+ },
+ "SHOPS_FASHION_mann_F": {
+  "action": "retain B, use silhouettes for hidden rack positions",
+  "reason": "mannequin enters at edge by f422, retain first model, wall and reflection. Do not remove from D.",
+  "save_MiB": 0.0,
+  "direct_px": 217,
+  "without_handles_px": 166,
+  "wet_floor_px": 231,
+  "glass_px": 123,
+  "triangles": 44260,
+  "base_MiB": 3.45369,
+  "instances": 1,
+  "hidden": false,
+  "fit1_cut": true,
+  "collection": "SHOPS.CONC.FASHION"
+ }
+}

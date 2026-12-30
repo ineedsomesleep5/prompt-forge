@@ -1,0 +1,7 @@
+"""bake Blender's AgX view (with look.json's look) into common/agx_lut.npy: 65^3, log2 shaper -11..+5 EV. python tools/bl.py build LIGHT seats/LIGHT/lut.py"""
+import sys, os; sys.path.insert(0, r"{{FOLDER}}/common"); import bpy, numpy as np, power, ct
+L = power.look(); s = bpy.context.scene; v = s.view_settings; v.view_transform = L["view_transform"]; v.look = L["view_look"]; v.exposure = 0; v.gamma = 1; s.display_settings.display_device = "sRGB"
+n = 65; a = 2.0 ** np.linspace(-11, 5, n); g = np.stack(np.meshgrid(a, a, a, indexing="ij"), -1).reshape(-1, 3); w, h = n * n, n; px = np.ones((h * w, 4), np.float32); px[:, :3] = g
+im = bpy.data.images.new("lut", w, h, float_buffer=True, alpha=False); im.colorspace_settings.name = "Linear Rec.709"; im.pixels.foreach_set(px.ravel())
+s.render.image_settings.file_format = "PNG"; s.render.image_settings.color_mode = "RGB"; s.render.image_settings.color_depth = "16"; p = r"{{FOLDER}}/seats/LIGHT/test/lut.png"; im.save_render(p, scene=s)
+o = bpy.data.images.load(p); o.colorspace_settings.name = "Non-Color"; q = np.empty(w * h * 4, np.float32); o.pixels.foreach_get(q); q = q.reshape(-1, 4)[:, :3].reshape(n, n, n, 3); np.save(ct.COMMON + "/agx_lut.npy", q); print("LUT", o.is_float, q.min(), q.max(), "grey .18 ->", q[np.abs(a - .18).argmin()][np.abs(a - .18).argmin()][np.abs(a - .18).argmin()]); print("black", q[0, 0, 0], "1.0", q[44, 44, 44], a[44])

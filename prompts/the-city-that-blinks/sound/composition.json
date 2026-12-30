@@ -1,0 +1,147 @@
+{
+  "model_id": "music_v2_5",
+  "composition_plan": {
+    "chunks": [
+      {
+        "text": "[Under the wing]",
+        "duration_ms": 10000,
+        "positive_styles": [
+          "Instrumental cinematic science fiction orchestral score",
+          "extreme dynamic contrast and ominous negative space",
+          "78 BPM in D minor",
+          "very soft divided violas bowing glassy harmonics over deep uneasy cellos",
+          "single short note then long answering note a semitone higher",
+          "sub bass pulse like a slow irregular heartbeat",
+          "a close human texture of bow hair against the strings",
+          "spare, nocturnal, unsettling",
+          "immersive natural stereo scoring stage"
+        ],
+        "negative_styles": [
+          "lyrics",
+          "lead vocals",
+          "spoken words",
+          "pop song",
+          "drum kit",
+          "piano",
+          "brass",
+          "choir"
+        ],
+        "context_adherence": "high"
+      },
+      {
+        "text": "[Closing gate]",
+        "duration_ms": 11000,
+        "positive_styles": [
+          "Fierce orchestral pursuit",
+          "double the previous pulse",
+          "rapid biting cello spiccato accelerating in groups of three then two",
+          "big dry industrial steel drum hits interlocked with muted pounding bass drums",
+          "short then long motif climbing the string section",
+          "urgent and breathless",
+          "abrupt cutoff"
+        ],
+        "negative_styles": [
+          "lyrics",
+          "lead vocals",
+          "spoken words",
+          "pop song",
+          "choir",
+          "electric guitar",
+          "electronic dance beat"
+        ],
+        "context_adherence": "high"
+      },
+      {
+        "text": "[Blackout]",
+        "duration_ms": 6000,
+        "positive_styles": [
+          "Sudden break",
+          "almost inaudible decay into silence",
+          "an empty dark scoring stage",
+          "all players resting"
+        ],
+        "negative_styles": [
+          "lyrics",
+          "lead vocals",
+          "spoken words",
+          "pop song",
+          "rhythm",
+          "melody",
+          "percussion",
+          "choir",
+          "bass"
+        ],
+        "context_adherence": "high"
+      },
+      {
+        "text": "[First motion]",
+        "duration_ms": 13000,
+        "positive_styles": [
+          "Dark orchestral science fiction score",
+          "slow reentry from silence",
+          "low stopped horns growling in a dissonant cluster",
+          "distant wordless mixed choir swelling on hollow open vowels",
+          "bass trombones answer the original short then long motif now vast and slow",
+          "fragile high tremolo above a low D pedal",
+          "fear mixed with wonder",
+          "suspended, spacious, very ominous"
+        ],
+        "negative_styles": [
+          "lyrics",
+          "lead vocals",
+          "spoken words",
+          "pop song",
+          "percussion",
+          "solo singer"
+        ],
+        "context_adherence": "high"
+      },
+      {
+        "text": "[The unbroken flight]",
+        "duration_ms": 15000,
+        "positive_styles": [
+          "Continuous accelerating orchestral crescendo",
+          "full symphony orchestra",
+          "insistent low strings and rolling industrial percussion",
+          "soaring dissonant violins reaching higher and higher",
+          "immense wide wordless choir",
+          "bold French horn and low brass statements of the short long motif",
+          "colossal suspended chord reaching maximum size in the final two seconds",
+          "terrifying scale and awe",
+          "absolute hard stop at the peak"
+        ],
+        "negative_styles": [
+          "lyrics",
+          "lead vocals",
+          "spoken words",
+          "pop song",
+          "major key",
+          "happy resolution",
+          "fade out"
+        ],
+        "context_adherence": "high"
+      },
+      {
+        "text": "[Afterimage]",
+        "duration_ms": 5000,
+        "positive_styles": [
+          "A sudden two second silence then one enormous metallic orchestral impact",
+          "single hammered sheet of steel in unison with low brass and concert bass drum",
+          "dark resonant tail echoes away into black",
+          "final sting"
+        ],
+        "negative_styles": [
+          "lyrics",
+          "lead vocals",
+          "spoken words",
+          "pop song",
+          "continuing rhythm",
+          "second impact",
+          "melodic phrase",
+          "choir"
+        ],
+        "context_adherence": "high"
+      }
+    ]
+  }
+}

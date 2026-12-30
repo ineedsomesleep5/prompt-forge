@@ -1,0 +1,4125 @@
+{
+ "version": 1.15,
+ "fps": 24,
+ "events": [
+  {
+   "id": "EXIT_01",
+   "frame": 1,
+   "end": 1441,
+   "type": "exit",
+   "pos": [
+    41.35,
+    5.6,
+    7.6
+   ],
+   "strength": 0.1,
+   "seat": "SHELL",
+   "note": "Red emergency circuit.",
+   "bank": "ALWAYS"
+  },
+  {
+   "id": "EXIT_02",
+   "frame": 1,
+   "end": 1441,
+   "type": "exit",
+   "pos": [
+    -10.4,
+    -3.0,
+    3.6
+   ],
+   "strength": 0.1,
+   "seat": "SHELL",
+   "note": "Red emergency circuit.",
+   "bank": "ALWAYS"
+  },
+  {
+   "id": "PENDANT",
+   "frame": 1,
+   "end": 1441,
+   "type": "pendant",
+   "pos": [
+    51.28,
+    -1.2,
+    6.75
+   ],
+   "strength": 0.21,
+   "seat": "TABLE",
+   "note": "Already burning. Quiet 60 Hz filament.",
+   "bank": "ALWAYS"
+  },
+  {
+   "id": "STEAM",
+   "frame": 1,
+   "end": 1441,
+   "type": "steam",
+   "pos": [
+    51.5,
+    -1.2,
+    5.66
+   ],
+   "strength": 0.09,
+   "seat": "TABLE",
+   "note": "Extremely quiet throughout, only audible close up."
+  },
+  {
+   "id": "DRIP_01",
+   "frame": 13,
+   "end": 14,
+   "type": "drip",
+   "pos": [
+    4.78,
+    -0.59,
+    0.003
+   ],
+   "strength": 0.8,
+   "seat": "DECAY",
+   "note": "Impact P1. Tail in room."
+  },
+  {
+   "id": "CLOCK_SHIVER",
+   "frame": 35,
+   "end": 41,
+   "type": "shiver",
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "strength": 0.41,
+   "seat": "MACHINES",
+   "note": "Backlash in the train."
+  },
+  {
+   "id": "CONTACTOR",
+   "frame": 35,
+   "end": 36,
+   "type": "contactor",
+   "pos": [
+    39.8,
+    5.5,
+    2.4
+   ],
+   "strength": 1.0,
+   "seat": "LIGHT",
+   "note": "Main breaker. Cabinet body, long echo."
+  },
+  {
+   "id": "DUST_SLIDE",
+   "frame": 37,
+   "end": 53,
+   "type": "dust",
+   "pos": [
+    -0.442,
+    0.1,
+    3.68
+   ],
+   "strength": 0.24,
+   "seat": "MACHINES",
+   "note": "Dust trickles down the second hand."
+  },
+  {
+   "id": "TICK_02",
+   "frame": 49,
+   "end": 50,
+   "type": "tick",
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "strength": 0.93,
+   "seat": "MACHINES",
+   "note": "Spring, tooth, hand settles."
+  },
+  {
+   "id": "THREAD_SNAP",
+   "frame": 73,
+   "end": 74,
+   "type": "snap",
+   "pos": [
+    -0.444,
+    0.151,
+    3.7
+   ],
+   "strength": 0.24,
+   "seat": "MACHINES",
+   "note": "Spider silk under the glass."
+  },
+  {
+   "id": "TICK_03",
+   "frame": 73,
+   "end": 74,
+   "type": "tick",
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "strength": 0.93,
+   "seat": "MACHINES",
+   "note": "Spring, tooth, hand settles."
+  },
+  {
+   "id": "CLOCK",
+   "frame": 97,
+   "end": 1261,
+   "type": "bulb",
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "strength": 0.71,
+   "seat": "MACHINES",
+   "note": "Internal dial lamps.",
+   "bank": "COURT"
+  },
+  {
+   "id": "ESC",
+   "frame": 97,
+   "end": 1333,
+   "type": "bank",
+   "pos": [
+    33.5,
+    0.0,
+    9.1
+   ],
+   "strength": 1.0,
+   "seat": "LIGHT",
+   "note": "Circuit close, ballast strike.",
+   "bank": "ESC"
+  },
+  {
+   "id": "ESC_BAR",
+   "frame": 97,
+   "end": 1333,
+   "type": "tube",
+   "pos": [
+    33.5,
+    0.0,
+    9.1
+   ],
+   "strength": 0.56,
+   "seat": "SHELL",
+   "note": "Centre bar.",
+   "bank": "ESC"
+  },
+  {
+   "id": "ESC_S",
+   "frame": 97,
+   "end": 1333,
+   "type": "tube",
+   "pos": [
+    33.5,
+    -4.8,
+    4.15
+   ],
+   "strength": 0.56,
+   "seat": "SHELL",
+   "note": "South soffit.",
+   "bank": "ESC"
+  },
+  {
+   "id": "TICK_04",
+   "frame": 97,
+   "end": 98,
+   "type": "tick",
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "strength": 1.0,
+   "seat": "MACHINES",
+   "note": "Spring, tooth, hand settles."
+  },
+  {
+   "id": "ESC_N",
+   "frame": 99,
+   "end": 1333,
+   "type": "tube",
+   "pos": [
+    33.5,
+    4.8,
+    4.15
+   ],
+   "strength": 0.56,
+   "seat": "SHELL",
+   "note": "North soffit.",
+   "bank": "ESC"
+  },
+  {
+   "id": "B5",
+   "frame": 109,
+   "end": 1321,
+   "type": "bank",
+   "pos": [
+    25.5,
+    0.0,
+    9.1
+   ],
+   "strength": 0.85,
+   "seat": "LIGHT",
+   "note": "Circuit close, ballast strike.",
+   "bank": "B5"
+  },
+  {
+   "id": "B5_BAR",
+   "frame": 109,
+   "end": 1321,
+   "type": "tube",
+   "pos": [
+    25.5,
+    0.0,
+    9.1
+   ],
+   "strength": 0.56,
+   "seat": "SHELL",
+   "note": "Centre bar.",
+   "bank": "B5"
+  },
+  {
+   "id": "B5_S",
+   "frame": 111,
+   "end": 1321,
+   "type": "tube",
+   "pos": [
+    25.5,
+    -4.8,
+    4.15
+   ],
+   "strength": 0.56,
+   "seat": "SHELL",
+   "note": "South soffit.",
+   "bank": "B5"
+  },
+  {
+   "id": "B5_N",
+   "frame": 113,
+   "end": 1321,
+   "type": "tube",
+   "pos": [
+    25.5,
+    4.8,
+    4.15
+   ],
+   "strength": 0.56,
+   "seat": "SHELL",
+   "note": "North soffit.",
+   "bank": "B5"
+  },
+  {
+   "id": "PHOTO",
+   "frame": 114,
+   "end": 1321,
+   "type": "sign",
+   "pos": [
+    24.25,
+    -6.9,
+    8.18
+   ],
+   "strength": 0.33,
+   "seat": "SHOPS",
+   "note": "UP background fascia.",
+   "bank": "B5"
+  },
+  {
+   "id": "SHOES",
+   "frame": 114,
+   "end": 1321,
+   "type": "sign",
+   "pos": [
+    27.1,
+    -5.9,
+    3.52
+   ],
+   "strength": 0.33,
+   "seat": "SHOPS",
+   "note": "LOW background fascia.",
+   "bank": "B5"
+  },
+  {
+   "id": "B4",
+   "frame": 121,
+   "end": 1309,
+   "type": "bank",
+   "pos": [
+    21.5,
+    0.0,
+    9.1
+   ],
+   "strength": 0.85,
+   "seat": "LIGHT",
+   "note": "Circuit close, ballast strike.",
+   "bank": "B4"
+  },
+  {
+   "id": "B4_BAR",
+   "frame": 121,
+   "end": 1309,
+   "type": "tube",
+   "pos": [
+    21.5,
+    0.0,
+    9.1
+   ],
+   "strength": 0.56,
+   "seat": "SHELL",
+   "note": "Centre bar.",
+   "bank": "B4"
+  },
+  {
+   "id": "B4_N",
+   "frame": 121,
+   "end": 1309,
+   "type": "tube",
+   "pos": [
+    21.5,
+    4.8,
+    4.15
+   ],
+   "strength": 0.56,
+   "seat": "SHELL",
+   "note": "North soffit.",
+   "bank": "B4"
+  },
+  {
+   "id": "TICK_05",
+   "frame": 121,
+   "end": 122,
+   "type": "tick",
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "strength": 0.78,
+   "seat": "MACHINES",
+   "note": "Spring, tooth, hand settles."
+  },
+  {
+   "id": "B4_S",
+   "frame": 124,
+   "end": 1309,
+   "type": "tube",
+   "pos": [
+    21.5,
+    -4.8,
+    4.15
+   ],
+   "strength": 0.56,
+   "seat": "SHELL",
+   "note": "South soffit.",
+   "bank": "B4"
+  },
+  {
+   "id": "BOOKS",
+   "frame": 125,
+   "end": 1321,
+   "type": "sign",
+   "pos": [
+    24.25,
+    6.9,
+    8.18
+   ],
+   "strength": 0.33,
+   "seat": "SHOPS",
+   "note": "UP background fascia.",
+   "bank": "B5"
+  },
+  {
+   "id": "TRAVEL",
+   "frame": 126,
+   "end": 1309,
+   "type": "sign",
+   "pos": [
+    20.5,
+    5.9,
+    3.52
+   ],
+   "strength": 0.33,
+   "seat": "SHOPS",
+   "note": "LOW background fascia.",
+   "bank": "B4"
+  },
+  {
+   "id": "B3",
+   "frame": 133,
+   "end": 1297,
+   "type": "bank",
+   "pos": [
+    17.5,
+    0.0,
+    9.1
+   ],
+   "strength": 0.85,
+   "seat": "LIGHT",
+   "note": "Circuit close, ballast strike.",
+   "bank": "B3"
+  },
+  {
+   "id": "B3_BAR",
+   "frame": 133,
+   "end": 1297,
+   "type": "tube",
+   "pos": [
+    17.5,
+    0.0,
+    9.1
+   ],
+   "strength": 0.56,
+   "seat": "SHELL",
+   "note": "Centre bar.",
+   "bank": "B3"
+  },
+  {
+   "id": "B3_N",
+   "frame": 134,
+   "end": 1297,
+   "type": "tube",
+   "pos": [
+    17.5,
+    4.8,
+    4.15
+   ],
+   "strength": 0.56,
+   "seat": "SHELL",
+   "note": "North soffit.",
+   "bank": "B3"
+  },
+  {
+   "id": "B3_S",
+   "frame": 137,
+   "end": 1297,
+   "type": "tube",
+   "pos": [
+    17.5,
+    -4.8,
+    4.15
+   ],
+   "strength": 0.56,
+   "seat": "SHELL",
+   "note": "South soffit.",
+   "bank": "B3"
+  },
+  {
+   "id": "JEWEL",
+   "frame": 144,
+   "end": 1297,
+   "type": "sign",
+   "pos": [
+    16.9,
+    -5.9,
+    3.52
+   ],
+   "strength": 0.33,
+   "seat": "SHOPS",
+   "note": "LOW background fascia.",
+   "bank": "B3"
+  },
+  {
+   "id": "OPTIC",
+   "frame": 144,
+   "end": 1297,
+   "type": "sign",
+   "pos": [
+    17.5,
+    6.9,
+    8.18
+   ],
+   "strength": 0.33,
+   "seat": "SHOPS",
+   "note": "UP background fascia.",
+   "bank": "B3"
+  },
+  {
+   "id": "B2",
+   "frame": 145,
+   "end": 1285,
+   "type": "bank",
+   "pos": [
+    13.5,
+    0.0,
+    9.1
+   ],
+   "strength": 0.85,
+   "seat": "LIGHT",
+   "note": "Circuit close, ballast strike.",
+   "bank": "B2"
+  },
+  {
+   "id": "B2_BAR",
+   "frame": 145,
+   "end": 1285,
+   "type": "tube",
+   "pos": [
+    13.5,
+    0.0,
+    9.1
+   ],
+   "strength": 0.56,
+   "seat": "SHELL",
+   "note": "Centre bar.",
+   "bank": "B2"
+  },
+  {
+   "id": "B2_S",
+   "frame": 145,
+   "end": 1285,
+   "type": "tube",
+   "pos": [
+    13.5,
+    -4.8,
+    4.15
+   ],
+   "strength": 0.56,
+   "seat": "SHELL",
+   "note": "South soffit.",
+   "bank": "B2"
+  },
+  {
+   "id": "TICK_06",
+   "frame": 145,
+   "end": 146,
+   "type": "tick",
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "strength": 0.78,
+   "seat": "MACHINES",
+   "note": "Spring, tooth, hand settles."
+  },
+  {
+   "id": "B2_N",
+   "frame": 147,
+   "end": 1285,
+   "type": "tube",
+   "pos": [
+    13.5,
+    4.8,
+    4.15
+   ],
+   "strength": 0.56,
+   "seat": "SHELL",
+   "note": "North soffit.",
+   "bank": "B2"
+  },
+  {
+   "id": "LUGGAGE",
+   "frame": 149,
+   "end": 1297,
+   "type": "sign",
+   "pos": [
+    18.75,
+    -6.9,
+    8.18
+   ],
+   "strength": 0.33,
+   "seat": "SHOPS",
+   "note": "UP background fascia.",
+   "bank": "B3"
+  },
+  {
+   "id": "DRIP_02",
+   "frame": 153,
+   "end": 154,
+   "type": "drip",
+   "pos": [
+    -4.28,
+    0.95,
+    0.003
+   ],
+   "strength": 0.33,
+   "seat": "DECAY",
+   "note": "Impact P0. Tail in room."
+  },
+  {
+   "id": "DRUG",
+   "frame": 156,
+   "end": 1285,
+   "type": "sign",
+   "pos": [
+    11.75,
+    -6.9,
+    8.18
+   ],
+   "strength": 0.33,
+   "seat": "SHOPS",
+   "note": "UP background fascia.",
+   "bank": "B2"
+  },
+  {
+   "id": "B1",
+   "frame": 157,
+   "end": 1273,
+   "type": "bank",
+   "pos": [
+    9.5,
+    0.0,
+    9.1
+   ],
+   "strength": 0.85,
+   "seat": "LIGHT",
+   "note": "Circuit close, ballast strike.",
+   "bank": "B1"
+  },
+  {
+   "id": "B1_BAR",
+   "frame": 157,
+   "end": 1273,
+   "type": "tube",
+   "pos": [
+    9.5,
+    0.0,
+    9.1
+   ],
+   "strength": 0.56,
+   "seat": "SHELL",
+   "note": "Centre bar.",
+   "bank": "B1"
+  },
+  {
+   "id": "B1_S",
+   "frame": 158,
+   "end": 1273,
+   "type": "tube",
+   "pos": [
+    9.5,
+    -4.8,
+    4.15
+   ],
+   "strength": 0.56,
+   "seat": "SHELL",
+   "note": "South soffit.",
+   "bank": "B1"
+  },
+  {
+   "id": "B1_N",
+   "frame": 160,
+   "end": 1273,
+   "type": "tube",
+   "pos": [
+    9.5,
+    4.8,
+    4.15
+   ],
+   "strength": 0.56,
+   "seat": "SHELL",
+   "note": "North soffit.",
+   "bank": "B1"
+  },
+  {
+   "id": "PRETZEL",
+   "frame": 168,
+   "end": 1273,
+   "type": "sign",
+   "pos": [
+    10.0,
+    5.9,
+    3.52
+   ],
+   "strength": 0.33,
+   "seat": "SHOPS",
+   "note": "LOW background fascia.",
+   "bank": "B1"
+  },
+  {
+   "id": "COURT",
+   "frame": 169,
+   "end": 1261,
+   "type": "bank",
+   "pos": [
+    -1.5,
+    0.0,
+    9.1
+   ],
+   "strength": 0.85,
+   "seat": "LIGHT",
+   "note": "Circuit close, ballast strike.",
+   "bank": "COURT"
+  },
+  {
+   "id": "COURT_BAR",
+   "frame": 169,
+   "end": 1261,
+   "type": "mercury",
+   "pos": [
+    -1.5,
+    0.0,
+    9.1
+   ],
+   "strength": 0.56,
+   "seat": "SHELL",
+   "note": "Centre bar.",
+   "bank": "COURT"
+  },
+  {
+   "id": "TICK_07",
+   "frame": 169,
+   "end": 170,
+   "type": "tick",
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "strength": 0.78,
+   "seat": "MACHINES",
+   "note": "Spring, tooth, hand settles."
+  },
+  {
+   "id": "COURT_N",
+   "frame": 170,
+   "end": 1261,
+   "type": "mercury",
+   "pos": [
+    -1.5,
+    4.8,
+    4.15
+   ],
+   "strength": 0.56,
+   "seat": "SHELL",
+   "note": "North soffit.",
+   "bank": "COURT"
+  },
+  {
+   "id": "COURT_S",
+   "frame": 173,
+   "end": 1261,
+   "type": "mercury",
+   "pos": [
+    -1.5,
+    -4.8,
+    4.15
+   ],
+   "strength": 0.56,
+   "seat": "SHELL",
+   "note": "South soffit.",
+   "bank": "COURT"
+  },
+  {
+   "id": "WEST",
+   "frame": 181,
+   "end": 1249,
+   "type": "bank",
+   "pos": [
+    -15.5,
+    0.0,
+    9.1
+   ],
+   "strength": 0.85,
+   "seat": "LIGHT",
+   "note": "Circuit close, ballast strike.",
+   "bank": "WEST"
+  },
+  {
+   "id": "WEST_BAR",
+   "frame": 181,
+   "end": 1249,
+   "type": "tube",
+   "pos": [
+    -15.5,
+    0.0,
+    9.1
+   ],
+   "strength": 0.56,
+   "seat": "SHELL",
+   "note": "Centre bar.",
+   "bank": "WEST"
+  },
+  {
+   "id": "WEST_S",
+   "frame": 181,
+   "end": 1249,
+   "type": "tube",
+   "pos": [
+    -15.5,
+    -4.8,
+    4.15
+   ],
+   "strength": 0.56,
+   "seat": "SHELL",
+   "note": "South soffit.",
+   "bank": "WEST"
+  },
+  {
+   "id": "WEST_N",
+   "frame": 183,
+   "end": 1249,
+   "type": "tube",
+   "pos": [
+    -15.5,
+    4.8,
+    4.15
+   ],
+   "strength": 0.56,
+   "seat": "SHELL",
+   "note": "North soffit.",
+   "bank": "WEST"
+  },
+  {
+   "id": "MUSIC_START",
+   "frame": 193,
+   "end": 1321,
+   "type": "music",
+   "pos": [
+    11.5,
+    -4.1,
+    4.2
+   ],
+   "strength": 1.0,
+   "seat": "MIX",
+   "note": "Tape catches."
+  },
+  {
+   "id": "TICK_08",
+   "frame": 193,
+   "end": 194,
+   "type": "tick",
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "strength": 0.78,
+   "seat": "MACHINES",
+   "note": "Spring, tooth, hand settles."
+  },
+  {
+   "id": "FOUNTAIN_01",
+   "frame": 195,
+   "end": 1261,
+   "type": "halogen",
+   "pos": [
+    3.35,
+    2.29,
+    0.28
+   ],
+   "strength": 0.57,
+   "seat": "SHELL",
+   "note": "Underwater lamp.",
+   "bank": "COURT"
+  },
+  {
+   "id": "FOUNTAIN_02",
+   "frame": 201,
+   "end": 1261,
+   "type": "halogen",
+   "pos": [
+    4.38,
+    1.87,
+    0.28
+   ],
+   "strength": 0.57,
+   "seat": "SHELL",
+   "note": "Green underwater lamp.",
+   "bank": "COURT"
+  },
+  {
+   "id": "FOUNTAIN_03",
+   "frame": 211,
+   "end": 1261,
+   "type": "halogen",
+   "pos": [
+    5.0,
+    3.13,
+    0.28
+   ],
+   "strength": 0.57,
+   "seat": "SHELL",
+   "note": "Underwater lamp.",
+   "bank": "COURT"
+  },
+  {
+   "id": "HVAC",
+   "frame": 217,
+   "end": 1321,
+   "type": "hvac",
+   "pos": [
+    17.5,
+    0.0,
+    9.4
+   ],
+   "strength": 0.55,
+   "seat": "MIX",
+   "note": "Air handlers wind up."
+  },
+  {
+   "id": "TICK_09",
+   "frame": 217,
+   "end": 218,
+   "type": "tick",
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "strength": 0.78,
+   "seat": "MACHINES",
+   "note": "Spring, tooth, hand settles."
+  },
+  {
+   "id": "DRIP_03",
+   "frame": 221,
+   "end": 222,
+   "type": "drip",
+   "pos": [
+    4.78,
+    -0.59,
+    0.003
+   ],
+   "strength": 0.52,
+   "seat": "DECAY",
+   "note": "Impact P1. Tail in room."
+  },
+  {
+   "id": "VENT_01",
+   "frame": 225,
+   "end": 1273,
+   "type": "vent",
+   "pos": [
+    11.5,
+    5.35,
+    4.2
+   ],
+   "strength": 0.3,
+   "seat": "MACHINES",
+   "note": "Loose metal, ribbon flutter.",
+   "bank": "B1"
+  },
+  {
+   "id": "VENT_02",
+   "frame": 232,
+   "end": 1297,
+   "type": "vent",
+   "pos": [
+    19.5,
+    -5.35,
+    4.2
+   ],
+   "strength": 0.3,
+   "seat": "MACHINES",
+   "note": "Loose metal, ribbon flutter.",
+   "bank": "B3"
+  },
+  {
+   "id": "PALM_RUSTLE",
+   "frame": 233,
+   "end": 255,
+   "type": "rustle",
+   "pos": [
+    6.3,
+    -5.4,
+    2.4
+   ],
+   "strength": 0.31,
+   "seat": "DECAY",
+   "note": "Dry fronds move in draught."
+  },
+  {
+   "id": "VENT_03",
+   "frame": 240,
+   "end": 1321,
+   "type": "vent",
+   "pos": [
+    23.6,
+    5.35,
+    4.2
+   ],
+   "strength": 0.3,
+   "seat": "MACHINES",
+   "note": "Loose metal, ribbon flutter.",
+   "bank": "B5"
+  },
+  {
+   "id": "TICK_10",
+   "frame": 241,
+   "end": 242,
+   "type": "tick",
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "strength": 0.78,
+   "seat": "MACHINES",
+   "note": "Spring, tooth, hand settles."
+  },
+  {
+   "id": "VENT_04",
+   "frame": 248,
+   "end": 1321,
+   "type": "vent",
+   "pos": [
+    25.5,
+    4.25,
+    4.13
+   ],
+   "strength": 0.3,
+   "seat": "MACHINES",
+   "note": "Loose metal, ribbon flutter.",
+   "bank": "B5"
+  },
+  {
+   "id": "GRIT",
+   "frame": 253,
+   "end": 260,
+   "type": "grit",
+   "pos": [
+    6.35,
+    -1.87,
+    0.02
+   ],
+   "strength": 0.17,
+   "seat": "DECAY",
+   "note": "Glass slides off a tile."
+  },
+  {
+   "id": "VENT_05",
+   "frame": 255,
+   "end": 1333,
+   "type": "vent",
+   "pos": [
+    33.5,
+    -4.25,
+    4.13
+   ],
+   "strength": 0.3,
+   "seat": "MACHINES",
+   "note": "Loose metal, ribbon flutter.",
+   "bank": "ESC"
+  },
+  {
+   "id": "SECURITY",
+   "frame": 261,
+   "end": 295,
+   "type": "servo",
+   "pos": [
+    15.4,
+    -3.75,
+    4.05
+   ],
+   "strength": 0.37,
+   "seat": "MACHINES",
+   "note": "Slow surveillance camera servo."
+  },
+  {
+   "id": "TICK_11",
+   "frame": 265,
+   "end": 266,
+   "type": "tick",
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "strength": 0.78,
+   "seat": "MACHINES",
+   "note": "Spring, tooth, hand settles."
+  },
+  {
+   "id": "RECORD",
+   "frame": 273,
+   "end": 1285,
+   "type": "halogen",
+   "pos": [
+    12.1,
+    -7.5,
+    3.67
+   ],
+   "strength": 0.58,
+   "seat": "SHOPS",
+   "note": "RECORD window lights.",
+   "bank": "B2"
+  },
+  {
+   "id": "RECORD_SIGN_01",
+   "frame": 274,
+   "end": 1273,
+   "type": "neon",
+   "pos": [
+    11.23,
+    -5.86,
+    3.48
+   ],
+   "strength": 0.72,
+   "seat": "SHOPS",
+   "note": "RECORD fascia segment.",
+   "bank": "B1"
+  },
+  {
+   "id": "RECORD_SIGN_02",
+   "frame": 277,
+   "end": 1285,
+   "type": "neon",
+   "pos": [
+    12.1,
+    -5.86,
+    3.48
+   ],
+   "strength": 0.72,
+   "seat": "SHOPS",
+   "note": "RECORD fascia segment.",
+   "bank": "B2"
+  },
+  {
+   "id": "RECORD_BLADE",
+   "frame": 278,
+   "end": 1285,
+   "type": "neon",
+   "pos": [
+    14.95,
+    -5.0,
+    2.72
+   ],
+   "strength": 0.63,
+   "seat": "SHOPS",
+   "note": "RECORD blade.",
+   "bank": "B2"
+  },
+  {
+   "id": "RECORD_DISC",
+   "frame": 280,
+   "end": 1273,
+   "type": "neon",
+   "pos": [
+    10.35,
+    -6.35,
+    2.05
+   ],
+   "strength": 0.83,
+   "seat": "SHOPS",
+   "note": "Magenta record outline.",
+   "bank": "B1"
+  },
+  {
+   "id": "RECORD_SIGN_03",
+   "frame": 281,
+   "end": 1285,
+   "type": "neon",
+   "pos": [
+    13.01,
+    -5.86,
+    3.48
+   ],
+   "strength": 0.72,
+   "seat": "SHOPS",
+   "note": "RECORD fascia segment.",
+   "bank": "B2"
+  },
+  {
+   "id": "VINYL",
+   "frame": 285,
+   "end": 1285,
+   "type": "vinyl",
+   "pos": [
+    12.35,
+    -6.6,
+    0.5
+   ],
+   "strength": 0.36,
+   "seat": "SHOPS",
+   "note": "Portable player. Locked groove at 33 1/3 rpm, then 36 frame coast.",
+   "bank": "B2"
+  },
+  {
+   "id": "RECORD_NOTE",
+   "frame": 287,
+   "end": 1273,
+   "type": "neon",
+   "pos": [
+    10.35,
+    -6.33,
+    2.05
+   ],
+   "strength": 0.75,
+   "seat": "SHOPS",
+   "note": "Cyan note.",
+   "bank": "B1"
+  },
+  {
+   "id": "TICK_12",
+   "frame": 289,
+   "end": 290,
+   "type": "tick",
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "strength": 0.78,
+   "seat": "MACHINES",
+   "note": "Spring, tooth, hand settles."
+  },
+  {
+   "id": "RECEIPT",
+   "frame": 290,
+   "end": 325,
+   "type": "paper",
+   "pos": [
+    11.6,
+    -9.6,
+    0.98
+   ],
+   "strength": 0.25,
+   "seat": "SHOPS",
+   "note": "Loose paper stirs."
+  },
+  {
+   "id": "LISTEN",
+   "frame": 292,
+   "end": 1285,
+   "type": "led",
+   "pos": [
+    12.55,
+    -6.55,
+    1.24
+   ],
+   "strength": 0.24,
+   "seat": "SHOPS",
+   "note": "Listening post LEDs turn on.",
+   "bank": "B2"
+  },
+  {
+   "id": "DRIP_04",
+   "frame": 296,
+   "end": 297,
+   "type": "drip",
+   "pos": [
+    11.21,
+    -2.74,
+    0.003
+   ],
+   "strength": 0.24,
+   "seat": "DECAY",
+   "note": "Impact P2. Tail in room."
+  },
+  {
+   "id": "SPINNER",
+   "frame": 298,
+   "end": 1285,
+   "type": "motor",
+   "pos": [
+    13.7,
+    -7.15,
+    1.1
+   ],
+   "strength": 0.57,
+   "seat": "MACHINES",
+   "note": "Cassette spinner spindle, dry bearing squeak.",
+   "bank": "B2"
+  },
+  {
+   "id": "TICK_13",
+   "frame": 313,
+   "end": 314,
+   "type": "tick",
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "strength": 0.78,
+   "seat": "MACHINES",
+   "note": "Spring, tooth, hand settles."
+  },
+  {
+   "id": "TICK_14",
+   "frame": 337,
+   "end": 338,
+   "type": "tick",
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "strength": 0.78,
+   "seat": "MACHINES",
+   "note": "Spring, tooth, hand settles."
+  },
+  {
+   "id": "TV",
+   "frame": 344,
+   "end": 1285,
+   "type": "halogen",
+   "pos": [
+    15.5,
+    7.5,
+    3.67
+   ],
+   "strength": 0.58,
+   "seat": "SHOPS",
+   "note": "TV window lights.",
+   "bank": "B2"
+  },
+  {
+   "id": "TV_SIGN_01",
+   "frame": 346,
+   "end": 1285,
+   "type": "neon",
+   "pos": [
+    14.63,
+    5.86,
+    3.48
+   ],
+   "strength": 0.72,
+   "seat": "SHOPS",
+   "note": "TV fascia segment.",
+   "bank": "B2"
+  },
+  {
+   "id": "TV_15",
+   "frame": 348,
+   "end": 1285,
+   "type": "crt",
+   "pos": [
+    12.867,
+    7.408,
+    1.716
+   ],
+   "strength": 0.91,
+   "seat": "MACHINES",
+   "note": "CRT degauss, bloom, raster. Bottom row first in ID order.",
+   "bank": "B2"
+  },
+  {
+   "id": "TV_22",
+   "frame": 348,
+   "end": 1285,
+   "type": "crt",
+   "pos": [
+    12.862,
+    7.543,
+    2.276
+   ],
+   "strength": 0.8600000000000001,
+   "seat": "MACHINES",
+   "note": "CRT degauss, bloom, raster. Bottom row first in ID order.",
+   "bank": "B2"
+  },
+  {
+   "id": "TV_SIGN_02",
+   "frame": 348,
+   "end": 1285,
+   "type": "neon",
+   "pos": [
+    15.5,
+    5.86,
+    3.48
+   ],
+   "strength": 0.72,
+   "seat": "SHOPS",
+   "note": "TV fascia segment.",
+   "bank": "B2"
+  },
+  {
+   "id": "TV_BLADE",
+   "frame": 349,
+   "end": 1297,
+   "type": "neon",
+   "pos": [
+    18.62,
+    5.0,
+    2.72
+   ],
+   "strength": 0.63,
+   "seat": "SHOPS",
+   "note": "TV blade.",
+   "bank": "B3"
+  },
+  {
+   "id": "TV_SIGN_03",
+   "frame": 352,
+   "end": 1297,
+   "type": "neon",
+   "pos": [
+    16.41,
+    5.86,
+    3.48
+   ],
+   "strength": 0.72,
+   "seat": "SHOPS",
+   "note": "TV fascia segment.",
+   "bank": "B3"
+  },
+  {
+   "id": "TV_01",
+   "frame": 353,
+   "end": 1285,
+   "type": "crt",
+   "pos": [
+    12.856,
+    7.106,
+    0.596
+   ],
+   "strength": 0.81,
+   "seat": "MACHINES",
+   "note": "CRT degauss, bloom, raster. Bottom row first in ID order.",
+   "bank": "B2"
+  },
+  {
+   "id": "TV_08",
+   "frame": 353,
+   "end": 1285,
+   "type": "crt",
+   "pos": [
+    12.849,
+    7.274,
+    1.156
+   ],
+   "strength": 0.9600000000000001,
+   "seat": "MACHINES",
+   "note": "CRT degauss, bloom, raster. Bottom row first in ID order.",
+   "bank": "B2"
+  },
+  {
+   "id": "TV_09",
+   "frame": 353,
+   "end": 1285,
+   "type": "crt",
+   "pos": [
+    13.586,
+    7.245,
+    1.156
+   ],
+   "strength": 0.81,
+   "seat": "MACHINES",
+   "note": "CRT degauss, bloom, raster. Bottom row first in ID order.",
+   "bank": "B2"
+  },
+  {
+   "id": "TV_16",
+   "frame": 353,
+   "end": 1285,
+   "type": "crt",
+   "pos": [
+    13.597,
+    7.401,
+    1.716
+   ],
+   "strength": 0.9600000000000001,
+   "seat": "MACHINES",
+   "note": "CRT degauss, bloom, raster. Bottom row first in ID order.",
+   "bank": "B2"
+  },
+  {
+   "id": "TV_23",
+   "frame": 353,
+   "end": 1285,
+   "type": "crt",
+   "pos": [
+    13.603,
+    7.558,
+    2.276
+   ],
+   "strength": 0.91,
+   "seat": "MACHINES",
+   "note": "CRT degauss, bloom, raster. Bottom row first in ID order.",
+   "bank": "B2"
+  },
+  {
+   "id": "TV_24",
+   "frame": 353,
+   "end": 1285,
+   "type": "crt",
+   "pos": [
+    14.334,
+    7.522,
+    2.276
+   ],
+   "strength": 0.9600000000000001,
+   "seat": "MACHINES",
+   "note": "CRT degauss, bloom, raster. Bottom row first in ID order.",
+   "bank": "B2"
+  },
+  {
+   "id": "TV_02",
+   "frame": 358,
+   "end": 1285,
+   "type": "crt",
+   "pos": [
+    13.585,
+    7.121,
+    0.596
+   ],
+   "strength": 0.8600000000000001,
+   "seat": "MACHINES",
+   "note": "CRT degauss, bloom, raster. Bottom row first in ID order.",
+   "bank": "B2"
+  },
+  {
+   "id": "TV_03",
+   "frame": 358,
+   "end": 1285,
+   "type": "crt",
+   "pos": [
+    14.319,
+    7.12,
+    0.596
+   ],
+   "strength": 0.91,
+   "seat": "MACHINES",
+   "note": "CRT degauss, bloom, raster. Bottom row first in ID order.",
+   "bank": "B2"
+  },
+  {
+   "id": "TV_10",
+   "frame": 358,
+   "end": 1285,
+   "type": "crt",
+   "pos": [
+    14.338,
+    7.247,
+    1.156
+   ],
+   "strength": 0.8600000000000001,
+   "seat": "MACHINES",
+   "note": "CRT degauss, bloom, raster. Bottom row first in ID order.",
+   "bank": "B2"
+  },
+  {
+   "id": "TV_17",
+   "frame": 358,
+   "end": 1285,
+   "type": "crt",
+   "pos": [
+    14.336,
+    7.392,
+    1.716
+   ],
+   "strength": 0.81,
+   "seat": "MACHINES",
+   "note": "CRT degauss, bloom, raster. Bottom row first in ID order.",
+   "bank": "B2"
+  },
+  {
+   "id": "TV_18",
+   "frame": 358,
+   "end": 1285,
+   "type": "crt",
+   "pos": [
+    15.056,
+    7.397,
+    1.716
+   ],
+   "strength": 0.8600000000000001,
+   "seat": "MACHINES",
+   "note": "CRT degauss, bloom, raster. Bottom row first in ID order.",
+   "bank": "B2"
+  },
+  {
+   "id": "TV_25",
+   "frame": 358,
+   "end": 1285,
+   "type": "crt",
+   "pos": [
+    15.069,
+    7.56,
+    2.276
+   ],
+   "strength": 0.81,
+   "seat": "MACHINES",
+   "note": "CRT degauss, bloom, raster. Bottom row first in ID order.",
+   "bank": "B2"
+  },
+  {
+   "id": "TV_26",
+   "frame": 358,
+   "end": 1297,
+   "type": "crt",
+   "pos": [
+    15.795,
+    7.535,
+    2.276
+   ],
+   "strength": 0.8600000000000001,
+   "seat": "MACHINES",
+   "note": "CRT degauss, bloom, raster. Bottom row first in ID order.",
+   "bank": "B3"
+  },
+  {
+   "id": "TICK_15",
+   "frame": 361,
+   "end": 362,
+   "type": "tick",
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "strength": 0.78,
+   "seat": "MACHINES",
+   "note": "Spring, tooth, hand settles."
+  },
+  {
+   "id": "TV_04",
+   "frame": 363,
+   "end": 1285,
+   "type": "crt",
+   "pos": [
+    15.063,
+    7.103,
+    0.596
+   ],
+   "strength": 0.9600000000000001,
+   "seat": "MACHINES",
+   "note": "CRT degauss, bloom, raster. Bottom row first in ID order.",
+   "bank": "B2"
+  },
+  {
+   "id": "TV_11",
+   "frame": 363,
+   "end": 1285,
+   "type": "crt",
+   "pos": [
+    15.068,
+    7.255,
+    1.156
+   ],
+   "strength": 0.91,
+   "seat": "MACHINES",
+   "note": "CRT degauss, bloom, raster. Bottom row first in ID order.",
+   "bank": "B2"
+  },
+  {
+   "id": "TV_12",
+   "frame": 363,
+   "end": 1297,
+   "type": "crt",
+   "pos": [
+    15.79,
+    7.242,
+    1.156
+   ],
+   "strength": 0.9600000000000001,
+   "seat": "MACHINES",
+   "note": "CRT degauss, bloom, raster. Bottom row first in ID order.",
+   "bank": "B3"
+  },
+  {
+   "id": "TV_19",
+   "frame": 363,
+   "end": 1297,
+   "type": "crt",
+   "pos": [
+    15.792,
+    7.4,
+    1.716
+   ],
+   "strength": 0.91,
+   "seat": "MACHINES",
+   "note": "CRT degauss, bloom, raster. Bottom row first in ID order.",
+   "bank": "B3"
+  },
+  {
+   "id": "TV_20",
+   "frame": 363,
+   "end": 1297,
+   "type": "crt",
+   "pos": [
+    16.539,
+    7.411,
+    1.716
+   ],
+   "strength": 0.9600000000000001,
+   "seat": "MACHINES",
+   "note": "CRT degauss, bloom, raster. Bottom row first in ID order.",
+   "bank": "B3"
+  },
+  {
+   "id": "TV_27",
+   "frame": 363,
+   "end": 1297,
+   "type": "crt",
+   "pos": [
+    16.524,
+    7.538,
+    2.276
+   ],
+   "strength": 0.91,
+   "seat": "MACHINES",
+   "note": "CRT degauss, bloom, raster. Bottom row first in ID order.",
+   "bank": "B3"
+  },
+  {
+   "id": "TV_05",
+   "frame": 368,
+   "end": 1297,
+   "type": "crt",
+   "pos": [
+    15.798,
+    7.133,
+    0.596
+   ],
+   "strength": 0.81,
+   "seat": "MACHINES",
+   "note": "CRT degauss, bloom, raster. Bottom row first in ID order.",
+   "bank": "B3"
+  },
+  {
+   "id": "TV_06",
+   "frame": 368,
+   "end": 1297,
+   "type": "crt",
+   "pos": [
+    16.528,
+    7.125,
+    0.596
+   ],
+   "strength": 0.8600000000000001,
+   "seat": "MACHINES",
+   "note": "CRT degauss, bloom, raster. Bottom row first in ID order.",
+   "bank": "B3"
+  },
+  {
+   "id": "TV_13",
+   "frame": 368,
+   "end": 1297,
+   "type": "crt",
+   "pos": [
+    16.539,
+    7.257,
+    1.156
+   ],
+   "strength": 0.81,
+   "seat": "MACHINES",
+   "note": "CRT degauss, bloom, raster. Bottom row first in ID order.",
+   "bank": "B3"
+  },
+  {
+   "id": "TV_14",
+   "frame": 368,
+   "end": 1297,
+   "type": "crt",
+   "pos": [
+    17.272,
+    7.258,
+    1.156
+   ],
+   "strength": 0.8600000000000001,
+   "seat": "MACHINES",
+   "note": "CRT degauss, bloom, raster. Bottom row first in ID order.",
+   "bank": "B3"
+  },
+  {
+   "id": "TV_21",
+   "frame": 368,
+   "end": 1297,
+   "type": "crt",
+   "pos": [
+    17.279,
+    7.393,
+    1.716
+   ],
+   "strength": 0.81,
+   "seat": "MACHINES",
+   "note": "CRT degauss, bloom, raster. Bottom row first in ID order.",
+   "bank": "B3"
+  },
+  {
+   "id": "TV_28",
+   "frame": 368,
+   "end": 1297,
+   "type": "crt",
+   "pos": [
+    17.261,
+    7.522,
+    2.276
+   ],
+   "strength": 0.9600000000000001,
+   "seat": "MACHINES",
+   "note": "CRT degauss, bloom, raster. Bottom row first in ID order.",
+   "bank": "B3"
+  },
+  {
+   "id": "TV_07",
+   "frame": 373,
+   "end": 1297,
+   "type": "crt",
+   "pos": [
+    17.272,
+    7.116,
+    0.596
+   ],
+   "strength": 0.91,
+   "seat": "MACHINES",
+   "note": "CRT degauss, bloom, raster. Bottom row first in ID order.",
+   "bank": "B3"
+  },
+  {
+   "id": "TICK_16",
+   "frame": 385,
+   "end": 386,
+   "type": "tick",
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "strength": 0.78,
+   "seat": "MACHINES",
+   "note": "Spring, tooth, hand settles."
+  },
+  {
+   "id": "DRIP_05",
+   "frame": 398,
+   "end": 399,
+   "type": "drip",
+   "pos": [
+    14.9,
+    2.0,
+    0.003
+   ],
+   "strength": 0.33,
+   "seat": "DECAY",
+   "note": "Impact P3. Tail in room."
+  },
+  {
+   "id": "TICK_17",
+   "frame": 409,
+   "end": 410,
+   "type": "tick",
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "strength": 0.78,
+   "seat": "MACHINES",
+   "note": "Spring, tooth, hand settles."
+  },
+  {
+   "id": "FASHION",
+   "frame": 416,
+   "end": 1309,
+   "type": "halogen",
+   "pos": [
+    21.4,
+    -7.5,
+    3.67
+   ],
+   "strength": 0.58,
+   "seat": "SHOPS",
+   "note": "FASHION window lights.",
+   "bank": "B4"
+  },
+  {
+   "id": "FASHION_SIGN_01",
+   "frame": 418,
+   "end": 1309,
+   "type": "neon",
+   "pos": [
+    20.53,
+    -5.86,
+    3.48
+   ],
+   "strength": 0.72,
+   "seat": "SHOPS",
+   "note": "FASHION fascia segment.",
+   "bank": "B4"
+  },
+  {
+   "id": "FASHION_SIGN_02",
+   "frame": 420,
+   "end": 1309,
+   "type": "neon",
+   "pos": [
+    21.4,
+    -5.86,
+    3.48
+   ],
+   "strength": 0.72,
+   "seat": "SHOPS",
+   "note": "FASHION fascia segment.",
+   "bank": "B4"
+  },
+  {
+   "id": "FASHION_BLADE",
+   "frame": 421,
+   "end": 1321,
+   "type": "neon",
+   "pos": [
+    24.02,
+    -5.0,
+    2.72
+   ],
+   "strength": 0.63,
+   "seat": "SHOPS",
+   "note": "FASHION blade.",
+   "bank": "B5"
+  },
+  {
+   "id": "FASHION_SIGN_03",
+   "frame": 424,
+   "end": 1309,
+   "type": "neon",
+   "pos": [
+    22.31,
+    -5.86,
+    3.48
+   ],
+   "strength": 0.72,
+   "seat": "SHOPS",
+   "note": "FASHION fascia segment.",
+   "bank": "B4"
+  },
+  {
+   "id": "TURNTABLE",
+   "frame": 426,
+   "end": 1309,
+   "type": "motor",
+   "pos": [
+    21.55,
+    -7.05,
+    0.12
+   ],
+   "strength": 0.69,
+   "seat": "MACHINES",
+   "note": "Display platform lurches.",
+   "bank": "B4"
+  },
+  {
+   "id": "TICK_18",
+   "frame": 433,
+   "end": 434,
+   "type": "tick",
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "strength": 0.78,
+   "seat": "MACHINES",
+   "note": "Spring, tooth, hand settles."
+  },
+  {
+   "id": "FASHION_RIBBON",
+   "frame": 436,
+   "end": 1309,
+   "type": "ribbon",
+   "pos": [
+    18.98,
+    -5.89,
+    1.8
+   ],
+   "strength": 0.26,
+   "seat": "SHOPS",
+   "note": "Banner satin flutter at 2.3 Hz, then 60 frame coast.",
+   "bank": "B4"
+  },
+  {
+   "id": "TICK_19",
+   "frame": 457,
+   "end": 458,
+   "type": "tick",
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "strength": 0.78,
+   "seat": "MACHINES",
+   "note": "Spring, tooth, hand settles."
+  },
+  {
+   "id": "ARCADE",
+   "frame": 478,
+   "end": 1321,
+   "type": "halogen",
+   "pos": [
+    25.5,
+    7.5,
+    3.67
+   ],
+   "strength": 0.58,
+   "seat": "SHOPS",
+   "note": "ARCADE window lights.",
+   "bank": "B5"
+  },
+  {
+   "id": "ARCADE_SIGN_01",
+   "frame": 479,
+   "end": 1321,
+   "type": "neon",
+   "pos": [
+    24.63,
+    5.86,
+    3.48
+   ],
+   "strength": 0.72,
+   "seat": "SHOPS",
+   "note": "ARCADE fascia segment.",
+   "bank": "B5"
+  },
+  {
+   "id": "ARCADE_SIGN_02",
+   "frame": 481,
+   "end": 1321,
+   "type": "neon",
+   "pos": [
+    25.5,
+    5.86,
+    3.48
+   ],
+   "strength": 0.72,
+   "seat": "SHOPS",
+   "note": "ARCADE fascia segment.",
+   "bank": "B5"
+  },
+  {
+   "id": "TICK_20",
+   "frame": 481,
+   "end": 482,
+   "type": "tick",
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "strength": 0.78,
+   "seat": "MACHINES",
+   "note": "Spring, tooth, hand settles."
+  },
+  {
+   "id": "ARCADE_BLADE",
+   "frame": 483,
+   "end": 1321,
+   "type": "neon",
+   "pos": [
+    28.62,
+    5.0,
+    2.72
+   ],
+   "strength": 0.63,
+   "seat": "SHOPS",
+   "note": "ARCADE blade.",
+   "bank": "B5"
+  },
+  {
+   "id": "ARCADE_SIGN_03",
+   "frame": 485,
+   "end": 1321,
+   "type": "neon",
+   "pos": [
+    26.41,
+    5.86,
+    3.48
+   ],
+   "strength": 0.72,
+   "seat": "SHOPS",
+   "note": "ARCADE fascia segment.",
+   "bank": "B5"
+  },
+  {
+   "id": "ARCADE_TUNNEL_01",
+   "frame": 486,
+   "end": 1321,
+   "type": "neon",
+   "pos": [
+    25.2,
+    6.3,
+    2.1
+   ],
+   "strength": 0.52,
+   "seat": "SHOPS",
+   "note": "Arcade portal hoop.",
+   "bank": "B5"
+  },
+  {
+   "id": "ARCADE_TUNNEL_02",
+   "frame": 488,
+   "end": 1321,
+   "type": "neon",
+   "pos": [
+    25.2,
+    7.19,
+    2.1
+   ],
+   "strength": 0.52,
+   "seat": "SHOPS",
+   "note": "Arcade portal hoop.",
+   "bank": "B5"
+  },
+  {
+   "id": "CAB_03",
+   "frame": 489,
+   "end": 1321,
+   "type": "cabinet",
+   "pos": [
+    25.25,
+    10.35,
+    1.28
+   ],
+   "strength": 0.55,
+   "seat": "MACHINES",
+   "note": "Coin-op boot, attract mode.",
+   "bank": "B5"
+  },
+  {
+   "id": "ARCADE_TUNNEL_03",
+   "frame": 491,
+   "end": 1321,
+   "type": "neon",
+   "pos": [
+    25.2,
+    8.08,
+    2.1
+   ],
+   "strength": 0.52,
+   "seat": "SHOPS",
+   "note": "Arcade portal hoop.",
+   "bank": "B5"
+  },
+  {
+   "id": "ARCADE_TUNNEL_04",
+   "frame": 493,
+   "end": 1321,
+   "type": "neon",
+   "pos": [
+    25.2,
+    8.97,
+    2.1
+   ],
+   "strength": 0.52,
+   "seat": "SHOPS",
+   "note": "Arcade portal hoop.",
+   "bank": "B5"
+  },
+  {
+   "id": "CAB_04",
+   "frame": 494,
+   "end": 1321,
+   "type": "cabinet",
+   "pos": [
+    26.1,
+    10.4,
+    1.28
+   ],
+   "strength": 0.55,
+   "seat": "MACHINES",
+   "note": "Coin-op boot, attract mode.",
+   "bank": "B5"
+  },
+  {
+   "id": "CAB_05",
+   "frame": 496,
+   "end": 1321,
+   "type": "cabinet",
+   "pos": [
+    26.95,
+    10.33,
+    1.28
+   ],
+   "strength": 0.55,
+   "seat": "MACHINES",
+   "note": "Coin-op boot, attract mode.",
+   "bank": "B5"
+  },
+  {
+   "id": "CLAW",
+   "frame": 497,
+   "end": 1321,
+   "type": "claw",
+   "pos": [
+    27.12,
+    6.98,
+    1.45
+   ],
+   "strength": 0.57,
+   "seat": "MACHINES",
+   "note": "Crane relay and lamp.",
+   "bank": "B5"
+  },
+  {
+   "id": "CAB_06",
+   "frame": 502,
+   "end": 1321,
+   "type": "cabinet",
+   "pos": [
+    27.8,
+    10.38,
+    1.28
+   ],
+   "strength": 0.55,
+   "seat": "MACHINES",
+   "note": "Coin-op boot, attract mode.",
+   "bank": "B5"
+  },
+  {
+   "id": "ROCKET",
+   "frame": 503,
+   "end": 1321,
+   "type": "bulb",
+   "pos": [
+    27.0,
+    4.5,
+    1.08
+   ],
+   "strength": 0.71,
+   "seat": "MACHINES",
+   "note": "Chaser bulbs.",
+   "bank": "B5"
+  },
+  {
+   "id": "TICK_21",
+   "frame": 505,
+   "end": 506,
+   "type": "tick",
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "strength": 0.78,
+   "seat": "MACHINES",
+   "note": "Spring, tooth, hand settles."
+  },
+  {
+   "id": "CAB_02",
+   "frame": 509,
+   "end": 1321,
+   "type": "cabinet",
+   "pos": [
+    23.52,
+    6.92,
+    1.28
+   ],
+   "strength": 0.55,
+   "seat": "MACHINES",
+   "note": "Coin-op boot, attract mode.",
+   "bank": "B5"
+  },
+  {
+   "id": "ROCKET_MOTOR",
+   "frame": 512,
+   "end": 1321,
+   "type": "motor",
+   "pos": [
+    27.0,
+    4.5,
+    0.31
+   ],
+   "strength": 0.85,
+   "seat": "MACHINES",
+   "note": "Gearbox catches and rocks.",
+   "bank": "B5"
+  },
+  {
+   "id": "CAB_01",
+   "frame": 513,
+   "end": 1309,
+   "type": "cabinet",
+   "pos": [
+    22.72,
+    6.95,
+    1.28
+   ],
+   "strength": 0.55,
+   "seat": "MACHINES",
+   "note": "Coin-op boot, attract mode.",
+   "bank": "B4"
+  },
+  {
+   "id": "DRIP_06",
+   "frame": 518,
+   "end": 519,
+   "type": "drip",
+   "pos": [
+    24.75,
+    2.3,
+    0.003
+   ],
+   "strength": 0.43,
+   "seat": "DECAY",
+   "note": "Impact P5. Tail in room."
+  },
+  {
+   "id": "ROCKET_DUST",
+   "frame": 520,
+   "end": 534,
+   "type": "dust",
+   "pos": [
+    27.0,
+    4.5,
+    1.2
+   ],
+   "strength": 0.36,
+   "seat": "MACHINES",
+   "note": "Sheet of dust leaves nose."
+  },
+  {
+   "id": "TICK_22",
+   "frame": 529,
+   "end": 530,
+   "type": "tick",
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "strength": 0.78,
+   "seat": "MACHINES",
+   "note": "Spring, tooth, hand settles."
+  },
+  {
+   "id": "TICK_23",
+   "frame": 553,
+   "end": 554,
+   "type": "tick",
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "strength": 0.78,
+   "seat": "MACHINES",
+   "note": "Spring, tooth, hand settles."
+  },
+  {
+   "id": "TICK_24",
+   "frame": 577,
+   "end": 578,
+   "type": "tick",
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "strength": 0.78,
+   "seat": "MACHINES",
+   "note": "Spring, tooth, hand settles."
+  },
+  {
+   "id": "ESC_START",
+   "frame": 587,
+   "end": 599,
+   "type": "motor",
+   "pos": [
+    29.5,
+    -0.85,
+    0.1
+   ],
+   "strength": 0.86,
+   "seat": "MACHINES",
+   "note": "Motor strains. First half-step.",
+   "bank": "ESC"
+  },
+  {
+   "id": "ESC_LEAVES",
+   "frame": 592,
+   "end": 606,
+   "type": "leaves",
+   "pos": [
+    29.5,
+    -0.85,
+    0.1
+   ],
+   "strength": 0.64,
+   "seat": "MACHINES",
+   "note": "Leaves caught under comb.",
+   "bank": "ESC"
+  },
+  {
+   "id": "ESC_JAM",
+   "frame": 599,
+   "end": 610,
+   "type": "jam",
+   "pos": [
+    29.5,
+    -0.85,
+    0.1
+   ],
+   "strength": 1,
+   "seat": "MACHINES",
+   "note": "Chain locks. Heavy bang.",
+   "bank": "ESC"
+  },
+  {
+   "id": "TICK_25",
+   "frame": 601,
+   "end": 602,
+   "type": "tick",
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "strength": 0.78,
+   "seat": "MACHINES",
+   "note": "Spring, tooth, hand settles."
+  },
+  {
+   "id": "ESC_SLIP",
+   "frame": 610,
+   "end": 619,
+   "type": "slip",
+   "pos": [
+    29.5,
+    -0.85,
+    0.1
+   ],
+   "strength": 0.92,
+   "seat": "MACHINES",
+   "note": "Belt squeal, pawl releases.",
+   "bank": "ESC"
+  },
+  {
+   "id": "ESC_HEAD",
+   "frame": 619,
+   "end": 1333,
+   "type": "run",
+   "pos": [
+    39.8,
+    -0.85,
+    4.57
+   ],
+   "strength": 0.71,
+   "seat": "MACHINES",
+   "note": "Motor gearbox inside head assembly.",
+   "bank": "ESC"
+  },
+  {
+   "id": "ESC_RUN",
+   "frame": 619,
+   "end": 1333,
+   "type": "run",
+   "pos": [
+    29.5,
+    -0.85,
+    0.1
+   ],
+   "strength": 0.87,
+   "seat": "MACHINES",
+   "note": "Chain and comb rhythm, slight limp.",
+   "bank": "ESC"
+  },
+  {
+   "id": "TICK_26",
+   "frame": 625,
+   "end": 626,
+   "type": "tick",
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "strength": 0.78,
+   "seat": "MACHINES",
+   "note": "Spring, tooth, hand settles."
+  },
+  {
+   "id": "ESC_CUP",
+   "frame": 634,
+   "end": 644,
+   "type": "paper",
+   "pos": [
+    32.23,
+    -0.629,
+    1.015
+   ],
+   "strength": 0.36,
+   "seat": "MACHINES",
+   "note": "Crushed paper rustles after settling on the running step."
+  },
+  {
+   "id": "TICK_27",
+   "frame": 649,
+   "end": 650,
+   "type": "tick",
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "strength": 0.78,
+   "seat": "MACHINES",
+   "note": "Spring, tooth, hand settles."
+  },
+  {
+   "id": "BOOTH_CHARGE",
+   "frame": 658,
+   "end": 668,
+   "type": "charge",
+   "pos": [
+    33.2,
+    4.95,
+    1.47
+   ],
+   "strength": 0.43,
+   "seat": "SHOPS",
+   "note": "Capacitor ramps up."
+  },
+  {
+   "id": "BOOTH_FLASH_1",
+   "frame": 668,
+   "end": 669,
+   "type": "flash",
+   "pos": [
+    33.2,
+    4.95,
+    1.47
+   ],
+   "strength": 0.67,
+   "seat": "SHOPS",
+   "note": "Blue flash behind curtain, relay pop."
+  },
+  {
+   "id": "TICK_28",
+   "frame": 673,
+   "end": 674,
+   "type": "tick",
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "strength": 0.78,
+   "seat": "MACHINES",
+   "note": "Spring, tooth, hand settles."
+  },
+  {
+   "id": "ESC_RAIL",
+   "frame": 679,
+   "end": 694,
+   "type": "squeak",
+   "pos": [
+    34.65,
+    -0.27,
+    3.4
+   ],
+   "strength": 0.46,
+   "seat": "MACHINES",
+   "note": "Rubber at guide roller."
+  },
+  {
+   "id": "BOOTH_FLASH_2",
+   "frame": 684,
+   "end": 685,
+   "type": "flash",
+   "pos": [
+    33.2,
+    4.95,
+    1.47
+   ],
+   "strength": 0.67,
+   "seat": "SHOPS",
+   "note": "Blue flash behind curtain, relay pop."
+  },
+  {
+   "id": "TICK_29",
+   "frame": 697,
+   "end": 698,
+   "type": "tick",
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "strength": 0.78,
+   "seat": "MACHINES",
+   "note": "Spring, tooth, hand settles."
+  },
+  {
+   "id": "BOOTH_FLASH_3",
+   "frame": 699,
+   "end": 700,
+   "type": "flash",
+   "pos": [
+    33.2,
+    4.95,
+    1.47
+   ],
+   "strength": 0.67,
+   "seat": "SHOPS",
+   "note": "Blue flash behind curtain, relay pop."
+  },
+  {
+   "id": "DRIP_07",
+   "frame": 703,
+   "end": 704,
+   "type": "drip",
+   "pos": [
+    22.2,
+    0.18,
+    0.003
+   ],
+   "strength": 0.25,
+   "seat": "DECAY",
+   "note": "Impact P6. Tail in room."
+  },
+  {
+   "id": "BOOTH_FLASH_4",
+   "frame": 715,
+   "end": 716,
+   "type": "flash",
+   "pos": [
+    33.2,
+    4.95,
+    1.47
+   ],
+   "strength": 0.67,
+   "seat": "SHOPS",
+   "note": "Blue flash behind curtain, relay pop."
+  },
+  {
+   "id": "BOOTH_STRIP",
+   "frame": 720,
+   "end": 734,
+   "type": "strip",
+   "pos": [
+    33.62,
+    4.39,
+    1.08
+   ],
+   "strength": 0.55,
+   "seat": "SHOPS",
+   "note": "Printer feeds strip, drops it into slot."
+  },
+  {
+   "id": "TICK_30",
+   "frame": 721,
+   "end": 722,
+   "type": "tick",
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "strength": 0.78,
+   "seat": "MACHINES",
+   "note": "Spring, tooth, hand settles."
+  },
+  {
+   "id": "TICK_31",
+   "frame": 745,
+   "end": 746,
+   "type": "tick",
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "strength": 0.78,
+   "seat": "MACHINES",
+   "note": "Spring, tooth, hand settles."
+  },
+  {
+   "id": "TICK_32",
+   "frame": 769,
+   "end": 770,
+   "type": "tick",
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "strength": 0.78,
+   "seat": "MACHINES",
+   "note": "Spring, tooth, hand settles."
+  },
+  {
+   "id": "DRIP_08",
+   "frame": 780,
+   "end": 781,
+   "type": "drip",
+   "pos": [
+    14.9,
+    2.0,
+    0.003
+   ],
+   "strength": 0.39,
+   "seat": "DECAY",
+   "note": "Impact P3. Tail in room."
+  },
+  {
+   "id": "TICK_33",
+   "frame": 793,
+   "end": 794,
+   "type": "tick",
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "strength": 0.78,
+   "seat": "MACHINES",
+   "note": "Spring, tooth, hand settles."
+  },
+  {
+   "id": "TICK_34",
+   "frame": 817,
+   "end": 818,
+   "type": "tick",
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "strength": 0.78,
+   "seat": "MACHINES",
+   "note": "Spring, tooth, hand settles."
+  },
+  {
+   "id": "TICK_35",
+   "frame": 841,
+   "end": 842,
+   "type": "tick",
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "strength": 0.78,
+   "seat": "MACHINES",
+   "note": "Spring, tooth, hand settles."
+  },
+  {
+   "id": "FOOD_ARROW",
+   "frame": 843,
+   "end": 1345,
+   "type": "arrow",
+   "pos": [
+    39.45,
+    6.82,
+    7.44
+   ],
+   "strength": 0.44,
+   "seat": "SHELL",
+   "note": "Food court sign starter attempts. Follow F1 early fate hits in master/lamps.json.",
+   "bank": "F1"
+  },
+  {
+   "id": "CONTACTOR2",
+   "frame": 846,
+   "end": 847,
+   "type": "contactor",
+   "pos": [
+    41.8,
+    7.6,
+    6.4
+   ],
+   "strength": 0.67,
+   "seat": "LIGHT",
+   "note": "Food court breaker."
+  },
+  {
+   "id": "TICK_36",
+   "frame": 865,
+   "end": 866,
+   "type": "tick",
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "strength": 0.78,
+   "seat": "MACHINES",
+   "note": "Spring, tooth, hand settles."
+  },
+  {
+   "id": "F1",
+   "frame": 875,
+   "end": 1345,
+   "type": "bank",
+   "pos": [
+    44.5,
+    0.0,
+    9.1
+   ],
+   "strength": 0.53,
+   "seat": "LIGHT",
+   "note": "Circuit close, ballast strike.",
+   "bank": "F1"
+  },
+  {
+   "id": "F1_N",
+   "frame": 875,
+   "end": 1345,
+   "type": "tube",
+   "pos": [
+    44.5,
+    7.2,
+    9.25
+   ],
+   "strength": 0.35,
+   "seat": "SHELL",
+   "note": "Food court lights.",
+   "bank": "F1"
+  },
+  {
+   "id": "F1_S",
+   "frame": 877,
+   "end": 1345,
+   "type": "tube",
+   "pos": [
+    44.5,
+    -7.2,
+    9.25
+   ],
+   "strength": 0.35,
+   "seat": "SHELL",
+   "note": "Food court lights.",
+   "bank": "F1"
+  },
+  {
+   "id": "PALM",
+   "frame": 885,
+   "end": 1345,
+   "type": "neon",
+   "pos": [
+    45.6,
+    2.9,
+    6.09
+   ],
+   "strength": 0.93,
+   "seat": "TABLE",
+   "note": "Pink trunk.",
+   "bank": "F1"
+  },
+  {
+   "id": "TICK_37",
+   "frame": 889,
+   "end": 890,
+   "type": "tick",
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "strength": 0.78,
+   "seat": "MACHINES",
+   "note": "Spring, tooth, hand settles."
+  },
+  {
+   "id": "FROND_01",
+   "frame": 890,
+   "end": 1345,
+   "type": "neon",
+   "pos": [
+    45.6,
+    2.9,
+    7.9
+   ],
+   "strength": 0.57,
+   "seat": "TABLE",
+   "note": "Green frond.",
+   "bank": "F1"
+  },
+  {
+   "id": "FROND_02",
+   "frame": 894,
+   "end": 1345,
+   "type": "neon",
+   "pos": [
+    45.6,
+    2.9,
+    7.9
+   ],
+   "strength": 0.57,
+   "seat": "TABLE",
+   "note": "Green frond.",
+   "bank": "F1"
+  },
+  {
+   "id": "FROND_03",
+   "frame": 896,
+   "end": 1345,
+   "type": "neon",
+   "pos": [
+    45.6,
+    2.9,
+    7.9
+   ],
+   "strength": 0.57,
+   "seat": "TABLE",
+   "note": "Green frond.",
+   "bank": "F1"
+  },
+  {
+   "id": "DRIP_09",
+   "frame": 897,
+   "end": 898,
+   "type": "drip",
+   "pos": [
+    4.78,
+    -0.59,
+    0.003
+   ],
+   "strength": 0.23,
+   "seat": "DECAY",
+   "note": "Impact P1. Tail in room."
+  },
+  {
+   "id": "FROND_04",
+   "frame": 900,
+   "end": 1345,
+   "type": "neon",
+   "pos": [
+    45.6,
+    2.9,
+    7.9
+   ],
+   "strength": 0.57,
+   "seat": "TABLE",
+   "note": "Green frond.",
+   "bank": "F1"
+  },
+  {
+   "id": "FROND_05",
+   "frame": 905,
+   "end": 1345,
+   "type": "neon",
+   "pos": [
+    45.6,
+    2.9,
+    7.9
+   ],
+   "strength": 0.57,
+   "seat": "TABLE",
+   "note": "Green frond.",
+   "bank": "F1"
+  },
+  {
+   "id": "FROND_06",
+   "frame": 909,
+   "end": 1345,
+   "type": "neon",
+   "pos": [
+    45.6,
+    2.9,
+    7.9
+   ],
+   "strength": 0.57,
+   "seat": "TABLE",
+   "note": "Green frond.",
+   "bank": "F1"
+  },
+  {
+   "id": "TICK_38",
+   "frame": 913,
+   "end": 914,
+   "type": "tick",
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "strength": 0.78,
+   "seat": "MACHINES",
+   "note": "Spring, tooth, hand settles."
+  },
+  {
+   "id": "FROND_07",
+   "frame": 914,
+   "end": 1345,
+   "type": "neon",
+   "pos": [
+    45.6,
+    2.9,
+    7.9
+   ],
+   "strength": 0.57,
+   "seat": "TABLE",
+   "note": "Green frond.",
+   "bank": "F1"
+  },
+  {
+   "id": "FROND_08",
+   "frame": 920,
+   "end": 1345,
+   "type": "neon",
+   "pos": [
+    45.6,
+    2.9,
+    7.9
+   ],
+   "strength": 0.57,
+   "seat": "TABLE",
+   "note": "Green frond.",
+   "bank": "F1"
+  },
+  {
+   "id": "MENU_01",
+   "frame": 923,
+   "end": 1345,
+   "type": "tube",
+   "pos": [
+    45.5,
+    12.0,
+    7.46
+   ],
+   "strength": 0.54,
+   "seat": "TABLE",
+   "note": "Backlit menu.",
+   "bank": "F1"
+  },
+  {
+   "id": "MENU_02",
+   "frame": 932,
+   "end": 1357,
+   "type": "tube",
+   "pos": [
+    53.5,
+    12.0,
+    7.46
+   ],
+   "strength": 0.54,
+   "seat": "TABLE",
+   "note": "Backlit menu.",
+   "bank": "F2"
+  },
+  {
+   "id": "TICK_39",
+   "frame": 937,
+   "end": 938,
+   "type": "tick",
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "strength": 0.78,
+   "seat": "MACHINES",
+   "note": "Spring, tooth, hand settles."
+  },
+  {
+   "id": "MENU_03",
+   "frame": 946,
+   "end": 1357,
+   "type": "tube",
+   "pos": [
+    61.5,
+    12.0,
+    7.46
+   ],
+   "strength": 0.54,
+   "seat": "TABLE",
+   "note": "Backlit menu.",
+   "bank": "F3"
+  },
+  {
+   "id": "F2",
+   "frame": 951,
+   "end": 1357,
+   "type": "bank",
+   "pos": [
+    50.5,
+    0.0,
+    9.1
+   ],
+   "strength": 0.53,
+   "seat": "LIGHT",
+   "note": "Circuit close, ballast strike.",
+   "bank": "F2"
+  },
+  {
+   "id": "F2_N",
+   "frame": 951,
+   "end": 1357,
+   "type": "tube",
+   "pos": [
+    50.5,
+    7.2,
+    9.25
+   ],
+   "strength": 0.35,
+   "seat": "SHELL",
+   "note": "Food court lights.",
+   "bank": "F2"
+  },
+  {
+   "id": "F2_S",
+   "frame": 954,
+   "end": 1357,
+   "type": "tube",
+   "pos": [
+    50.5,
+    -7.2,
+    9.25
+   ],
+   "strength": 0.35,
+   "seat": "SHELL",
+   "note": "Food court lights.",
+   "bank": "F2"
+  },
+  {
+   "id": "MENU_04",
+   "frame": 960,
+   "end": 1357,
+   "type": "tube",
+   "pos": [
+    65.5,
+    6.0,
+    7.46
+   ],
+   "strength": 0.54,
+   "seat": "TABLE",
+   "note": "Backlit menu.",
+   "bank": "F3"
+  },
+  {
+   "id": "TICK_40",
+   "frame": 961,
+   "end": 962,
+   "type": "tick",
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "strength": 0.78,
+   "seat": "MACHINES",
+   "note": "Spring, tooth, hand settles."
+  },
+  {
+   "id": "FAN",
+   "frame": 970,
+   "end": 1357,
+   "type": "fan",
+   "pos": [
+    56.5,
+    4.2,
+    8.7
+   ],
+   "strength": 0.58,
+   "seat": "MACHINES",
+   "note": "Slow fan drags a web.",
+   "bank": "F3"
+  },
+  {
+   "id": "MENU_05",
+   "frame": 972,
+   "end": 1357,
+   "type": "tube",
+   "pos": [
+    65.5,
+    -6.0,
+    7.46
+   ],
+   "strength": 0.79,
+   "seat": "TABLE",
+   "note": "Buzzing menu.",
+   "bank": "F3"
+  },
+  {
+   "id": "DRIP_10",
+   "frame": 977,
+   "end": 978,
+   "type": "drip",
+   "pos": [
+    47.35,
+    -1.08,
+    4.803
+   ],
+   "strength": 0.52,
+   "seat": "DECAY",
+   "note": "Impact P7. Tail in room."
+  },
+  {
+   "id": "MENU_06",
+   "frame": 983,
+   "end": 1357,
+   "type": "tube",
+   "pos": [
+    61.5,
+    -12.0,
+    7.46
+   ],
+   "strength": 0.54,
+   "seat": "TABLE",
+   "note": "Backlit menu.",
+   "bank": "F3"
+  },
+  {
+   "id": "TICK_41",
+   "frame": 985,
+   "end": 986,
+   "type": "tick",
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "strength": 0.78,
+   "seat": "MACHINES",
+   "note": "Spring, tooth, hand settles."
+  },
+  {
+   "id": "MENU_07",
+   "frame": 993,
+   "end": 1357,
+   "type": "tube",
+   "pos": [
+    53.5,
+    -12.0,
+    7.46
+   ],
+   "strength": 0.54,
+   "seat": "TABLE",
+   "note": "Backlit menu.",
+   "bank": "F2"
+  },
+  {
+   "id": "MENU_08",
+   "frame": 1006,
+   "end": 1345,
+   "type": "tube",
+   "pos": [
+    45.5,
+    -12.0,
+    7.46
+   ],
+   "strength": 0.54,
+   "seat": "TABLE",
+   "note": "Backlit menu.",
+   "bank": "F1"
+  },
+  {
+   "id": "F3",
+   "frame": 1009,
+   "end": 1357,
+   "type": "bank",
+   "pos": [
+    57.0,
+    0.0,
+    9.1
+   ],
+   "strength": 0.53,
+   "seat": "LIGHT",
+   "note": "Circuit close, ballast strike.",
+   "bank": "F3"
+  },
+  {
+   "id": "F3_N",
+   "frame": 1009,
+   "end": 1357,
+   "type": "tube",
+   "pos": [
+    57.0,
+    7.2,
+    9.25
+   ],
+   "strength": 0.35,
+   "seat": "SHELL",
+   "note": "Food court lights.",
+   "bank": "F3"
+  },
+  {
+   "id": "TICK_42",
+   "frame": 1009,
+   "end": 1010,
+   "type": "tick",
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "strength": 0.78,
+   "seat": "MACHINES",
+   "note": "Spring, tooth, hand settles."
+  },
+  {
+   "id": "F3_S",
+   "frame": 1012,
+   "end": 1357,
+   "type": "tube",
+   "pos": [
+    57.0,
+    -7.2,
+    9.25
+   ],
+   "strength": 0.35,
+   "seat": "SHELL",
+   "note": "Food court lights.",
+   "bank": "F3"
+  },
+  {
+   "id": "TICK_43",
+   "frame": 1033,
+   "end": 1034,
+   "type": "tick",
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "strength": 0.78,
+   "seat": "MACHINES",
+   "note": "Spring, tooth, hand settles."
+  },
+  {
+   "id": "CHAIR_CREAK",
+   "frame": 1038,
+   "end": 1050,
+   "type": "creak",
+   "pos": [
+    49.193,
+    8.792,
+    5.562
+   ],
+   "strength": 0.2,
+   "seat": "TABLE",
+   "note": "Oak chair i32 settling far left."
+  },
+  {
+   "id": "TICK_44",
+   "frame": 1057,
+   "end": 1058,
+   "type": "tick",
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "strength": 0.78,
+   "seat": "MACHINES",
+   "note": "Spring, tooth, hand settles."
+  },
+  {
+   "id": "TICK_45",
+   "frame": 1081,
+   "end": 1082,
+   "type": "tick",
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "strength": 0.78,
+   "seat": "MACHINES",
+   "note": "Spring, tooth, hand settles."
+  },
+  {
+   "id": "TABLE_DRIP",
+   "frame": 1098,
+   "end": 1099,
+   "type": "drip",
+   "pos": [
+    51.031,
+    2.878,
+    5.54
+   ],
+   "strength": 0.17,
+   "seat": "TABLE",
+   "note": "Small drop striking table i20."
+  },
+  {
+   "id": "TICK_46",
+   "frame": 1105,
+   "end": 1106,
+   "type": "tick",
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "strength": 0.78,
+   "seat": "MACHINES",
+   "note": "Spring, tooth, hand settles."
+  },
+  {
+   "id": "DRIP_11",
+   "frame": 1118,
+   "end": 1119,
+   "type": "drip",
+   "pos": [
+    47.35,
+    -1.08,
+    4.803
+   ],
+   "strength": 0.23,
+   "seat": "DECAY",
+   "note": "Impact P7. Tail in room."
+  },
+  {
+   "id": "TICK_47",
+   "frame": 1129,
+   "end": 1130,
+   "type": "tick",
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "strength": 0.78,
+   "seat": "MACHINES",
+   "note": "Spring, tooth, hand settles."
+  },
+  {
+   "id": "TICK_48",
+   "frame": 1153,
+   "end": 1154,
+   "type": "tick",
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "strength": 0.78,
+   "seat": "MACHINES",
+   "note": "Spring, tooth, hand settles."
+  },
+  {
+   "id": "TICK_49",
+   "frame": 1177,
+   "end": 1178,
+   "type": "tick",
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "strength": 0.78,
+   "seat": "MACHINES",
+   "note": "Spring, tooth, hand settles."
+  },
+  {
+   "id": "TICK_50",
+   "frame": 1201,
+   "end": 1202,
+   "type": "tick",
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "strength": 0.78,
+   "seat": "MACHINES",
+   "note": "Spring, tooth, hand settles."
+  },
+  {
+   "id": "TICK_51",
+   "frame": 1225,
+   "end": 1226,
+   "type": "tick",
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "strength": 0.78,
+   "seat": "MACHINES",
+   "note": "Spring, tooth, hand settles."
+  },
+  {
+   "id": "CUP_PAPER",
+   "frame": 1233,
+   "end": 1240,
+   "type": "paper",
+   "pos": [
+    51.5,
+    -1.2,
+    5.61
+   ],
+   "strength": 0.11,
+   "seat": "TABLE",
+   "note": "Paper flexes at hot seam."
+  },
+  {
+   "id": "OFF_WEST",
+   "frame": 1249,
+   "end": 1250,
+   "type": "bank_off",
+   "pos": [
+    -15.5,
+    0.0,
+    9.1
+   ],
+   "strength": 0.53,
+   "seat": "LIGHT",
+   "note": "Circuit dropout, short glass tail.",
+   "bank": "WEST"
+  },
+  {
+   "id": "RING_01",
+   "frame": 1249,
+   "end": 1260,
+   "type": "ring",
+   "pos": [
+    51.5,
+    -1.2,
+    5.623
+   ],
+   "strength": 0.24,
+   "seat": "TABLE",
+   "note": "One fine coffee wave. WEST"
+  },
+  {
+   "id": "TICK_52",
+   "frame": 1249,
+   "end": 1250,
+   "type": "tick",
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "strength": 0.78,
+   "seat": "MACHINES",
+   "note": "Spring, tooth, hand settles."
+  },
+  {
+   "id": "OFF_COURT",
+   "frame": 1261,
+   "end": 1262,
+   "type": "bank_off",
+   "pos": [
+    -1.5,
+    0.0,
+    9.1
+   ],
+   "strength": 0.53,
+   "seat": "LIGHT",
+   "note": "Circuit dropout, short glass tail.",
+   "bank": "COURT"
+  },
+  {
+   "id": "RING_02",
+   "frame": 1261,
+   "end": 1272,
+   "type": "ring",
+   "pos": [
+    51.5,
+    -1.2,
+    5.623
+   ],
+   "strength": 0.24,
+   "seat": "TABLE",
+   "note": "One fine coffee wave. COURT"
+  },
+  {
+   "id": "OFF_B1",
+   "frame": 1273,
+   "end": 1274,
+   "type": "bank_off",
+   "pos": [
+    9.5,
+    0.0,
+    9.1
+   ],
+   "strength": 0.53,
+   "seat": "LIGHT",
+   "note": "Circuit dropout, short glass tail.",
+   "bank": "B1"
+  },
+  {
+   "id": "RING_03",
+   "frame": 1273,
+   "end": 1284,
+   "type": "ring",
+   "pos": [
+    51.5,
+    -1.2,
+    5.623
+   ],
+   "strength": 0.24,
+   "seat": "TABLE",
+   "note": "One fine coffee wave. B1"
+  },
+  {
+   "id": "TICK_53",
+   "frame": 1273,
+   "end": 1274,
+   "type": "tick",
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "strength": 0.78,
+   "seat": "MACHINES",
+   "note": "Spring, tooth, hand settles."
+  },
+  {
+   "id": "DRIP_12",
+   "frame": 1277,
+   "end": 1278,
+   "type": "drip",
+   "pos": [
+    47.35,
+    -1.08,
+    4.803
+   ],
+   "strength": 0.25,
+   "seat": "DECAY",
+   "note": "Impact P7. Tail in room."
+  },
+  {
+   "id": "OFF_B2",
+   "frame": 1285,
+   "end": 1286,
+   "type": "bank_off",
+   "pos": [
+    13.5,
+    0.0,
+    9.1
+   ],
+   "strength": 0.53,
+   "seat": "LIGHT",
+   "note": "Circuit dropout, short glass tail.",
+   "bank": "B2"
+  },
+  {
+   "id": "RING_04",
+   "frame": 1285,
+   "end": 1296,
+   "type": "ring",
+   "pos": [
+    51.5,
+    -1.2,
+    5.623
+   ],
+   "strength": 0.24,
+   "seat": "TABLE",
+   "note": "One fine coffee wave. B2"
+  },
+  {
+   "id": "OFF_B3",
+   "frame": 1297,
+   "end": 1298,
+   "type": "bank_off",
+   "pos": [
+    17.5,
+    0.0,
+    9.1
+   ],
+   "strength": 0.53,
+   "seat": "LIGHT",
+   "note": "Circuit dropout, short glass tail.",
+   "bank": "B3"
+  },
+  {
+   "id": "RING_05",
+   "frame": 1297,
+   "end": 1308,
+   "type": "ring",
+   "pos": [
+    51.5,
+    -1.2,
+    5.623
+   ],
+   "strength": 0.24,
+   "seat": "TABLE",
+   "note": "One fine coffee wave. B3"
+  },
+  {
+   "id": "TICK_54",
+   "frame": 1297,
+   "end": 1298,
+   "type": "tick",
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "strength": 0.78,
+   "seat": "MACHINES",
+   "note": "Spring, tooth, hand settles."
+  },
+  {
+   "id": "OFF_B4",
+   "frame": 1309,
+   "end": 1310,
+   "type": "bank_off",
+   "pos": [
+    21.5,
+    0.0,
+    9.1
+   ],
+   "strength": 0.53,
+   "seat": "LIGHT",
+   "note": "Circuit dropout, short glass tail.",
+   "bank": "B4"
+  },
+  {
+   "id": "RING_06",
+   "frame": 1309,
+   "end": 1320,
+   "type": "ring",
+   "pos": [
+    51.5,
+    -1.2,
+    5.623
+   ],
+   "strength": 0.24,
+   "seat": "TABLE",
+   "note": "One fine coffee wave. B4"
+  },
+  {
+   "id": "MUSIC_SAG",
+   "frame": 1321,
+   "end": 1369,
+   "type": "music",
+   "pos": [
+    11.5,
+    -4.1,
+    4.2
+   ],
+   "strength": 1.0,
+   "seat": "MIX",
+   "note": "Tape loses speed."
+  },
+  {
+   "id": "OFF_B5",
+   "frame": 1321,
+   "end": 1322,
+   "type": "bank_off",
+   "pos": [
+    25.5,
+    0.0,
+    9.1
+   ],
+   "strength": 0.53,
+   "seat": "LIGHT",
+   "note": "Circuit dropout, short glass tail.",
+   "bank": "B5"
+  },
+  {
+   "id": "RING_07",
+   "frame": 1321,
+   "end": 1332,
+   "type": "ring",
+   "pos": [
+    51.5,
+    -1.2,
+    5.623
+   ],
+   "strength": 0.24,
+   "seat": "TABLE",
+   "note": "One fine coffee wave. B5"
+  },
+  {
+   "id": "TICK_55",
+   "frame": 1321,
+   "end": 1322,
+   "type": "tick",
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "strength": 0.78,
+   "seat": "MACHINES",
+   "note": "Spring, tooth, hand settles."
+  },
+  {
+   "id": "OFF_ESC",
+   "frame": 1333,
+   "end": 1334,
+   "type": "bank_off",
+   "pos": [
+    33.5,
+    0.0,
+    9.1
+   ],
+   "strength": 0.53,
+   "seat": "LIGHT",
+   "note": "Circuit dropout, short glass tail.",
+   "bank": "ESC"
+  },
+  {
+   "id": "RING_08",
+   "frame": 1333,
+   "end": 1344,
+   "type": "ring",
+   "pos": [
+    51.5,
+    -1.2,
+    5.623
+   ],
+   "strength": 0.24,
+   "seat": "TABLE",
+   "note": "One fine coffee wave. ESC"
+  },
+  {
+   "id": "OFF_F1",
+   "frame": 1345,
+   "end": 1346,
+   "type": "bank_off",
+   "pos": [
+    44.5,
+    0.0,
+    9.1
+   ],
+   "strength": 0.53,
+   "seat": "LIGHT",
+   "note": "Circuit dropout, short glass tail.",
+   "bank": "F1"
+  },
+  {
+   "id": "RING_09",
+   "frame": 1345,
+   "end": 1356,
+   "type": "ring",
+   "pos": [
+    51.5,
+    -1.2,
+    5.623
+   ],
+   "strength": 0.24,
+   "seat": "TABLE",
+   "note": "One fine coffee wave. F1"
+  },
+  {
+   "id": "TICK_56",
+   "frame": 1345,
+   "end": 1346,
+   "type": "tick",
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "strength": 0.78,
+   "seat": "MACHINES",
+   "note": "Spring, tooth, hand settles."
+  },
+  {
+   "id": "OFF_F2",
+   "frame": 1357,
+   "end": 1358,
+   "type": "bank_off",
+   "pos": [
+    50.5,
+    0.0,
+    9.1
+   ],
+   "strength": 0.53,
+   "seat": "LIGHT",
+   "note": "Circuit dropout, short glass tail.",
+   "bank": "F2"
+  },
+  {
+   "id": "OFF_F3",
+   "frame": 1357,
+   "end": 1358,
+   "type": "bank_off",
+   "pos": [
+    57.0,
+    0.0,
+    9.1
+   ],
+   "strength": 0.2,
+   "seat": "LIGHT",
+   "note": "Circuit dropout, short glass tail.",
+   "bank": "F3"
+  },
+  {
+   "id": "RING_10",
+   "frame": 1357,
+   "end": 1368,
+   "type": "ring",
+   "pos": [
+    51.5,
+    -1.2,
+    5.623
+   ],
+   "strength": 0.24,
+   "seat": "TABLE",
+   "note": "One fine coffee wave. F2, F3"
+  },
+  {
+   "id": "MUSIC_STOP",
+   "frame": 1369,
+   "end": 1370,
+   "type": "music",
+   "pos": [
+    11.5,
+    -4.1,
+    4.2
+   ],
+   "strength": 1.0,
+   "seat": "MIX",
+   "note": "Transport stops."
+  },
+  {
+   "id": "TICK_57",
+   "frame": 1369,
+   "end": 1370,
+   "type": "tick",
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "strength": 0.78,
+   "seat": "MACHINES",
+   "note": "Final three ticks, heard from food court."
+  },
+  {
+   "id": "TICK_58",
+   "frame": 1393,
+   "end": 1394,
+   "type": "tick",
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "strength": 0.78,
+   "seat": "MACHINES",
+   "note": "Final three ticks, heard from food court."
+  },
+  {
+   "id": "TICK_59",
+   "frame": 1417,
+   "end": 1418,
+   "type": "tick",
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "strength": 0.78,
+   "seat": "MACHINES",
+   "note": "Final three ticks, heard from food court."
+  }
+ ],
+ "speakers": [
+  [
+   11.5,
+   -4.1,
+   4.2
+  ],
+  [
+   11.5,
+   4.1,
+   4.2
+  ],
+  [
+   15.5,
+   -4.1,
+   4.2
+  ],
+  [
+   15.5,
+   4.1,
+   4.2
+  ],
+  [
+   19.5,
+   -4.1,
+   4.2
+  ],
+  [
+   19.5,
+   4.1,
+   4.2
+  ],
+  [
+   23.5,
+   -4.1,
+   4.2
+  ],
+  [
+   23.5,
+   4.1,
+   4.2
+  ],
+  [
+   27.5,
+   -4.1,
+   4.2
+  ],
+  [
+   27.5,
+   4.1,
+   4.2
+  ],
+  [
+   31.5,
+   -4.1,
+   4.2
+  ],
+  [
+   31.5,
+   4.1,
+   4.2
+  ],
+  [
+   37.5,
+   -4.1,
+   4.2
+  ],
+  [
+   37.5,
+   4.1,
+   4.2
+  ],
+  [
+   3.9447,
+   5.4447,
+   4.2
+  ],
+  [
+   -6.9447,
+   5.4447,
+   4.2
+  ],
+  [
+   -6.9447,
+   -5.4447,
+   4.2
+  ],
+  [
+   3.9447,
+   -5.4447,
+   4.2
+  ],
+  [
+   41.7,
+   -8.5,
+   8.6
+  ],
+  [
+   41.7,
+   8.5,
+   8.6
+  ],
+  [
+   65.4,
+   -6,
+   8.6
+  ],
+  [
+   65.4,
+   6,
+   8.6
+  ]
+ ],
+ "blown_speaker": [
+  19.5,
+  -4.1,
+  4.2
+ ],
+ "roof_holes": [
+  [
+   1.5,
+   -2.5,
+   11.2
+  ],
+  [
+   -3.5,
+   1.5,
+   11.6
+  ],
+  [
+   47,
+   4,
+   10.5
+  ],
+  [
+   55,
+   -5,
+   11.5
+  ],
+  [
+   60,
+   6,
+   12.1
+  ]
+ ],
+ "convention": "frame inclusive, end exclusive. pos metres XYZ. strength relative, 0..1. OFF_ events and RING_ are impulses, one ring per distinct shutdown time."
+}

@@ -1,0 +1,78 @@
+"""ARMY: everybody who is not a hero. Data: publish/ARMY.blend (collections ARMY_SOL, ARMY_SPEAR, ARMY_FLAG), core/army_layout.npz (work/ARMY/layout.py), core/army_meta.json.
+Everything is instanced by geometry nodes on fixed points; sway, spear and banner motion are functions of path.tw(f) through S.clock. Same picture from any section."""
+import bpy, json, math, os
+import numpy as np
+from mathutils import Vector, Matrix
+from common import P
+RANGE = (1, 864)
+B8 = 815      # from here the world runs at real speed: everybody moves. Before that only levels 0-1 do (a moving instance costs .65 ms per frame, a still one nothing)
+TABLE = (3.4, 9., 24.)      # metres from the closest camera pass: level 0 | 1 | 2 | 3
+def eul(d, turn):
+    """euler XYZ that turns +Z onto d after a turn about Z"""
+    if turn > 50:       # cloth on a back pole: hangs to leeward (+Y)
+        z = Vector(d).normalized(); y = Vector((0, 1, 0)); y = (y - z * y.dot(z)).normalized(); return (Matrix((y.cross(z), y, z)).transposed() @ Matrix.Rotation(turn - 100, 3, 'Z')).to_euler()
+    return (Vector(d).to_track_quat('Z', 'Y').to_matrix() @ Matrix.Rotation(turn, 3, 'Z')).to_euler()
+def points(S, name, co, attrs):
+    me = bpy.data.meshes.new(name); me.vertices.add(len(co)); me.vertices.foreach_set('co', np.asarray(co, np.float32).ravel())
+    for k, v in attrs.items():
+        v = np.asarray(v); vec = v.ndim == 2; a = me.attributes.new(k, 'FLOAT_VECTOR' if vec else 'INT' if v.dtype.kind == 'i' else 'FLOAT', 'POINT'); a.data.foreach_set('vector' if vec else 'value', (v.astype(np.int32) if v.dtype.kind == 'i' else v.astype(np.float32)).ravel())
+    me.update(); o = bpy.data.objects.new(name, me); S.scene.collection.objects.link(o); return o
+def tree(S, name, coll, moving=True):
+    """Instance on points. pos = point + sway*off - (rotation*z)*b ; rotation = sway * extra(spear) * rot ; attributes off b rot scl idx ph amp frq ext"""
+    g = bpy.data.node_groups.new(name, 'GeometryNodeTree'); g.interface.new_socket("Geometry", in_out='INPUT', socket_type='NodeSocketGeometry'); g.interface.new_socket("Geometry", in_out='OUTPUT', socket_type='NodeSocketGeometry'); N, L = g.nodes, g.links
+    def n(t, **k):
+        q = N.new(t)
+        for a, v in k.items(): setattr(q, a, v)
+        return q
+    def at(nm, ty='FLOAT'): q = n('GeometryNodeInputNamedAttribute', data_type=ty); q.inputs['Name'].default_value = nm; return next(o for o in q.outputs if o.enabled and o.name == 'Attribute')
+    def m(op, a, b=None, c=None):
+        q = n('ShaderNodeMath', operation=op)
+        for i, v in enumerate((a, b, c)):
+            if v is None: continue
+            if isinstance(v, (int, float)): q.inputs[i].default_value = v
+            else: L.new(v, q.inputs[i])
+        return q.outputs[0]
+    def vm(op, a, b=None, scale=None):
+        q = n('ShaderNodeVectorMath', operation=op); L.new(a, q.inputs[0])
+        if b is not None: L.new(b, q.inputs[1])
+        if scale is not None: L.new(scale, q.inputs['Scale'])
+        return q.outputs[0]
+    if moving: ck = S.clock(g, 'tw'); t = ck.outputs[0] if hasattr(ck, 'outputs') else ck
+    else: q = n('ShaderNodeValue'); q.outputs[0].default_value = S.tw(B8 - 1); t = q.outputs[0]      # frozen exactly where the moving copy takes over
+    ph, amp, frq, ext = at('ph'), at('amp'), at('frq'), at('ext'); w = m('MULTIPLY_ADD', t, frq, ph)
+    def sway(k, a1, a2, extra=None):
+        s1 = m('SINE', m('MULTIPLY', w, k)); s2 = m('SINE', m('MULTIPLY_ADD', w, k * .73, 1.3)); s3 = m('SINE', m('MULTIPLY_ADD', w, k * 2.3, 2.1))
+        x = m('MULTIPLY', m('MULTIPLY_ADD', s3, .3, s1), m('MULTIPLY', amp if extra is None else extra, a1)); y = m('MULTIPLY', m('MULTIPLY_ADD', s3, -.3, s2), m('MULTIPLY', amp if extra is None else extra, a2))
+        c = n('ShaderNodeCombineXYZ'); L.new(x, c.inputs[0]); L.new(y, c.inputs[1]); e = n('FunctionNodeEulerToRotation'); L.new(c.outputs[0], e.inputs[0]); return e.outputs[0]
+    sw = sway(1., .010, .014); sx = sway(1.31, 1., .8, ext)
+    def rr(a, b): q = n('FunctionNodeRotateRotation'); q.rotation_space = 'GLOBAL'; L.new(a, q.inputs[0]); L.new(b, q.inputs[1]); return q.outputs[0]      # a then b
+    e = n('FunctionNodeEulerToRotation'); L.new(at('rot', 'FLOAT_VECTOR'), e.inputs[0]); ro = rr(rr(e.outputs[0], sx), sw)
+    def rv(v, r_): q = n('FunctionNodeRotateVector'); q.inputs[0].default_value = (0, 0, 1); (L.new(v, q.inputs[0]) if v is not None else 0); L.new(r_, q.inputs[1]); return q.outputs[0]
+    off = at('off', 'FLOAT_VECTOR'); move = vm('SUBTRACT', rv(off, sw), vm('SCALE', rv(None, ro), scale=at('b')))
+    sp = n('GeometryNodeSetPosition'); L.new(move, sp.inputs['Offset']); gi, go = n('NodeGroupInput'), n('NodeGroupOutput'); L.new(gi.outputs[0], sp.inputs['Geometry'])
+    ci = n('GeometryNodeCollectionInfo'); ci.inputs['Collection'].default_value = coll; ci.inputs['Separate Children'].default_value = True; ci.inputs['Reset Children'].default_value = True
+    ip = n('GeometryNodeInstanceOnPoints'); L.new(sp.outputs[0], ip.inputs['Points']); L.new(ci.outputs[0], ip.inputs['Instance']); ip.inputs['Pick Instance'].default_value = True; L.new(at('idx', 'INT'), ip.inputs['Instance Index']); L.new(ro, ip.inputs['Rotation']); L.new(at('scl'), ip.inputs['Scale']); L.new(ip.outputs[0], go.inputs[0]); return g
+def layout(): d = np.load(P("core", "army_layout.npz")); return d["men"], d["spears"], d["flags"], json.load(open(P("core", "army_meta.json")))
+def build(S):
+    men, sp, fl, meta = layout(); nl = meta["levels"]; ns = meta["spear_levels"]; gz = np.array([S.ground_z(float(x), float(y)) for x, y in men[:, :2]]); out = []
+    cs = S.asset("publish/ARMY.blend", "ARMY_SOL"); cp = S.asset("publish/ARMY.blend", "ARMY_SPEAR"); cf = S.asset("publish/ARMY.blend", "ARMY_FLAG")
+    d, _ = S.lod(np.c_[men[:, :2], gz + 1.5], .5); lv = np.minimum(np.searchsorted(TABLE, d), nl - 1); T = {}; dk = .9 * np.clip((.85 - np.abs(men[:, 1])) / .35, 0, 1) * (men[:, 0] < 25)      # hats right behind the arrow's point carry little snow: the point must read
+    def add(kind, coll_, tag, co, at, a, b, mv):
+        if len(co) == 0 or b < a or not S.needs(a, b): return
+        if (kind, mv) not in T: T[kind, mv] = tree(S, f"ARMY_{kind}_{'mv' if mv else 'st'}", coll_, mv)
+        o = points(S, f"ARMY_{kind}_{tag}_{'mv' if mv else 'st'}{a}", co, at); o.modifiers.new("inst", 'NODES').node_group = T[kind, mv]; S.show([o], a, b)
+    def split(kind, coll_, tag, co, at, near, a, b):
+        """near ones always move; the rest stands still until B8"""
+        for k, mv, a_, b_ in ((near, True, a, b), (~near, False, a, min(b, B8 - 1)), (~near, True, max(a, B8), b)): add(kind, coll_, tag, co[k], {n: v[k] for n, v in at.items()}, a_, b_, mv)
+    # B's side is behind us after B3, the melee after B5 (fixed film frames)
+    for g, k, a, b in (("B", men[:, 0] < 25.8, 1, 330), ("M", (men[:, 0] >= 25.8) & (men[:, 0] < 60), 1, 520), ("A", men[:, 0] >= 60, 1, 864)):
+        i = np.where(k)[0]; m = men[i]; n = len(i)
+        split("men", cs, g, np.c_[m[:, :2], gz[i]], dict(rot=np.c_[m[:, 0] * 0, m[:, 0] * 0, m[:, 2]], scl=m[:, 3], idx=m[:, 4].astype(int) * nl + lv[i], ph=m[:, 5], amp=m[:, 6], frq=m[:, 7], ext=np.zeros(n), off=np.zeros((n, 3)), b=np.zeros(n), rnd=m[:, 8], dk=dk[i]), lv[i] < 2, a, b)
+        q = np.where(np.isin(sp[:, 11].astype(int), i))[0]; s = sp[q]; j = s[:, 11].astype(int); n = len(q); E = np.array([eul(x[5:8], x[10]) for x in s]).reshape(-1, 3); w = np.c_[s[:, :2] + s[:, 2:4], gz[j] + s[:, 4]]
+        dd, _ = S.lod(w + s[:, 5:8] * 1., 1.6); ls = np.minimum(np.searchsorted((3.4, 14.), dd), ns - 1); rr = np.random.default_rng(5).random(len(sp))[q]
+        split("spears", cp, g, np.c_[s[:, :2], gz[j]], dict(rot=E, scl=np.ones(n), idx=s[:, 9].astype(int) * ns + ls, ph=men[j, 5], amp=men[j, 6], frq=men[j, 7], ext=.012 + .03 * rr ** 2, off=s[:, 2:5], b=s[:, 8], rnd=rr), lv[j] < 2, a, b)
+        f = fl[(fl[:, 0] < 25.8) if g == "B" else (fl[:, 0] >= 60) if g == "A" else fl[:, 0] < -999]
+        if len(f):
+            z = np.array([S.ground_z(float(x), float(y)) for x, y in f[:, :2]]); n = len(f); dd, _ = S.lod(np.c_[f[:, :2], z + 3], 2.)
+            split("flags", cf, g, np.c_[f[:, :2], z], dict(rot=np.c_[f[:, 6], f[:, 7], f[:, 2]], scl=f[:, 3], idx=f[:, 4].astype(int), ph=f[:, 5], amp=np.full(n, .6), frq=np.full(n, 2.2), ext=np.zeros(n), off=np.zeros((n, 3)), b=np.zeros(n), rnd=f[:, 5] / 6.3), dd < 9, a, b)
+    print("ARMY men per level", [int((lv == k).sum()) for k in range(4)], "spears", len(sp), "flags", len(fl), flush=True)

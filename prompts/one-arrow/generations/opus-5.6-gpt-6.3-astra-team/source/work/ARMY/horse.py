@@ -1,0 +1,53 @@
+"""A small, shaggy Japanese war horse under a rider. horse(seed, side, q) -> list of (V, F(quads, last repeated for tris), material key, colours) in final space (faces +X, left = +Y, metres), seat at x = 0."""
+import bpy, math, numpy as np
+nz = lambda v: v / np.maximum(np.linalg.norm(v, axis=-1, keepdims=True), 1e-9)
+def cat(P, n):
+    """smooth curve through the rows of P (any number of columns)"""
+    P = np.asarray(P, float); Q = np.vstack([2 * P[0] - P[1], P, 2 * P[-1] - P[-2]]); o = []
+    for i in range(len(P) - 1):
+        a, b, c, d = Q[i:i + 4]; t = np.linspace(0, 1, n, endpoint=False)[:, None]; o.append(.5 * (2 * b + (c - a) * t + (2 * a - 5 * b + 4 * c - d) * t ** 2 + (3 * b - a - 3 * c + d) * t ** 3))
+    return np.vstack(o + [P[-1:]])
+def loft(P, k=20, n=6):
+    """P rows: x y z rw(sideways) rh(up/along) -> closed quad tube"""
+    C = cat(P, n); T = nz(np.gradient(C[:, :3], axis=0)); S = np.array([0, 1., 0]); S = nz(S - T * (T @ S)[:, None]); U = np.cross(T, S); a = np.arange(k) / k * 2 * np.pi; V = C[:, None, :3] + S[:, None] * (np.cos(a)[None, :, None] * C[:, None, 3:4]) + U[:, None] * (np.sin(a)[None, :, None] * C[:, None, 4:5])
+    m = len(C); i = np.arange(m * k).reshape(m, k); j = np.roll(i, -1, 1); F = np.stack([i[:-1], j[:-1], j[1:], i[1:]], -1).reshape(-1, 4); V = V.reshape(-1, 3); c0, c1 = len(V), len(V) + 1; V = np.vstack([V, C[0, :3], C[-1, :3]]); F = np.vstack([F, np.stack([j[0], i[0], np.full(k, c0), np.full(k, c0)], -1), np.stack([i[-1], j[-1], np.full(k, c1), np.full(k, c1)], -1)]); return V, F
+def strip(C, w, th=.004):
+    """flat strap along C; w half width, normal from the cross product with neighbours"""
+    C = cat(C, 8); T = nz(np.gradient(C, axis=0)); return C, T
+def horse(seed, side, q):
+    r = np.random.default_rng(seed); u = r.uniform; coat = [(.045, .024, .014), (.020, .015, .013), (.075, .042, .022), (.17, .155, .14), (.032, .018, .012)][seed % 5]; hd = u(-.10, .10); nod = u(-.12, .12); paw = r.random() < .5; parts = []
+    parts.append(loft([(-.80, 0, 1.09, .10, .12), (-.66, 0, 1.12, .215, .235), (-.40, 0, 1.09, .245, .265), (-.05, 0, 1.03, .265, .315), (.24, 0, 1.02, .235, .325), (.46, 0, 1.05, .195, .285), (.61, 0, 1.07, .11, .17)], 28))
+    nk = np.array([(.40, 0, 1.13, .135, .26), (.58, hd * .2, 1.31 + nod * .3, .100, .185), (.74, hd * .6, 1.50 + nod * .7, .076, .135), (.86, hd, 1.66 + nod, .066, .105)]); parts.append(loft(nk, 22)); px, py, pz = .88, hd, 1.68 + nod; yw = hd * 2.2; c, s = math.cos(yw), math.sin(yw); pit = -.95 + nod * 1.2; H = lambda f, l, t: (px + c * (f * math.cos(pit) - t * math.sin(pit)) - s * l, py + s * (f * math.cos(pit) - t * math.sin(pit)) + c * l, pz + f * math.sin(pit) + t * math.cos(pit))
+    parts.append(loft([(*H(-.06, 0, .01), .058, .070), (*H(.06, 0, 0), .078, .100), (*H(.18, 0, -.01), .074, .103), (*H(.32, 0, .005), .052, .070), (*H(.44, 0, .0), .044, .052), (*H(.52, 0, -.015), .046, .050), (*H(.56, 0, -.02), .030, .034)], 20)); parts.append(loft([(*H(.10, .045, -.05), .035, .06), (*H(.20, .04, -.06), .030, .050)], 12)); parts.append(loft([(*H(.10, -.045, -.05), .035, .06), (*H(.20, -.04, -.06), .030, .050)], 12))
+    for e in (1, -1): parts.append(loft([(*H(-.05, .042 * e, .05), .022, .018), (*H(-.075, .055 * e, .11), .024, .014), (*H(-.09, .058 * e, .165), .005, .005)], 10))
+    for e in (1, -1):
+        fx = u(-.10, .12); up = paw and e > 0; K_ = (.44 + fx * .5, .125 * e, .47); front = [(.40, .11 * e, .98, .085, .15), (.42 + fx * .2, .125 * e, .80, .068, .092), (.43 + fx * .4, .128 * e, .62, .048, .060), (*K_, .046, .050), (.43 + fx * .75, .125 * e, .32, .029, .034), (.43 + fx * .95, .125 * e, .17, .037, .041), (.47 + fx, .125 * e, .09, .032, .035), (.49 + fx, .125 * e, .045, .052, .058), (.50 + fx, .125 * e, .0, .058, .066)]
+        if up: front[3:] = [(.62, .125 * e, .60, .046, .050), (.58, .125 * e, .45, .029, .034), (.53, .125 * e, .33, .037, .041), (.50, .125 * e, .26, .032, .035), (.47, .125 * e, .22, .050, .054), (.45, .125 * e, .18, .055, .060)]
+        parts.append(loft(front, 16)); hx = u(-.12, .10)
+        parts.append(loft([(-.55, .10 * e, 1.08, .115, .22), (-.47, .135 * e, .90, .105, .17), (-.46 + hx * .3, .14 * e, .74, .072, .115), (-.58 + hx * .6, .135 * e, .60, .045, .062), (-.67 + hx * .8, .13 * e, .50, .042, .055), (-.655 + hx * .9, .13 * e, .32, .031, .038), (-.64 + hx, .13 * e, .16, .038, .044), (-.60 + hx, .13 * e, .085, .033, .037), (-.575 + hx, .13 * e, .045, .052, .060), (-.565 + hx, .13 * e, .0, .058, .068)], 16))
+    n = 0; V, F = [], []
+    for v, f in parts: V.append(v); F.append(f + n); n += len(v)
+    V, F = np.vstack(V), np.vstack(F); me = bpy.data.meshes.new("h"); me.from_pydata(V.tolist(), [], [list(dict.fromkeys(f)) for f in F.tolist()]); o = bpy.data.objects.new("h", me); bpy.context.scene.collection.objects.link(o); m = o.modifiers.new("v", 'REMESH'); m.mode = 'VOXEL'; m.voxel_size = .013 if q == 0 else .034; m.use_smooth_shade = True; m = o.modifiers.new("s", 'SMOOTH'); m.factor = .5; m.iterations = 7 if q == 0 else 2; e = o.evaluated_get(bpy.context.evaluated_depsgraph_get()).data
+    V = np.zeros(len(e.vertices) * 3); e.vertices.foreach_get('co', V); V = V.reshape(-1, 3); F = np.array([(list(p.vertices) + [p.vertices[-1]])[:4] for p in e.polygons]); bpy.data.objects.remove(o); z = V[:, 2]; ck = np.array(coat); dark = np.array([.016, .013, .012]); t = np.clip((z - .42) / .35, 0, 1)[:, None]; t = np.maximum(t, 0); mu = np.clip((V[:, 0] - (H(.40, 0, 0)[0])) / .06, 0, 1)[:, None] * (z > 1.0)[:, None]; bl = 1.35 - .5 * np.clip((1.0 - z) / .4, 0, 1)[:, None] * 0 + .18 * np.sin(V[:, :1] * 9 + V[:, 1:2] * 7); C = (ck * t + dark * (1 - t)) * bl; C = C * (1 - mu * .75); out = [(V, F, 'leather', C)]
+    # hair: mane falls to one side, tail blown to leeward (+Y); strands are thin three-sided tapes
+    def hair(R, D, L, w, g, seg, col):
+        N = len(R); t = np.linspace(0, 1, seg + 1)[None, :, None]; P = R[:, None] + D[:, None] * L[:, None, None] * t + np.array(g)[None, None] * (L[:, None, None] * t ** 2); P += (np.sin(t * 7 + r.random((N, 1, 1)) * 6.28) * .012 * t); sd = nz(np.cross(D, r.normal(size=(N, 3))))[:, None] * w * (1 - .8 * t); X = np.stack([P - sd, P + sd], 2).reshape(-1, 3); i = np.arange(N * (seg + 1) * 2).reshape(N, seg + 1, 2); f = np.stack([i[:, :-1, 0], i[:, :-1, 1], i[:, 1:, 1], i[:, 1:, 0]], -1).reshape(-1, 4); out.append((X, f, 'cloth', np.repeat(np.array(col)[None] * r.uniform(.6, 1.5, (N, 1)), (seg + 1) * 2, 0)))
+    k = 1 if q == 0 else 0; N = (520, 90)[1 - k]; t = r.random(N); A = cat(nk[:, :3], 8); ii = t * (len(A) - 1); R0 = np.stack([np.interp(ii, np.arange(len(A)), A[:, j]) for j in range(3)], 1); rh = np.interp(t, [0, 1], [.22, .10]); R0 += np.c_[-rh * .72, r.normal(0, .014, N), rh * .66]; dk = np.array([.018, .013, .011]) if seed % 5 != 3 else np.array([.10, .09, .08])
+    hair(R0, nz(np.c_[r.normal(-.35, .2, N), .75 + r.normal(0, .2, N), r.normal(.5, .25, N)]), r.uniform(.14, .27, N), .0035 if k else .010, (0, .15, -1.15), 6 if k else 3, dk)
+    N = (420, 70)[1 - k]; hair(np.c_[r.normal(-.80, .012, N), r.normal(0, .022, N), 1.16 + r.normal(0, .02, N)], nz(np.c_[r.normal(-.55, .12, N), r.normal(.12, .10, N), r.normal(-.35, .15, N)]), r.uniform(.65, 1.0, N), .0045 if k else .013, (.18, .16, -.62), 9 if k else 4, dk)
+    # tack: saddle cloth, leather mud flaps, wooden saddle, tasselled breast and crupper straps, bridle, reins
+    hc = np.array([.20, .035, .028] if side == "B" else [.030, .042, .10]) * u(.6, 1.1); 
+    def surf(xs, a0, a1, off, mt, col, lo=None, na=26, wob=.0):
+        nx = 12 if k else 5; na = na if k else 9; X = np.linspace(xs[0], xs[1], nx); a = np.linspace(a0, a1, na); G = np.zeros((nx, na, 3)); S_ = cat([(-.66, 1.12, .215, .235), (-.40, 1.09, .245, .265), (-.05, 1.03, .265, .315), (.24, 1.02, .235, .325), (.46, 1.05, .195, .285)], 8)
+        for i, x in enumerate(X):
+            zc, rw, rh = (np.interp(x, S_[:, 0], S_[:, j]) for j in (1, 2, 3)); y = np.sin(a) * (rw + off); z_ = np.cos(a) * (rh + off); below = np.abs(a) > 1.45; y = np.where(below, np.sign(a) * (rw + off + .02 + wob * np.sin(x * 21 + a * 3)), y); z_ = np.where(below, math.cos(1.45) * (rh + off) - (np.abs(a) - 1.45) * .42, z_); G[i] = np.c_[np.full(na, x) + wob * np.sin(a * 5), y, zc + z_]
+        i = np.arange(nx * na).reshape(nx, na); f = np.stack([i[:-1, :-1], i[1:, :-1], i[1:, 1:], i[:-1, 1:]], -1).reshape(-1, 4); T_ = G.reshape(-1, 3); m_ = T_.mean(0); inner = T_ + nz(m_ - T_) * .008; out.append((np.vstack([T_, inner]), np.vstack([f, f[:, ::-1] + len(T_)]), mt, np.array(col)))
+    surf((-.40, .30), -1.75, 1.75, .020, 'cloth', hc, wob=.008); surf((-.27, .20), -2.35, 2.35, .034, 'leather', (.035, .022, .014), wob=.006); surf((-.20, .20), -.75, .75, .060, 'lacq', (.05, .013, .009) if side == "B" else (.018, .018, .022))
+    for x, zt, w_ in ((.225, 1.475, .13), (-.225, 1.47, .15)): parts2 = loft([(x, -w_, zt - .10, .022, .016), (x * 1.06, -w_ * .55, zt + .02, .026, .020), (x * 1.08, 0, zt + .055, .028, .024), (x * 1.06, w_ * .55, zt + .02, .026, .020), (x, w_, zt - .10, .022, .016)], 10 if k else 5, 5 if k else 2); out.append((*parts2, 'lacq', np.array([.05, .013, .009] if side == "B" else [.018, .018, .022])))
+    tube = lambda P, w, mt, col: out.append((*loft([(*p, w, w * .5) for p in P], 8 if k else 3, 6 if k else 2), mt, np.array(col)))
+    br = [(.10, .285, 1.10), (.34, .262, 1.04), (.54, .17, .98), (.645, 0, .95), (.54, -.17, .98), (.34, -.262, 1.04), (.10, -.285, 1.10)]; cr = [(-.12, .285, 1.16), (-.42, .275, 1.06), (-.70, .20, 1.01), (-.835, 0, .98), (-.70, -.20, 1.01), (-.42, -.275, 1.06), (-.12, -.285, 1.16)]; tas = hc * 1.6
+    for P in (br, cr):
+        tube(P, .014, 'cloth', tas); D = cat(P, 5); N = len(D) * (26 if k else 4); R0 = D[r.integers(0, len(D), N)] + r.normal(0, .008, (N, 3)); hair(R0, nz(np.c_[r.normal(0, .06, N), r.normal(0, .06, N), -np.ones(N)]), r.uniform(.08, .14, N), .0028 if k else .012, (0, .1, -.1), 3 if k else 1, tas)
+    tube([H(.40, .055, .01), H(.41, 0, .062), H(.40, -.055, .01), H(.42, 0, -.055), H(.40, .055, .01)], .009, 'cloth', tas)
+    for e in (1, -1): tube([H(.42, .052 * e, .0), H(.20, .082 * e, .02), H(-.02, .072 * e, .03), H(-.05, 0, .075)], .008, 'cloth', tas); tube([H(.45, .050 * e, -.01), (.80, .13 * e, 1.30), (.52, .13 * e, 1.38), (.30, .06 * e, 1.62)], .006, 'cloth', tas); st = -.02; tube([(.05, .29 * e, 1.24), (.06, .335 * e, .95), (.07, .345 * e, .72)], .010, 'leather', (.03, .02, .014)); tube([(-.02, .355 * e, .655), (.09, .355 * e, .635), (.22, .355 * e, .66), (.24, .355 * e, .73)], .040, 'iron', (.04, .035, .032))
+    return out

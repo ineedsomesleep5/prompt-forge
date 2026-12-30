@@ -1,0 +1,4 @@
+import re
+p = "work/WORLD/build_fort.py"; s = open(p, encoding="utf-8").read()
+i = s.index('    elif kind == "gate":'); j = s.index('    elif kind == "house":'); g = s[i:j]; g = g.replace("x, Y = -d / 2, w / 2", "xf, Y = -d / 2, w / 2").replace("(x - .05, -Y", "(xf - .05, -Y").replace("(x - .05, Y", "(xf - .05, Y").replace("(x, e * Y)", "(xf, e * Y)").replace("(x, -Y * .52)", "(xf, -Y * .52)").replace("(x, e * Y * .52)", "(xf, e * Y * .52)").replace("(x, -Y)", "(xf, -Y)").replace("(x + sa * q", "(xf + sa * q"); assert not re.search(r"[(\s]x[ ,)]", g.split("\n", 1)[1].replace("for x", "")), re.findall(r".{20}[(\s]x[ ,)].{10}", g); s = s[:i] + g + s[j:]
+a = "    b.obj(nm, x, y, rot)"; assert s.count(a) == 1; s = s.replace(a, "    assert (x, y) == tuple(fort.FORT[i][2:4]), nm; b.obj(nm, x, y, rot)"); open(p, "w", encoding="utf-8").write(s)

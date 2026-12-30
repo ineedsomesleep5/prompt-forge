@@ -1,0 +1,69 @@
+{
+  "music": {
+    "file": "afterimage.mp3",
+    "format": "mp3_48000_192",
+    "request": "composition.json"
+  },
+  "clips": [
+    {
+      "file": "brian.mp3",
+      "format": "mp3_44100_192",
+      "voice": "Brian",
+      "used": true,
+      "request": {
+        "text": "[quiet, low, very slowly, holding back fear] We sent a distress signal.\n\n[long pause] [hushed, shaken] Something answered.\n\n[long pause] [softly, terrified] And then… [pause] it looked at us.",
+        "model_id": "eleven_v4",
+        "language_code": "en",
+        "voice_settings": {
+          "stability": 0.5,
+          "similarity_boost": 0.8,
+          "speed": 0.89
+        }
+      }
+    },
+    {
+      "file": "brian-close.mp3",
+      "format": "mp3_44100_192",
+      "voice": "Brian",
+      "used": true,
+      "request": {
+        "text": "[low, soft-spoken, measured] We sent [short pause] a distress signal.\n[long pause] [voice trembling slightly] Something answered.\n[long pause] [quietly, in disbelief] And then… [hesitates] it looked at us.",
+        "model_id": "eleven_v4",
+        "language_code": "en",
+        "voice_settings": {
+          "stability": 0.5,
+          "similarity_boost": 0.8,
+          "speed": 0.89
+        }
+      }
+    },
+    {
+      "file": "george.mp3",
+      "format": "mp3_44100_192",
+      "voice": "George",
+      "used": false,
+      "request": {
+        "text": "[very quietly, low and measured] We sent a distress signal. [long pause]\n[shaken, barely above a whisper] Something answered. [long pause]\n[holding back fear] And then… it looked at us.",
+        "model_id": "eleven_v4",
+        "language_code": "en",
+        "voice_settings": {
+          "stability": 0.5,
+          "similarity_boost": 0.8,
+          "speed": 0.89
+        }
+      }
+    },
+    {
+      "file": "caisson.mp3",
+      "format": "mp3_44100_192",
+      "used": true,
+      "request": {
+        "text": "One gigantic steel lock gate slamming home in an immense empty underground reservoir. Immediate single sharp steel impact backed by a deep physical pressure thump. Huge dark reverberation with an eerie high metallic ring and faint rattling glass falling away in the distance. Isolated cinematic field recording, only the one hit and its natural decay.",
+        "model_id": "eleven_text_to_sound_v3",
+        "loop": false,
+        "duration_seconds": 4.5,
+        "prompt_influence": 0.54
+      }
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+﻿Edit,In at 30 fps,Out exclusive,First film frame,Last film frame,Length,Take,Blender file,Local start,Local end,Step,Scene fps
+1,00:00:00:00,00:00:03:06,1,96,96,crossing,../takes/01 - Crossing.blend,1,96,1,30
+2,00:00:03:06,00:00:06:24,97,204,108,causeway,../takes/02 - Causeway.blend,1,108,1,30
+3,00:00:06:24,00:00:10:12,205,312,108,commute,../takes/03 - Commute.blend,22,129,1,30
+4,00:00:10:12,00:00:12:24,313,384,72,ignition,../takes/04 - Ignition.blend,32,103,1,30
+5,00:00:12:24,00:00:16:24,385,504,120,pursuit,../takes/05 - Pursuit.blend,23,142,1,30
+6,00:00:16:24,00:00:19:06,505,576,72,witness,../takes/06 - Witness.blend,3,145,2,60
+7,00:00:19:06,00:00:21:25,577,655,79,listening,../takes/07 - Listening.blend,145,223,1,30
+8,00:00:21:25,00:00:23:18,656,708,53,bearing • first motion,../takes/09 - Bearing.blend,154,206,1,30
+9,00:00:23:18,00:00:27:00,709,810,102,bore,../takes/08 - Bore.blend,155,256,1,30
+10,00:00:27:00,00:00:28:23,811,863,53,listening • crossing,../takes/07 - Listening.blend,224,276,1,30
+11,00:00:28:23,00:00:31:15,864,945,82,escape,../takes/16 - Escape.blend,207,288,1,30
+12,00:00:31:15,00:00:34:12,946,1032,87,rooftops,../takes/10 - Rooftops.blend,184,356,2,60
+13,00:00:34:12,00:00:37:18,1033,1128,96,threshold,../takes/11 - Threshold.blend,490,585,1,30
+14,00:00:37:18,00:00:40:00,1129,1200,72,turn,../takes/12 - Turn.blend,200,342,2,60
+15,00:00:40:00,00:00:42:00,1201,1260,60,grip,../takes/13 - Grip.blend,639,698,1,30
+16,00:00:42:00,00:00:43:06,1261,1296,36,flash,../takes/14 - Flash.blend,66,101,1,30
+17,00:00:43:06,00:00:45:00,1297,1350,54,plunge,../takes/15 - Plunge.blend,847,900,1,30
+18,00:00:45:00,00:01:00:00,1351,1800,450,flight,../takes/17 - Flight.blend,1,899,2,60

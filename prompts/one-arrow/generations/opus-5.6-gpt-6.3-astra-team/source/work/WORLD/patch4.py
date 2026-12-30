@@ -1,0 +1,11 @@
+p="work/WORLD/ground_sim.py"; s=open(p,encoding="utf-8").read()
+# trampled snow is squashed and rounded: no thin spikes between the prints
+s=s.replace("Hs = f(H, .009); G = f(G, .006); M = f(M, .012); act = np.clip(C, 0, 1)","""act = np.clip(C, 0, 1); wa = np.clip(act * 1.6, 0, 1); Hs = H + wa * (np.minimum(H, f(H, .055) + .010) - H); Hs = Hs + wa * (np.maximum(Hs, f(Hs, .07) - .030) - Hs); Hs = f(Hs, .009) * (1 - wa) + f(Hs, .017) * wa; G = f(G, .009); G = np.clip(G, f(G, .06) - .028, f(G, .06) + .013); M = f(M, .016)""")
+s=s.replace("Hs = Hs + act * .0065 * c1","Hs = Hs + act * .0050 * c1")
+s=s.replace("pud = (M > .45) & (wet > .62) & (Hs < .03)","pud = (M > .40) & (wet > .50) & (Hs < .035)").replace("(lvl - .028 - S) / .012","(lvl - .021 - S) / .010").replace("np.maximum(S, lvl - .028)","np.maximum(S, lvl - .021)")
+open(p,"w",encoding="utf-8").write(s)
+p="core/world.py"; s=open(p,encoding="utf-8").read()
+s=s.replace("(.52, .49, .45), (.36, .33, .29)","(.47, .45, .42), (.31, .285, .255)").replace(".10, .55)), clean, dirty)",".25, .85)), clean, dirty)")
+s=s.replace("(.30, .265, .225), (.17, .145, .12)","(.30, .27, .235), (.19, .165, .14)")
+s=s.replace("slush = n.map(k, .10, .42)","slush = n.map(k, .06, .44)").replace("soil = n.map(k, .34, .62)","soil = n.map(k, .36, .82)")
+open(p,"w",encoding="utf-8").write(s)

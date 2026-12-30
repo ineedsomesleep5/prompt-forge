@@ -1,0 +1,25 @@
+p="work/WORLD/ground_sim.py"; s=open(p,encoding="utf-8").read()
+# bigger patches, untouched snow up to A, pads for A and B
+s=s.replace("r = np.abs(y); n = fbm(x / 5.5, y / 5.5, 40, 4)\n","r = np.abs(y); n = fbm(x / 4.2, y / 3.4, 40, 4) * 1.5\n")
+s=s.replace(".30 * ss(70, 76, x) * (1 - ss(79, 84, x)) + .75 * ss(80, 88, x)",".62 * ss(78.2, 80.2, x) * (1 - ss(83, 86, x)) + .75 * ss(82, 88, x)")
+s=s.replace("(1 - ss(69, 76, x + 2.5 * n))","(1 - ss(77.6, 79.8, x + .8 * n))")
+s=s.replace("lone(74, 1.6, 79.2, .35, .5, seed=12), lone(74.6, -2.5, 79.6, -.9, .55, seed=14)","lone(86, 1.9, 80.3, .25, .5, seed=12), lone(87, -2.2, 80.4, -.4, .55, seed=14)")
+s=s.replace("Z = B + S + .10 * 0; print","""Z = B + S
+    for px, py, hx, hy, z0, rad in ((80.1, 0, .7, .6, .055, 1.6), (-.1, 0, .55, .35, .010, 1.5)):          # level pads: A's low knoll, B's stand
+        d = np.hypot(np.maximum(np.abs(XX - px) - hx, 0), np.maximum(np.abs(Y[None] - py) - hy, 0)); w = (1 - ss(.0, rad, d)).astype(np.float32); Z = Z + w * (z0 - f(Z, .22))
+    print""",1)
+s=s.replace('''sys.argv[1] == "wide": Zw''','''sys.argv[1] == "wide": Zw''')
+open(p,"w",encoding="utf-8").write(s)
+p="work/WORLD/build_ground.py"; s=open(p,encoding="utf-8").read()
+s=s.replace('[(-34, 116, -61.8, 61.8)])\npublish','[(-31, 113, -59, 59)])\npublish').replace("Z = ground.terrain(XX, YY) + .03;","Z = ground.terrain(XX, YY) + .035 - .16 * ((XX > -34.5) & (XX < 116.1) & (np.abs(YY) < 61.9));")
+open(p,"w",encoding="utf-8").write(s)
+p="core/world.py"; s=open(p,encoding="utf-8").read()
+s=s.replace("(.34, .30, .27), (.58, .52, .46)","(.62, .56, .50), (1.05, .96, .86)")
+s=s.replace("    rough = n.fmix(slush,","""    # it is snowing: a thin fresh veil on whatever is not wet
+    veil = n.math('MULTIPLY', n.map(n.math('ADD', n.math('MULTIPLY', n3, .6), n.math('MULTIPLY', n.noise(pos, 170., 2), .5)), .50, .66), n.map(n1, .28, .72, .75, .12)); veil = n.math('MULTIPLY', veil, n.math('SUBTRACT', 1., wat)); col = n.mix(veil, col, (.60, .62, .64))
+    rough = n.fmix(slush,""",1)
+s=s.replace("""else far)
+""","""else far)
+    if S.needs(97, 864): append_collection("publish/WORLD_FORT.blend", "WORLD_FORT")
+""",1)
+open(p,"w",encoding="utf-8").write(s)

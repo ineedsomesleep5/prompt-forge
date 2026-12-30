@@ -8,6 +8,7 @@ Fixed prompts for coding agents, and what different models built from them. Ever
 
 | Prompt | What it builds | Generations |
 |---|---|---|
+| [The City That Blinks](prompts/the-city-that-blinks/) | A rescue craft sends a distress signal and a city of 20,000 towers answers. A 60-second Blender trailer with 64 agent briefs | 1 |
 | [New York](prompts/new-york/) | A voxel diorama of New York City on a floating island at blue hour: one three.js HTML file and a 12-second looping video | 2 |
 | [Creates Everything](prompts/creates-everything/) | A 40–50 second one-shot film, all in code with synthesized sound, in which the model types code and the world transforms | 1 |
 | [Ultra-Realistic Blockworld](prompts/ultra-realistic-blockworld/) | A playable, photoreal first-person voxel sandbox game in one three.js HTML file, and a 30-second 1080p60 cinematic | 1 |
@@ -128,6 +129,8 @@ Fixed prompts for coding agents, and what different models built from them. Ever
 | [The Museum Breaks Open](prompts/museum-breaks-open/) | A 60-second Blender loop through five paintings. Hokusai’s wave floods a gallery, Van Gogh’s village lifts into orbit and a single drop pulls the whole museum back into its frame. Includes seven Blender scenes and sound. | 1 |
 | [Tiny War (Agent Team)](prompts/tiny-war/) | An 80-second 1080×1350 24 fps Blender film that loops: two finger-sized stickmen fight an epic war across a photoreal living room, rebuilt in 3D from one photo, and every time the camera pulls back it's tiny and pathetic; built in 8 h 44 min on one RTX 5090, plus two rounds of changes, by a team of ten agents (eight Opus 5.6, two GPT-6.3 Astra for sound), with the follow-up prompts for every change | 1 |
 | [House Cat (Agent Team)](prompts/house-cat/) | A 58-second 1080×1350 (4:5) 60 fps photorealistic Blender film in one unbroken take, seen through the eyes of a house cat who goes outside: wet grass, a butterfly, a blackbird, a dog behind a gate, a golden evening view and a race home through the rain; built in 8 h 57 min by a director and seven agents (four Opus 5.6, three GPT-6.3 Astra), with real sound recordings and refined prompts for every agent | 1 |
+| [One Arrow (Agent Team)](prompts/one-arrow/) | A 36-second 1920×1080 24 fps Blender film in one unbroken take: you ride a single arrow in slow motion through a samurai battle in the snow, between two crossing swords, through a burning banner and into another arrow, until a hand stops it a hair from an eye; built in 9 h 31 min with rendering by an orchestrator and 11 agents (10 Opus 5.6, one GPT-6.3 Astra for sound), with all eleven Blender scenes as a download | 1 |
+| [Closing Time (Agent Team)](prompts/closing-time/) | A 60-second 1920×1080 24 fps Blender film in one unbroken take through a mall that has been dead for thirty years. The lights, televisions and escalators come back to life. Upstairs a cup of coffee is still steaming. Built in 6 h 10 min on one RTX 4070 Ti by an orchestrator and ten agents (five Opus 5.6, five GPT-6.3 Astra), with the refined prompts and all eight Blender scenes | 1 |
 
 ## Layout
 

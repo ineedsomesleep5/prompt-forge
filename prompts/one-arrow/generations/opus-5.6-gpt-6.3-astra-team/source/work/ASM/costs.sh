@@ -1,0 +1,1 @@
+for x in "R01 60" "R11 825" "R07 600" "R03 240"; do set -- $x; venv/Scripts/python.exe tools/q.py gpu --prio --timeout 600 -- --python work/ASM/t_cost.py -- $1 $2 96,128 > tmp/asm_cost_$1.log 2>&1; done

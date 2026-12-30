@@ -1,0 +1,5406 @@
+{
+ "sr": 48000,
+ "source_version": 1.16,
+ "events": [
+  {
+   "id": "EXIT_01",
+   "file": "dry/ballast_bed_00.wav",
+   "frame": 1,
+   "pos": [
+    41.35,
+    5.6,
+    7.6
+   ],
+   "gain_db": -38.0,
+   "notes": "ballast | continuous until power loss",
+   "loop": true,
+   "end_frame": 1441,
+   "role": "bed"
+  },
+  {
+   "id": "EXIT_02",
+   "file": "dry/ballast_bed_01.wav",
+   "frame": 1,
+   "pos": [
+    -10.4,
+    -3.0,
+    3.6
+   ],
+   "gain_db": -38.0,
+   "notes": "ballast | continuous until power loss",
+   "loop": true,
+   "end_frame": 1441,
+   "role": "bed"
+  },
+  {
+   "id": "PENDANT",
+   "file": "dry/pendant_bed_00.wav",
+   "frame": 1,
+   "pos": [
+    51.28,
+    -1.2,
+    6.75
+   ],
+   "gain_db": -29.0,
+   "notes": "pendant | continuous until power loss",
+   "loop": true,
+   "end_frame": 1441,
+   "role": "bed"
+  },
+  {
+   "id": "PENDANT",
+   "file": "dry/filament_bed_00.wav",
+   "frame": 1,
+   "pos": [
+    51.28,
+    -1.2,
+    6.75
+   ],
+   "gain_db": -29.0,
+   "notes": "Close filament sizzle, independently controllable.",
+   "loop": true,
+   "end_frame": 1441,
+   "role": "bed"
+  },
+  {
+   "id": "STEAM",
+   "file": "dry/steam_bed_00.wav",
+   "frame": 1,
+   "pos": [
+    51.5,
+    -1.2,
+    5.66
+   ],
+   "gain_db": -31.0,
+   "notes": "steam | continuous until power loss",
+   "loop": true,
+   "end_frame": 1441,
+   "role": "bed"
+  },
+  {
+   "id": "DRIP_01",
+   "file": "dry/drip_00.wav",
+   "frame": 13,
+   "pos": [
+    4.78,
+    -0.59,
+    0.003
+   ],
+   "gain_db": -4.04,
+   "notes": "Impact P1. Tail in room.",
+   "loop": false,
+   "end_frame": null,
+   "role": "drip"
+  },
+  {
+   "id": "CLOCK_SHIVER",
+   "file": "dry/clock_flex.wav",
+   "frame": 35,
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "gain_db": -16.5,
+   "notes": "Backlash in the train.",
+   "loop": false,
+   "end_frame": null,
+   "role": "shiver"
+  },
+  {
+   "id": "CONTACTOR",
+   "file": "dry/contactor_00.wav",
+   "frame": 35,
+   "pos": [
+    39.8,
+    5.5,
+    2.4
+   ],
+   "gain_db": 9.0,
+   "notes": "Main breaker. Cabinet body, long echo.",
+   "loop": false,
+   "end_frame": null,
+   "role": "contactor"
+  },
+  {
+   "id": "DUST_SLIDE",
+   "file": "dry/mica_dust.wav",
+   "frame": 37,
+   "pos": [
+    -0.442,
+    0.1,
+    3.68
+   ],
+   "gain_db": -26.0,
+   "notes": "Dust trickles down the second hand.",
+   "loop": false,
+   "end_frame": null,
+   "role": "dust"
+  },
+  {
+   "id": "TICK_02",
+   "file": "dry/clock_00.wav",
+   "frame": 49,
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "gain_db": 0.0,
+   "notes": "Stamped hand, ratchet and pawl at +2 frames. Spring, tooth, hand settles.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tick"
+  },
+  {
+   "id": "THREAD_SNAP",
+   "file": "dry/silk_release.wav",
+   "frame": 73,
+   "pos": [
+    -0.444,
+    0.151,
+    3.7
+   ],
+   "gain_db": -22.0,
+   "notes": "Spider silk under the glass.",
+   "loop": false,
+   "end_frame": null,
+   "role": "snap"
+  },
+  {
+   "id": "TICK_03",
+   "file": "dry/clock_01.wav",
+   "frame": 73,
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "gain_db": -0.3,
+   "notes": "Stamped hand, ratchet and pawl at +2 frames. Spring, tooth, hand settles.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tick"
+  },
+  {
+   "id": "CLOCK",
+   "file": "dry/relay_00.wav",
+   "frame": 97,
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "gain_db": -16.0,
+   "notes": "Internal dial lamps.",
+   "loop": false,
+   "end_frame": null,
+   "role": "bulb"
+  },
+  {
+   "id": "ESC",
+   "file": "dry/bank_on_00.wav",
+   "frame": 97,
+   "pos": [
+    33.5,
+    0.0,
+    9.1
+   ],
+   "gain_db": 12.0,
+   "notes": "Breaker body, primary relay, conduit and fluorescent bus.",
+   "loop": false,
+   "end_frame": null,
+   "role": "bank"
+  },
+  {
+   "id": "ESC_BAR",
+   "file": "dry/lamp_esc_bar.wav",
+   "frame": 97,
+   "pos": [
+    33.5,
+    0.0,
+    9.1
+   ],
+   "gain_db": -11.12,
+   "notes": "Warm-up impulses. Centre bar.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tube"
+  },
+  {
+   "id": "ESC_BAR",
+   "file": "dry/ballast_bed_00.wav",
+   "frame": 97,
+   "pos": [
+    33.5,
+    0.0,
+    9.1
+   ],
+   "gain_db": -20.12,
+   "notes": "ballast | continuous until power loss",
+   "loop": true,
+   "end_frame": 1333,
+   "role": "bed"
+  },
+  {
+   "id": "ESC_S",
+   "file": "dry/lamp_esc_s.wav",
+   "frame": 97,
+   "pos": [
+    33.5,
+    -4.8,
+    4.15
+   ],
+   "gain_db": -10.39,
+   "notes": "Warm-up impulses. South soffit.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tube"
+  },
+  {
+   "id": "ESC_S",
+   "file": "dry/ballast_bed_01.wav",
+   "frame": 97,
+   "pos": [
+    33.5,
+    -4.8,
+    4.15
+   ],
+   "gain_db": -27.39,
+   "notes": "ballast | continuous until power loss",
+   "loop": true,
+   "end_frame": 1333,
+   "role": "bed"
+  },
+  {
+   "id": "TICK_04",
+   "file": "dry/clock_02.wav",
+   "frame": 97,
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "gain_db": -1.0,
+   "notes": "Stamped hand, ratchet and pawl at +2 frames. Spring, tooth, hand settles.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tick"
+  },
+  {
+   "id": "ESC_N",
+   "file": "dry/lamp_esc_n.wav",
+   "frame": 99,
+   "pos": [
+    33.5,
+    4.8,
+    4.15
+   ],
+   "gain_db": -11.11,
+   "notes": "Warm-up impulses. North soffit.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tube"
+  },
+  {
+   "id": "ESC_N",
+   "file": "dry/ballast_bed_02.wav",
+   "frame": 99,
+   "pos": [
+    33.5,
+    4.8,
+    4.15
+   ],
+   "gain_db": -28.11,
+   "notes": "ballast | continuous until power loss",
+   "loop": true,
+   "end_frame": 1333,
+   "role": "bed"
+  },
+  {
+   "id": "B5",
+   "file": "dry/bank_on_01.wav",
+   "frame": 109,
+   "pos": [
+    25.5,
+    0.0,
+    9.1
+   ],
+   "gain_db": 8.0,
+   "notes": "Breaker body, primary relay, conduit and fluorescent bus.",
+   "loop": false,
+   "end_frame": null,
+   "role": "bank"
+  },
+  {
+   "id": "B5_BAR",
+   "file": "dry/lamp_b5_bar.wav",
+   "frame": 109,
+   "pos": [
+    25.5,
+    0.0,
+    9.1
+   ],
+   "gain_db": -10.85,
+   "notes": "Warm-up impulses. Centre bar.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tube"
+  },
+  {
+   "id": "B5_BAR",
+   "file": "dry/ballast_bed_03.wav",
+   "frame": 109,
+   "pos": [
+    25.5,
+    0.0,
+    9.1
+   ],
+   "gain_db": -19.85,
+   "notes": "ballast | continuous until power loss",
+   "loop": true,
+   "end_frame": 1321,
+   "role": "bed"
+  },
+  {
+   "id": "B5_S",
+   "file": "dry/lamp_b5_s.wav",
+   "frame": 111,
+   "pos": [
+    25.5,
+    -4.8,
+    4.15
+   ],
+   "gain_db": -11.55,
+   "notes": "Warm-up impulses. South soffit.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tube"
+  },
+  {
+   "id": "B5_S",
+   "file": "dry/ballast_bed_04.wav",
+   "frame": 111,
+   "pos": [
+    25.5,
+    -4.8,
+    4.15
+   ],
+   "gain_db": -28.55,
+   "notes": "ballast | continuous until power loss",
+   "loop": true,
+   "end_frame": 1321,
+   "role": "bed"
+  },
+  {
+   "id": "B5_N",
+   "file": "dry/lamp_b5_n.wav",
+   "frame": 113,
+   "pos": [
+    25.5,
+    4.8,
+    4.15
+   ],
+   "gain_db": -11.26,
+   "notes": "Warm-up impulses. North soffit.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tube"
+  },
+  {
+   "id": "B5_N",
+   "file": "dry/ballast_bed_05.wav",
+   "frame": 113,
+   "pos": [
+    25.5,
+    4.8,
+    4.15
+   ],
+   "gain_db": -28.26,
+   "notes": "ballast | continuous until power loss",
+   "loop": true,
+   "end_frame": 1321,
+   "role": "bed"
+  },
+  {
+   "id": "PHOTO",
+   "file": "dry/lamp_photo.wav",
+   "frame": 114,
+   "pos": [
+    24.25,
+    -6.9,
+    8.18
+   ],
+   "gain_db": -13.49,
+   "notes": "UP background fascia.",
+   "loop": false,
+   "end_frame": null,
+   "role": "sign"
+  },
+  {
+   "id": "PHOTO",
+   "file": "dry/ballast_bed_03.wav",
+   "frame": 114,
+   "pos": [
+    24.25,
+    -6.9,
+    8.18
+   ],
+   "gain_db": -30.49,
+   "notes": "ballast | continuous until power loss",
+   "loop": true,
+   "end_frame": 1321,
+   "role": "bed"
+  },
+  {
+   "id": "SHOES",
+   "file": "dry/lamp_shoes.wav",
+   "frame": 114,
+   "pos": [
+    27.1,
+    -5.9,
+    3.52
+   ],
+   "gain_db": -12.69,
+   "notes": "LOW background fascia.",
+   "loop": false,
+   "end_frame": null,
+   "role": "sign"
+  },
+  {
+   "id": "SHOES",
+   "file": "dry/ballast_bed_04.wav",
+   "frame": 114,
+   "pos": [
+    27.1,
+    -5.9,
+    3.52
+   ],
+   "gain_db": -29.69,
+   "notes": "ballast | continuous until power loss",
+   "loop": true,
+   "end_frame": 1321,
+   "role": "bed"
+  },
+  {
+   "id": "B4",
+   "file": "dry/bank_on_02.wav",
+   "frame": 121,
+   "pos": [
+    21.5,
+    0.0,
+    9.1
+   ],
+   "gain_db": 7.4,
+   "notes": "Breaker body, primary relay, conduit and fluorescent bus.",
+   "loop": false,
+   "end_frame": null,
+   "role": "bank"
+  },
+  {
+   "id": "B4_BAR",
+   "file": "dry/lamp_b4_bar.wav",
+   "frame": 121,
+   "pos": [
+    21.5,
+    0.0,
+    9.1
+   ],
+   "gain_db": -10.4,
+   "notes": "Warm-up impulses. Centre bar.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tube"
+  },
+  {
+   "id": "B4_BAR",
+   "file": "dry/ballast_bed_06.wav",
+   "frame": 121,
+   "pos": [
+    21.5,
+    0.0,
+    9.1
+   ],
+   "gain_db": -19.4,
+   "notes": "ballast | continuous until power loss",
+   "loop": true,
+   "end_frame": 1309,
+   "role": "bed"
+  },
+  {
+   "id": "B4_N",
+   "file": "dry/lamp_b4_n.wav",
+   "frame": 121,
+   "pos": [
+    21.5,
+    4.8,
+    4.15
+   ],
+   "gain_db": -20.42,
+   "notes": "Warm-up impulses. North soffit.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tube"
+  },
+  {
+   "id": "TICK_05",
+   "file": "dry/clock_03.wav",
+   "frame": 121,
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "gain_db": -7.3,
+   "notes": "Stamped hand, ratchet and pawl at +2 frames. Spring, tooth, hand settles.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tick"
+  },
+  {
+   "id": "B4_S",
+   "file": "dry/lamp_b4_s.wav",
+   "frame": 124,
+   "pos": [
+    21.5,
+    -4.8,
+    4.15
+   ],
+   "gain_db": -10.65,
+   "notes": "Warm-up impulses. South soffit.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tube"
+  },
+  {
+   "id": "B4_S",
+   "file": "dry/ballast_bed_08.wav",
+   "frame": 124,
+   "pos": [
+    21.5,
+    -4.8,
+    4.15
+   ],
+   "gain_db": -27.65,
+   "notes": "ballast | continuous until power loss",
+   "loop": true,
+   "end_frame": 1309,
+   "role": "bed"
+  },
+  {
+   "id": "BOOKS",
+   "file": "dry/lamp_books.wav",
+   "frame": 125,
+   "pos": [
+    24.25,
+    6.9,
+    8.18
+   ],
+   "gain_db": -12.5,
+   "notes": "UP background fascia.",
+   "loop": false,
+   "end_frame": null,
+   "role": "sign"
+  },
+  {
+   "id": "BOOKS",
+   "file": "dry/ballast_bed_05.wav",
+   "frame": 125,
+   "pos": [
+    24.25,
+    6.9,
+    8.18
+   ],
+   "gain_db": -29.5,
+   "notes": "ballast | continuous until power loss",
+   "loop": true,
+   "end_frame": 1321,
+   "role": "bed"
+  },
+  {
+   "id": "TRAVEL",
+   "file": "dry/lamp_travel.wav",
+   "frame": 126,
+   "pos": [
+    20.5,
+    5.9,
+    3.52
+   ],
+   "gain_db": -12.36,
+   "notes": "LOW background fascia.",
+   "loop": false,
+   "end_frame": null,
+   "role": "sign"
+  },
+  {
+   "id": "TRAVEL",
+   "file": "dry/ballast_bed_06.wav",
+   "frame": 126,
+   "pos": [
+    20.5,
+    5.9,
+    3.52
+   ],
+   "gain_db": -29.36,
+   "notes": "ballast | continuous until power loss",
+   "loop": true,
+   "end_frame": 1309,
+   "role": "bed"
+  },
+  {
+   "id": "B3",
+   "file": "dry/bank_on_03.wav",
+   "frame": 133,
+   "pos": [
+    17.5,
+    0.0,
+    9.1
+   ],
+   "gain_db": 6.5,
+   "notes": "Breaker body, primary relay, conduit and fluorescent bus.",
+   "loop": false,
+   "end_frame": null,
+   "role": "bank"
+  },
+  {
+   "id": "B3_BAR",
+   "file": "dry/lamp_b3_bar.wav",
+   "frame": 133,
+   "pos": [
+    17.5,
+    0.0,
+    9.1
+   ],
+   "gain_db": -11.45,
+   "notes": "Warm-up impulses. Centre bar.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tube"
+  },
+  {
+   "id": "B3_BAR",
+   "file": "dry/ballast_bed_09.wav",
+   "frame": 133,
+   "pos": [
+    17.5,
+    0.0,
+    9.1
+   ],
+   "gain_db": -20.45,
+   "notes": "ballast | continuous until power loss",
+   "loop": true,
+   "end_frame": 1297,
+   "role": "bed"
+  },
+  {
+   "id": "B3_N",
+   "file": "dry/lamp_b3_n.wav",
+   "frame": 134,
+   "pos": [
+    17.5,
+    4.8,
+    4.15
+   ],
+   "gain_db": -11.42,
+   "notes": "Warm-up impulses. North soffit.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tube"
+  },
+  {
+   "id": "B3_N",
+   "file": "dry/ballast_bed_10.wav",
+   "frame": 134,
+   "pos": [
+    17.5,
+    4.8,
+    4.15
+   ],
+   "gain_db": -28.42,
+   "notes": "ballast | continuous until power loss",
+   "loop": true,
+   "end_frame": 1297,
+   "role": "bed"
+  },
+  {
+   "id": "B3_S",
+   "file": "dry/lamp_b3_s.wav",
+   "frame": 137,
+   "pos": [
+    17.5,
+    -4.8,
+    4.15
+   ],
+   "gain_db": -11.55,
+   "notes": "Warm-up impulses. South soffit.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tube"
+  },
+  {
+   "id": "B3_S",
+   "file": "dry/ballast_bed_00.wav",
+   "frame": 137,
+   "pos": [
+    17.5,
+    -4.8,
+    4.15
+   ],
+   "gain_db": -28.55,
+   "notes": "ballast | continuous until power loss",
+   "loop": true,
+   "end_frame": 1297,
+   "role": "bed"
+  },
+  {
+   "id": "JEWEL",
+   "file": "dry/lamp_jewel.wav",
+   "frame": 144,
+   "pos": [
+    16.9,
+    -5.9,
+    3.52
+   ],
+   "gain_db": -12.55,
+   "notes": "LOW background fascia.",
+   "loop": false,
+   "end_frame": null,
+   "role": "sign"
+  },
+  {
+   "id": "JEWEL",
+   "file": "dry/ballast_bed_07.wav",
+   "frame": 144,
+   "pos": [
+    16.9,
+    -5.9,
+    3.52
+   ],
+   "gain_db": -29.55,
+   "notes": "ballast | continuous until power loss",
+   "loop": true,
+   "end_frame": 1297,
+   "role": "bed"
+  },
+  {
+   "id": "OPTIC",
+   "file": "dry/lamp_optic.wav",
+   "frame": 144,
+   "pos": [
+    17.5,
+    6.9,
+    8.18
+   ],
+   "gain_db": -12.53,
+   "notes": "UP background fascia.",
+   "loop": false,
+   "end_frame": null,
+   "role": "sign"
+  },
+  {
+   "id": "OPTIC",
+   "file": "dry/ballast_bed_08.wav",
+   "frame": 144,
+   "pos": [
+    17.5,
+    6.9,
+    8.18
+   ],
+   "gain_db": -29.53,
+   "notes": "ballast | continuous until power loss",
+   "loop": true,
+   "end_frame": 1297,
+   "role": "bed"
+  },
+  {
+   "id": "B2",
+   "file": "dry/bank_on_04.wav",
+   "frame": 145,
+   "pos": [
+    13.5,
+    0.0,
+    9.1
+   ],
+   "gain_db": 6.0,
+   "notes": "Breaker body, primary relay, conduit and fluorescent bus.",
+   "loop": false,
+   "end_frame": null,
+   "role": "bank"
+  },
+  {
+   "id": "B2_BAR",
+   "file": "dry/lamp_b2_bar.wav",
+   "frame": 145,
+   "pos": [
+    13.5,
+    0.0,
+    9.1
+   ],
+   "gain_db": -10.8,
+   "notes": "Warm-up impulses. Centre bar.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tube"
+  },
+  {
+   "id": "B2_BAR",
+   "file": "dry/ballast_bed_01.wav",
+   "frame": 145,
+   "pos": [
+    13.5,
+    0.0,
+    9.1
+   ],
+   "gain_db": -19.8,
+   "notes": "ballast | continuous until power loss",
+   "loop": true,
+   "end_frame": 1285,
+   "role": "bed"
+  },
+  {
+   "id": "B2_S",
+   "file": "dry/lamp_b2_s.wav",
+   "frame": 145,
+   "pos": [
+    13.5,
+    -4.8,
+    4.15
+   ],
+   "gain_db": -11.46,
+   "notes": "Warm-up impulses. South soffit.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tube"
+  },
+  {
+   "id": "B2_S",
+   "file": "dry/ballast_bed_02.wav",
+   "frame": 145,
+   "pos": [
+    13.5,
+    -4.8,
+    4.15
+   ],
+   "gain_db": -28.46,
+   "notes": "ballast | continuous until power loss",
+   "loop": true,
+   "end_frame": 1285,
+   "role": "bed"
+  },
+  {
+   "id": "TICK_06",
+   "file": "dry/clock_04.wav",
+   "frame": 145,
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "gain_db": -8.4,
+   "notes": "Stamped hand, ratchet and pawl at +2 frames. Spring, tooth, hand settles.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tick"
+  },
+  {
+   "id": "B2_N",
+   "file": "dry/lamp_b2_n.wav",
+   "frame": 147,
+   "pos": [
+    13.5,
+    4.8,
+    4.15
+   ],
+   "gain_db": -11.51,
+   "notes": "Warm-up impulses. North soffit.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tube"
+  },
+  {
+   "id": "B2_N",
+   "file": "dry/ballast_bed_03.wav",
+   "frame": 147,
+   "pos": [
+    13.5,
+    4.8,
+    4.15
+   ],
+   "gain_db": -28.51,
+   "notes": "ballast | continuous until power loss",
+   "loop": true,
+   "end_frame": 1285,
+   "role": "bed"
+  },
+  {
+   "id": "LUGGAGE",
+   "file": "dry/lamp_luggage.wav",
+   "frame": 149,
+   "pos": [
+    18.75,
+    -6.9,
+    8.18
+   ],
+   "gain_db": -13.02,
+   "notes": "UP background fascia.",
+   "loop": false,
+   "end_frame": null,
+   "role": "sign"
+  },
+  {
+   "id": "LUGGAGE",
+   "file": "dry/ballast_bed_09.wav",
+   "frame": 149,
+   "pos": [
+    18.75,
+    -6.9,
+    8.18
+   ],
+   "gain_db": -30.02,
+   "notes": "ballast | continuous until power loss",
+   "loop": true,
+   "end_frame": 1297,
+   "role": "bed"
+  },
+  {
+   "id": "DRIP_02",
+   "file": "dry/drip_01.wav",
+   "frame": 153,
+   "pos": [
+    -4.28,
+    0.95,
+    0.003
+   ],
+   "gain_db": -7.7,
+   "notes": "Impact P0. Tail in room.",
+   "loop": false,
+   "end_frame": null,
+   "role": "drip"
+  },
+  {
+   "id": "DRUG",
+   "file": "dry/lamp_drug.wav",
+   "frame": 156,
+   "pos": [
+    11.75,
+    -6.9,
+    8.18
+   ],
+   "gain_db": -12.95,
+   "notes": "UP background fascia.",
+   "loop": false,
+   "end_frame": null,
+   "role": "sign"
+  },
+  {
+   "id": "DRUG",
+   "file": "dry/ballast_bed_10.wav",
+   "frame": 156,
+   "pos": [
+    11.75,
+    -6.9,
+    8.18
+   ],
+   "gain_db": -29.95,
+   "notes": "ballast | continuous until power loss",
+   "loop": true,
+   "end_frame": 1285,
+   "role": "bed"
+  },
+  {
+   "id": "B1",
+   "file": "dry/bank_on_05.wav",
+   "frame": 157,
+   "pos": [
+    9.5,
+    0.0,
+    9.1
+   ],
+   "gain_db": 5.5,
+   "notes": "Breaker body, primary relay, conduit and fluorescent bus.",
+   "loop": false,
+   "end_frame": null,
+   "role": "bank"
+  },
+  {
+   "id": "B1_BAR",
+   "file": "dry/lamp_b1_bar.wav",
+   "frame": 157,
+   "pos": [
+    9.5,
+    0.0,
+    9.1
+   ],
+   "gain_db": -10.38,
+   "notes": "Warm-up impulses. Centre bar.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tube"
+  },
+  {
+   "id": "B1_BAR",
+   "file": "dry/ballast_bed_04.wav",
+   "frame": 157,
+   "pos": [
+    9.5,
+    0.0,
+    9.1
+   ],
+   "gain_db": -19.38,
+   "notes": "ballast | continuous until power loss",
+   "loop": true,
+   "end_frame": 1273,
+   "role": "bed"
+  },
+  {
+   "id": "B1_S",
+   "file": "dry/lamp_b1_s.wav",
+   "frame": 158,
+   "pos": [
+    9.5,
+    -4.8,
+    4.15
+   ],
+   "gain_db": -10.54,
+   "notes": "Warm-up impulses. South soffit.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tube"
+  },
+  {
+   "id": "B1_S",
+   "file": "dry/ballast_bed_05.wav",
+   "frame": 158,
+   "pos": [
+    9.5,
+    -4.8,
+    4.15
+   ],
+   "gain_db": -27.54,
+   "notes": "ballast | continuous until power loss",
+   "loop": true,
+   "end_frame": 1273,
+   "role": "bed"
+  },
+  {
+   "id": "DIRECTORY",
+   "file": "dry/lamp_directory.wav",
+   "frame": 158,
+   "pos": [
+    6.62,
+    -3.26,
+    1.26
+   ],
+   "gain_db": -5.5,
+   "notes": "Small starter tick through the directory diffuser. Two softer retries.",
+   "loop": false,
+   "end_frame": null,
+   "role": "sign"
+  },
+  {
+   "id": "B1_N",
+   "file": "dry/lamp_b1_n.wav",
+   "frame": 160,
+   "pos": [
+    9.5,
+    4.8,
+    4.15
+   ],
+   "gain_db": -11.22,
+   "notes": "Warm-up impulses. North soffit.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tube"
+  },
+  {
+   "id": "B1_N",
+   "file": "dry/ballast_bed_06.wav",
+   "frame": 160,
+   "pos": [
+    9.5,
+    4.8,
+    4.15
+   ],
+   "gain_db": -28.22,
+   "notes": "ballast | continuous until power loss",
+   "loop": true,
+   "end_frame": 1273,
+   "role": "bed"
+  },
+  {
+   "id": "PRETZEL",
+   "file": "dry/lamp_pretzel.wav",
+   "frame": 168,
+   "pos": [
+    10.0,
+    5.9,
+    3.52
+   ],
+   "gain_db": -12.3,
+   "notes": "LOW background fascia.",
+   "loop": false,
+   "end_frame": null,
+   "role": "sign"
+  },
+  {
+   "id": "PRETZEL",
+   "file": "dry/ballast_bed_00.wav",
+   "frame": 168,
+   "pos": [
+    10.0,
+    5.9,
+    3.52
+   ],
+   "gain_db": -29.3,
+   "notes": "ballast | continuous until power loss",
+   "loop": true,
+   "end_frame": 1273,
+   "role": "bed"
+  },
+  {
+   "id": "COURT",
+   "file": "dry/bank_on_06.wav",
+   "frame": 169,
+   "pos": [
+    -1.5,
+    0.0,
+    9.1
+   ],
+   "gain_db": 3.4,
+   "notes": "Breaker body, primary relay, conduit and fluorescent bus.",
+   "loop": false,
+   "end_frame": null,
+   "role": "bank"
+  },
+  {
+   "id": "COURT_BAR",
+   "file": "dry/mercury_ignite_00.wav",
+   "frame": 169,
+   "pos": [
+    -1.5,
+    0.0,
+    9.1
+   ],
+   "gain_db": -8.66,
+   "notes": "Centre bar.",
+   "loop": false,
+   "end_frame": null,
+   "role": "mercury"
+  },
+  {
+   "id": "COURT_BAR",
+   "file": "dry/mercury_bed_00.wav",
+   "frame": 169,
+   "pos": [
+    -1.5,
+    0.0,
+    9.1
+   ],
+   "gain_db": -23.66,
+   "notes": "mercury | continuous until power loss",
+   "loop": true,
+   "end_frame": 1261,
+   "role": "bed"
+  },
+  {
+   "id": "TICK_07",
+   "file": "dry/clock_05.wav",
+   "frame": 169,
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "gain_db": -9.5,
+   "notes": "Stamped hand, ratchet and pawl at +2 frames. Spring, tooth, hand settles.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tick"
+  },
+  {
+   "id": "COURT_N",
+   "file": "dry/mercury_ignite_01.wav",
+   "frame": 170,
+   "pos": [
+    -1.5,
+    4.8,
+    4.15
+   ],
+   "gain_db": -7.36,
+   "notes": "North soffit.",
+   "loop": false,
+   "end_frame": null,
+   "role": "mercury"
+  },
+  {
+   "id": "COURT_N",
+   "file": "dry/mercury_bed_01.wav",
+   "frame": 170,
+   "pos": [
+    -1.5,
+    4.8,
+    4.15
+   ],
+   "gain_db": -22.36,
+   "notes": "mercury | continuous until power loss",
+   "loop": true,
+   "end_frame": 1261,
+   "role": "bed"
+  },
+  {
+   "id": "COURT_S",
+   "file": "dry/mercury_ignite_00.wav",
+   "frame": 173,
+   "pos": [
+    -1.5,
+    -4.8,
+    4.15
+   ],
+   "gain_db": -7.47,
+   "notes": "South soffit.",
+   "loop": false,
+   "end_frame": null,
+   "role": "mercury"
+  },
+  {
+   "id": "COURT_S",
+   "file": "dry/mercury_bed_00.wav",
+   "frame": 173,
+   "pos": [
+    -1.5,
+    -4.8,
+    4.15
+   ],
+   "gain_db": -22.47,
+   "notes": "mercury | continuous until power loss",
+   "loop": true,
+   "end_frame": 1261,
+   "role": "bed"
+  },
+  {
+   "id": "WEST",
+   "file": "dry/bank_on_07.wav",
+   "frame": 181,
+   "pos": [
+    -15.5,
+    0.0,
+    9.1
+   ],
+   "gain_db": 4.8,
+   "notes": "Breaker body, primary relay, conduit and fluorescent bus.",
+   "loop": false,
+   "end_frame": null,
+   "role": "bank"
+  },
+  {
+   "id": "WEST_BAR",
+   "file": "dry/lamp_west_bar.wav",
+   "frame": 181,
+   "pos": [
+    -15.5,
+    0.0,
+    9.1
+   ],
+   "gain_db": -11.55,
+   "notes": "Warm-up impulses. Centre bar.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tube"
+  },
+  {
+   "id": "WEST_BAR",
+   "file": "dry/ballast_bed_07.wav",
+   "frame": 181,
+   "pos": [
+    -15.5,
+    0.0,
+    9.1
+   ],
+   "gain_db": -20.55,
+   "notes": "ballast | continuous until power loss",
+   "loop": true,
+   "end_frame": 1249,
+   "role": "bed"
+  },
+  {
+   "id": "WEST_S",
+   "file": "dry/lamp_west_s.wav",
+   "frame": 181,
+   "pos": [
+    -15.5,
+    -4.8,
+    4.15
+   ],
+   "gain_db": -20.55,
+   "notes": "Warm-up impulses. South soffit.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tube"
+  },
+  {
+   "id": "WEST_N",
+   "file": "dry/lamp_west_n.wav",
+   "frame": 183,
+   "pos": [
+    -15.5,
+    4.8,
+    4.15
+   ],
+   "gain_db": -10.86,
+   "notes": "Warm-up impulses. North soffit.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tube"
+  },
+  {
+   "id": "WEST_N",
+   "file": "dry/ballast_bed_09.wav",
+   "frame": 183,
+   "pos": [
+    -15.5,
+    4.8,
+    4.15
+   ],
+   "gain_db": -27.86,
+   "notes": "ballast | continuous until power loss",
+   "loop": true,
+   "end_frame": 1249,
+   "role": "bed"
+  },
+  {
+   "id": "TICK_08",
+   "file": "dry/clock_06.wav",
+   "frame": 193,
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "gain_db": -10.6,
+   "notes": "Stamped hand, ratchet and pawl at +2 frames. Spring, tooth, hand settles.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tick"
+  },
+  {
+   "id": "FOUNTAIN_01",
+   "file": "dry/relay_04.wav",
+   "frame": 195,
+   "pos": [
+    3.35,
+    2.29,
+    0.28
+   ],
+   "gain_db": -5.62,
+   "notes": "Underwater lamp.",
+   "loop": false,
+   "end_frame": null,
+   "role": "halogen"
+  },
+  {
+   "id": "FOUNTAIN_02",
+   "file": "dry/relay_05.wav",
+   "frame": 201,
+   "pos": [
+    4.38,
+    1.87,
+    0.28
+   ],
+   "gain_db": -4.48,
+   "notes": "Green underwater lamp.",
+   "loop": false,
+   "end_frame": null,
+   "role": "halogen"
+  },
+  {
+   "id": "FOUNTAIN_03",
+   "file": "dry/relay_06.wav",
+   "frame": 211,
+   "pos": [
+    5.0,
+    3.13,
+    0.28
+   ],
+   "gain_db": -5.68,
+   "notes": "Underwater lamp.",
+   "loop": false,
+   "end_frame": null,
+   "role": "halogen"
+  },
+  {
+   "id": "HVAC",
+   "file": "dry/relay_04.wav",
+   "frame": 217,
+   "pos": [
+    17.5,
+    0.0,
+    9.4
+   ],
+   "gain_db": -1.5,
+   "notes": "Air handlers wind up.",
+   "loop": false,
+   "end_frame": null,
+   "role": "hvac"
+  },
+  {
+   "id": "TICK_09",
+   "file": "dry/clock_07.wav",
+   "frame": 217,
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "gain_db": -11.7,
+   "notes": "Stamped hand, ratchet and pawl at +2 frames. Spring, tooth, hand settles.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tick"
+  },
+  {
+   "id": "DRIP_03",
+   "file": "dry/drip_02.wav",
+   "frame": 221,
+   "pos": [
+    4.78,
+    -0.59,
+    0.003
+   ],
+   "gain_db": -6.49,
+   "notes": "Impact P1. Tail in room.",
+   "loop": false,
+   "end_frame": null,
+   "role": "drip"
+  },
+  {
+   "id": "VENT_01",
+   "file": "dry/vent_bed_00.wav",
+   "frame": 225,
+   "pos": [
+    11.5,
+    5.35,
+    4.2
+   ],
+   "gain_db": -18.15,
+   "notes": "Flapping ribbon, intermittent vent clinks.",
+   "loop": true,
+   "end_frame": 1273,
+   "role": "bed"
+  },
+  {
+   "id": "VENT_02",
+   "file": "dry/vent_bed_01.wav",
+   "frame": 232,
+   "pos": [
+    19.5,
+    -5.35,
+    4.2
+   ],
+   "gain_db": -19.36,
+   "notes": "Flapping ribbon, intermittent vent clinks.",
+   "loop": true,
+   "end_frame": 1297,
+   "role": "bed"
+  },
+  {
+   "id": "PALM_RUSTLE",
+   "file": "dry/fronds.wav",
+   "frame": 233,
+   "pos": [
+    6.3,
+    -5.4,
+    2.4
+   ],
+   "gain_db": -7.0,
+   "notes": "Dry fronds move in draught.",
+   "loop": false,
+   "end_frame": null,
+   "role": "rustle"
+  },
+  {
+   "id": "VENT_03",
+   "file": "dry/vent_bed_02.wav",
+   "frame": 240,
+   "pos": [
+    23.6,
+    5.35,
+    4.2
+   ],
+   "gain_db": -19.0,
+   "notes": "Flapping ribbon, intermittent vent clinks.",
+   "loop": true,
+   "end_frame": 1321,
+   "role": "bed"
+  },
+  {
+   "id": "TICK_10",
+   "file": "dry/clock_08.wav",
+   "frame": 241,
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "gain_db": -12.8,
+   "notes": "Stamped hand, ratchet and pawl at +2 frames. Spring, tooth, hand settles.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tick"
+  },
+  {
+   "id": "VENT_04",
+   "file": "dry/vent_bed_03.wav",
+   "frame": 248,
+   "pos": [
+    25.5,
+    4.25,
+    4.13
+   ],
+   "gain_db": -18.62,
+   "notes": "Flapping ribbon, intermittent vent clinks.",
+   "loop": true,
+   "end_frame": 1321,
+   "role": "bed"
+  },
+  {
+   "id": "GRIT",
+   "file": "dry/glass.wav",
+   "frame": 253,
+   "pos": [
+    6.35,
+    -1.87,
+    0.02
+   ],
+   "gain_db": -9.5,
+   "notes": "Glass slides off a tile.",
+   "loop": false,
+   "end_frame": null,
+   "role": "grit"
+  },
+  {
+   "id": "VENT_05",
+   "file": "dry/vent_bed_04.wav",
+   "frame": 255,
+   "pos": [
+    33.5,
+    -4.25,
+    4.13
+   ],
+   "gain_db": -18.48,
+   "notes": "Flapping ribbon, intermittent vent clinks.",
+   "loop": true,
+   "end_frame": 1333,
+   "role": "bed"
+  },
+  {
+   "id": "SECURITY",
+   "file": "dry/security.wav",
+   "frame": 261,
+   "pos": [
+    15.4,
+    -3.75,
+    4.05
+   ],
+   "gain_db": -9.0,
+   "notes": "Slow surveillance camera servo.",
+   "loop": false,
+   "end_frame": 295,
+   "role": "servo"
+  },
+  {
+   "id": "TICK_11",
+   "file": "dry/clock_09.wav",
+   "frame": 265,
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "gain_db": -13.9,
+   "notes": "Stamped hand, ratchet and pawl at +2 frames. Spring, tooth, hand settles.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tick"
+  },
+  {
+   "id": "RECORD",
+   "file": "dry/relay_07.wav",
+   "frame": 273,
+   "pos": [
+    12.1,
+    -7.5,
+    3.67
+   ],
+   "gain_db": -5.7,
+   "notes": "RECORD window lights.",
+   "loop": false,
+   "end_frame": null,
+   "role": "halogen"
+  },
+  {
+   "id": "RECORD_SIGN_01",
+   "file": "dry/lamp_record_sign_01.wav",
+   "frame": 274,
+   "pos": [
+    11.23,
+    -5.86,
+    3.48
+   ],
+   "gain_db": -5.09,
+   "notes": "Segment breakdown and arc. RECORD fascia segment.",
+   "loop": false,
+   "end_frame": null,
+   "role": "neon"
+  },
+  {
+   "id": "RECORD_SIGN_01",
+   "file": "dry/neon_bed_00.wav",
+   "frame": 274,
+   "pos": [
+    11.23,
+    -5.86,
+    3.48
+   ],
+   "gain_db": -23.69,
+   "notes": "neon | continuous until power loss",
+   "loop": true,
+   "end_frame": 1273,
+   "role": "bed"
+  },
+  {
+   "id": "RECORD_SIGN_02",
+   "file": "dry/lamp_record_sign_02.wav",
+   "frame": 277,
+   "pos": [
+    12.1,
+    -5.86,
+    3.48
+   ],
+   "gain_db": -5.47,
+   "notes": "Segment breakdown and arc. RECORD fascia segment.",
+   "loop": false,
+   "end_frame": null,
+   "role": "neon"
+  },
+  {
+   "id": "RECORD_SIGN_02",
+   "file": "dry/neon_bed_01.wav",
+   "frame": 277,
+   "pos": [
+    12.1,
+    -5.86,
+    3.48
+   ],
+   "gain_db": -24.07,
+   "notes": "neon | continuous until power loss",
+   "loop": true,
+   "end_frame": 1285,
+   "role": "bed"
+  },
+  {
+   "id": "RECORD_BLADE",
+   "file": "dry/lamp_record_blade.wav",
+   "frame": 278,
+   "pos": [
+    14.95,
+    -5.0,
+    2.72
+   ],
+   "gain_db": -5.58,
+   "notes": "Segment breakdown and arc. RECORD blade.",
+   "loop": false,
+   "end_frame": null,
+   "role": "neon"
+  },
+  {
+   "id": "RECORD_BLADE",
+   "file": "dry/neon_bed_02.wav",
+   "frame": 278,
+   "pos": [
+    14.95,
+    -5.0,
+    2.72
+   ],
+   "gain_db": -24.18,
+   "notes": "neon | continuous until power loss",
+   "loop": true,
+   "end_frame": 1285,
+   "role": "bed"
+  },
+  {
+   "id": "RECORD_DISC",
+   "file": "dry/lamp_record_disc.wav",
+   "frame": 280,
+   "pos": [
+    10.35,
+    -6.35,
+    2.05
+   ],
+   "gain_db": -4.7,
+   "notes": "Segment breakdown and arc. Magenta record outline.",
+   "loop": false,
+   "end_frame": null,
+   "role": "neon"
+  },
+  {
+   "id": "RECORD_DISC",
+   "file": "dry/neon_bed_03.wav",
+   "frame": 280,
+   "pos": [
+    10.35,
+    -6.35,
+    2.05
+   ],
+   "gain_db": -23.3,
+   "notes": "neon | continuous until power loss",
+   "loop": true,
+   "end_frame": 1273,
+   "role": "bed"
+  },
+  {
+   "id": "RECORD_SIGN_03",
+   "file": "dry/lamp_record_sign_03.wav",
+   "frame": 281,
+   "pos": [
+    13.01,
+    -5.86,
+    3.48
+   ],
+   "gain_db": -5.17,
+   "notes": "Segment breakdown and arc. RECORD fascia segment.",
+   "loop": false,
+   "end_frame": null,
+   "role": "neon"
+  },
+  {
+   "id": "RECORD_SIGN_03",
+   "file": "dry/neon_bed_04.wav",
+   "frame": 281,
+   "pos": [
+    13.01,
+    -5.86,
+    3.48
+   ],
+   "gain_db": -23.77,
+   "notes": "neon | continuous until power loss",
+   "loop": true,
+   "end_frame": 1285,
+   "role": "bed"
+  },
+  {
+   "id": "VINYL",
+   "file": "dry/vinyl_track.wav",
+   "frame": 285,
+   "pos": [
+    12.35,
+    -6.6,
+    0.5
+   ],
+   "gain_db": -3.0,
+   "notes": "One needle catch per 360-degree platter turn. Includes coast.",
+   "loop": false,
+   "end_frame": null,
+   "role": "vinyl"
+  },
+  {
+   "id": "RECORD_NOTE",
+   "file": "dry/lamp_record_note.wav",
+   "frame": 287,
+   "pos": [
+    10.35,
+    -6.33,
+    2.05
+   ],
+   "gain_db": -4.86,
+   "notes": "Segment breakdown and arc. Cyan note.",
+   "loop": false,
+   "end_frame": null,
+   "role": "neon"
+  },
+  {
+   "id": "RECORD_NOTE",
+   "file": "dry/neon_bed_05.wav",
+   "frame": 287,
+   "pos": [
+    10.35,
+    -6.33,
+    2.05
+   ],
+   "gain_db": -23.46,
+   "notes": "neon | continuous until power loss",
+   "loop": true,
+   "end_frame": 1273,
+   "role": "bed"
+  },
+  {
+   "id": "TICK_12",
+   "file": "dry/clock_10.wav",
+   "frame": 289,
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "gain_db": -15.0,
+   "notes": "Stamped hand, ratchet and pawl at +2 frames. Spring, tooth, hand settles.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tick"
+  },
+  {
+   "id": "RECEIPT",
+   "file": "dry/receipt.wav",
+   "frame": 290,
+   "pos": [
+    11.6,
+    -9.6,
+    0.98
+   ],
+   "gain_db": -10.0,
+   "notes": "Loose paper stirs.",
+   "loop": false,
+   "end_frame": 325,
+   "role": "paper"
+  },
+  {
+   "id": "LISTEN",
+   "file": "dry/relay_04.wav",
+   "frame": 292,
+   "pos": [
+    12.55,
+    -6.55,
+    1.24
+   ],
+   "gain_db": -12.99,
+   "notes": "Listening post LEDs turn on.",
+   "loop": false,
+   "end_frame": null,
+   "role": "led"
+  },
+  {
+   "id": "DRIP_04",
+   "file": "dry/drip_03.wav",
+   "frame": 296,
+   "pos": [
+    11.21,
+    -2.74,
+    0.003
+   ],
+   "gain_db": -9.32,
+   "notes": "Impact P2. Tail in room.",
+   "loop": false,
+   "end_frame": null,
+   "role": "drip"
+  },
+  {
+   "id": "SPINNER",
+   "file": "dry/spinner.wav",
+   "frame": 298,
+   "pos": [
+    13.7,
+    -7.15,
+    1.1
+   ],
+   "gain_db": 1.4,
+   "notes": "Cassette spinner spindle, dry bearing squeak.",
+   "loop": false,
+   "end_frame": 1285,
+   "role": "motor"
+  },
+  {
+   "id": "TICK_13",
+   "file": "dry/clock_11.wav",
+   "frame": 313,
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "gain_db": -16.1,
+   "notes": "Stamped hand, ratchet and pawl at +2 frames. Spring, tooth, hand settles.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tick"
+  },
+  {
+   "id": "TICK_14",
+   "file": "dry/clock_12.wav",
+   "frame": 337,
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "gain_db": -17.2,
+   "notes": "Stamped hand, ratchet and pawl at +2 frames. Spring, tooth, hand settles.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tick"
+  },
+  {
+   "id": "TV",
+   "file": "dry/relay_08.wav",
+   "frame": 344,
+   "pos": [
+    15.5,
+    7.5,
+    3.67
+   ],
+   "gain_db": -5.29,
+   "notes": "TV window lights.",
+   "loop": false,
+   "end_frame": null,
+   "role": "halogen"
+  },
+  {
+   "id": "TV_SIGN_01",
+   "file": "dry/lamp_tv_sign_01.wav",
+   "frame": 346,
+   "pos": [
+    14.63,
+    5.86,
+    3.48
+   ],
+   "gain_db": -4.36,
+   "notes": "Segment breakdown and arc. TV fascia segment.",
+   "loop": false,
+   "end_frame": null,
+   "role": "neon"
+  },
+  {
+   "id": "TV_SIGN_01",
+   "file": "dry/neon_bed_00.wav",
+   "frame": 346,
+   "pos": [
+    14.63,
+    5.86,
+    3.48
+   ],
+   "gain_db": -22.96,
+   "notes": "neon | continuous until power loss",
+   "loop": true,
+   "end_frame": 1285,
+   "role": "bed"
+  },
+  {
+   "id": "TV_15",
+   "file": "dry/crt_14.wav",
+   "frame": 348,
+   "pos": [
+    12.867,
+    7.408,
+    1.716
+   ],
+   "gain_db": -11.58,
+   "notes": "PTC wobble, relay and electrostatic ticks.",
+   "loop": false,
+   "end_frame": null,
+   "role": "crt"
+  },
+  {
+   "id": "TV_22",
+   "file": "dry/crt_21.wav",
+   "frame": 348,
+   "pos": [
+    12.862,
+    7.543,
+    2.276
+   ],
+   "gain_db": -11.38,
+   "notes": "PTC wobble, relay and electrostatic ticks.",
+   "loop": false,
+   "end_frame": null,
+   "role": "crt"
+  },
+  {
+   "id": "TV_SIGN_02",
+   "file": "dry/lamp_tv_sign_02.wav",
+   "frame": 348,
+   "pos": [
+    15.5,
+    5.86,
+    3.48
+   ],
+   "gain_db": -4.4,
+   "notes": "Segment breakdown and arc. TV fascia segment.",
+   "loop": false,
+   "end_frame": null,
+   "role": "neon"
+  },
+  {
+   "id": "TV_SIGN_02",
+   "file": "dry/neon_bed_01.wav",
+   "frame": 348,
+   "pos": [
+    15.5,
+    5.86,
+    3.48
+   ],
+   "gain_db": -23.0,
+   "notes": "neon | continuous until power loss",
+   "loop": true,
+   "end_frame": 1285,
+   "role": "bed"
+  },
+  {
+   "id": "TV_BLADE",
+   "file": "dry/lamp_tv_blade.wav",
+   "frame": 349,
+   "pos": [
+    18.62,
+    5.0,
+    2.72
+   ],
+   "gain_db": -4.84,
+   "notes": "Segment breakdown and arc. TV blade.",
+   "loop": false,
+   "end_frame": null,
+   "role": "neon"
+  },
+  {
+   "id": "TV_BLADE",
+   "file": "dry/neon_bed_02.wav",
+   "frame": 349,
+   "pos": [
+    18.62,
+    5.0,
+    2.72
+   ],
+   "gain_db": -23.44,
+   "notes": "neon | continuous until power loss",
+   "loop": true,
+   "end_frame": 1297,
+   "role": "bed"
+  },
+  {
+   "id": "TV_SIGN_03",
+   "file": "dry/lamp_tv_sign_03.wav",
+   "frame": 352,
+   "pos": [
+    16.41,
+    5.86,
+    3.48
+   ],
+   "gain_db": -4.78,
+   "notes": "Segment breakdown and arc. TV fascia segment.",
+   "loop": false,
+   "end_frame": null,
+   "role": "neon"
+  },
+  {
+   "id": "TV_SIGN_03",
+   "file": "dry/neon_bed_03.wav",
+   "frame": 352,
+   "pos": [
+    16.41,
+    5.86,
+    3.48
+   ],
+   "gain_db": -23.38,
+   "notes": "neon | continuous until power loss",
+   "loop": true,
+   "end_frame": 1297,
+   "role": "bed"
+  },
+  {
+   "id": "TV_01",
+   "file": "dry/crt_00.wav",
+   "frame": 353,
+   "pos": [
+    12.856,
+    7.106,
+    0.596
+   ],
+   "gain_db": -12.02,
+   "notes": "PTC wobble, relay and electrostatic ticks.",
+   "loop": false,
+   "end_frame": null,
+   "role": "crt"
+  },
+  {
+   "id": "TV_01",
+   "file": "dry/television_bed_02.wav",
+   "frame": 353,
+   "pos": [
+    12.856,
+    7.106,
+    0.596
+   ],
+   "gain_db": -29.07,
+   "notes": "television | continuous until power loss",
+   "loop": true,
+   "end_frame": 1285,
+   "role": "bed"
+  },
+  {
+   "id": "TV_08",
+   "file": "dry/crt_07.wav",
+   "frame": 353,
+   "pos": [
+    12.849,
+    7.274,
+    1.156
+   ],
+   "gain_db": -10.92,
+   "notes": "PTC wobble, relay and electrostatic ticks.",
+   "loop": false,
+   "end_frame": null,
+   "role": "crt"
+  },
+  {
+   "id": "TV_09",
+   "file": "dry/crt_08.wav",
+   "frame": 353,
+   "pos": [
+    13.586,
+    7.245,
+    1.156
+   ],
+   "gain_db": -12.49,
+   "notes": "PTC wobble, relay and electrostatic ticks.",
+   "loop": false,
+   "end_frame": null,
+   "role": "crt"
+  },
+  {
+   "id": "TV_09",
+   "file": "dry/snow_04.wav",
+   "frame": 353,
+   "pos": [
+    13.586,
+    7.245,
+    1.156
+   ],
+   "gain_db": -23.53,
+   "notes": "Persistent snow per MACHINES.",
+   "loop": true,
+   "end_frame": 1285,
+   "role": "bed"
+  },
+  {
+   "id": "TV_16",
+   "file": "dry/crt_15.wav",
+   "frame": 353,
+   "pos": [
+    13.597,
+    7.401,
+    1.716
+   ],
+   "gain_db": -11.13,
+   "notes": "PTC wobble, relay and electrostatic ticks.",
+   "loop": false,
+   "end_frame": null,
+   "role": "crt"
+  },
+  {
+   "id": "TV_23",
+   "file": "dry/crt_22.wav",
+   "frame": 353,
+   "pos": [
+    13.603,
+    7.558,
+    2.276
+   ],
+   "gain_db": -12.09,
+   "notes": "PTC wobble, relay and electrostatic ticks.",
+   "loop": false,
+   "end_frame": null,
+   "role": "crt"
+  },
+  {
+   "id": "TV_23",
+   "file": "dry/snow_03.wav",
+   "frame": 353,
+   "pos": [
+    13.603,
+    7.558,
+    2.276
+   ],
+   "gain_db": -23.64,
+   "notes": "Persistent snow per MACHINES.",
+   "loop": true,
+   "end_frame": 1285,
+   "role": "bed"
+  },
+  {
+   "id": "TV_24",
+   "file": "dry/crt_23.wav",
+   "frame": 353,
+   "pos": [
+    14.334,
+    7.522,
+    2.276
+   ],
+   "gain_db": -11.54,
+   "notes": "PTC wobble, relay and electrostatic ticks.",
+   "loop": false,
+   "end_frame": null,
+   "role": "crt"
+  },
+  {
+   "id": "TV_02",
+   "file": "dry/crt_01.wav",
+   "frame": 358,
+   "pos": [
+    13.585,
+    7.121,
+    0.596
+   ],
+   "gain_db": -12.25,
+   "notes": "PTC wobble, relay and electrostatic ticks.",
+   "loop": false,
+   "end_frame": null,
+   "role": "crt"
+  },
+  {
+   "id": "TV_03",
+   "file": "dry/crt_02.wav",
+   "frame": 358,
+   "pos": [
+    14.319,
+    7.12,
+    0.596
+   ],
+   "gain_db": -11.64,
+   "notes": "PTC wobble, relay and electrostatic ticks.",
+   "loop": false,
+   "end_frame": null,
+   "role": "crt"
+  },
+  {
+   "id": "TV_03",
+   "file": "dry/snow_03.wav",
+   "frame": 358,
+   "pos": [
+    14.319,
+    7.12,
+    0.596
+   ],
+   "gain_db": -23.19,
+   "notes": "Persistent snow per MACHINES.",
+   "loop": true,
+   "end_frame": 1285,
+   "role": "bed"
+  },
+  {
+   "id": "TV_10",
+   "file": "dry/crt_09.wav",
+   "frame": 358,
+   "pos": [
+    14.338,
+    7.247,
+    1.156
+   ],
+   "gain_db": -12.38,
+   "notes": "PTC wobble, relay and electrostatic ticks.",
+   "loop": false,
+   "end_frame": null,
+   "role": "crt"
+  },
+  {
+   "id": "TV_17",
+   "file": "dry/crt_16.wav",
+   "frame": 358,
+   "pos": [
+    14.336,
+    7.392,
+    1.716
+   ],
+   "gain_db": -12.06,
+   "notes": "PTC wobble, relay and electrostatic ticks.",
+   "loop": false,
+   "end_frame": null,
+   "role": "crt"
+  },
+  {
+   "id": "TV_17",
+   "file": "dry/snow_02.wav",
+   "frame": 358,
+   "pos": [
+    14.336,
+    7.392,
+    1.716
+   ],
+   "gain_db": -23.1,
+   "notes": "Persistent snow per MACHINES.",
+   "loop": true,
+   "end_frame": 1285,
+   "role": "bed"
+  },
+  {
+   "id": "TV_18",
+   "file": "dry/crt_17.wav",
+   "frame": 358,
+   "pos": [
+    15.056,
+    7.397,
+    1.716
+   ],
+   "gain_db": -11.2,
+   "notes": "PTC wobble, relay and electrostatic ticks.",
+   "loop": false,
+   "end_frame": null,
+   "role": "crt"
+  },
+  {
+   "id": "TV_25",
+   "file": "dry/crt_24.wav",
+   "frame": 358,
+   "pos": [
+    15.069,
+    7.56,
+    2.276
+   ],
+   "gain_db": -11.85,
+   "notes": "PTC wobble, relay and electrostatic ticks.",
+   "loop": false,
+   "end_frame": null,
+   "role": "crt"
+  },
+  {
+   "id": "TV_25",
+   "file": "dry/television_bed_01.wav",
+   "frame": 358,
+   "pos": [
+    15.069,
+    7.56,
+    2.276
+   ],
+   "gain_db": -28.89,
+   "notes": "television | continuous until power loss",
+   "loop": true,
+   "end_frame": 1285,
+   "role": "bed"
+  },
+  {
+   "id": "TV_26",
+   "file": "dry/crt_25.wav",
+   "frame": 358,
+   "pos": [
+    15.795,
+    7.535,
+    2.276
+   ],
+   "gain_db": -12.24,
+   "notes": "PTC wobble, relay and electrostatic ticks.",
+   "loop": false,
+   "end_frame": null,
+   "role": "crt"
+  },
+  {
+   "id": "TV_26",
+   "file": "dry/snow_01.wav",
+   "frame": 358,
+   "pos": [
+    15.795,
+    7.535,
+    2.276
+   ],
+   "gain_db": -23.54,
+   "notes": "Persistent snow per MACHINES.",
+   "loop": true,
+   "end_frame": 1297,
+   "role": "bed"
+  },
+  {
+   "id": "TICK_15",
+   "file": "dry/clock_13.wav",
+   "frame": 361,
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "gain_db": -18.0,
+   "notes": "Stamped hand, ratchet and pawl at +2 frames. Spring, tooth, hand settles.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tick"
+  },
+  {
+   "id": "TV_04",
+   "file": "dry/crt_03.wav",
+   "frame": 363,
+   "pos": [
+    15.063,
+    7.103,
+    0.596
+   ],
+   "gain_db": -11.18,
+   "notes": "PTC wobble, relay and electrostatic ticks.",
+   "loop": false,
+   "end_frame": null,
+   "role": "crt"
+  },
+  {
+   "id": "TV_11",
+   "file": "dry/crt_10.wav",
+   "frame": 363,
+   "pos": [
+    15.068,
+    7.255,
+    1.156
+   ],
+   "gain_db": -11.52,
+   "notes": "PTC wobble, relay and electrostatic ticks.",
+   "loop": false,
+   "end_frame": null,
+   "role": "crt"
+  },
+  {
+   "id": "TV_12",
+   "file": "dry/crt_11.wav",
+   "frame": 363,
+   "pos": [
+    15.79,
+    7.242,
+    1.156
+   ],
+   "gain_db": -10.84,
+   "notes": "PTC wobble, relay and electrostatic ticks.",
+   "loop": false,
+   "end_frame": null,
+   "role": "crt"
+  },
+  {
+   "id": "TV_19",
+   "file": "dry/crt_18.wav",
+   "frame": 363,
+   "pos": [
+    15.792,
+    7.4,
+    1.716
+   ],
+   "gain_db": -11.14,
+   "notes": "PTC wobble, relay and electrostatic ticks.",
+   "loop": false,
+   "end_frame": null,
+   "role": "crt"
+  },
+  {
+   "id": "TV_19",
+   "file": "dry/television_bed_00.wav",
+   "frame": 363,
+   "pos": [
+    15.792,
+    7.4,
+    1.716
+   ],
+   "gain_db": -28.69,
+   "notes": "television | continuous until power loss",
+   "loop": true,
+   "end_frame": 1297,
+   "role": "bed"
+  },
+  {
+   "id": "TV_20",
+   "file": "dry/crt_19.wav",
+   "frame": 363,
+   "pos": [
+    16.539,
+    7.411,
+    1.716
+   ],
+   "gain_db": -10.69,
+   "notes": "PTC wobble, relay and electrostatic ticks.",
+   "loop": false,
+   "end_frame": null,
+   "role": "crt"
+  },
+  {
+   "id": "TV_27",
+   "file": "dry/crt_26.wav",
+   "frame": 363,
+   "pos": [
+    16.524,
+    7.538,
+    2.276
+   ],
+   "gain_db": -10.94,
+   "notes": "PTC wobble, relay and electrostatic ticks.",
+   "loop": false,
+   "end_frame": null,
+   "role": "crt"
+  },
+  {
+   "id": "TV_05",
+   "file": "dry/crt_04.wav",
+   "frame": 368,
+   "pos": [
+    15.798,
+    7.133,
+    0.596
+   ],
+   "gain_db": -11.71,
+   "notes": "PTC wobble, relay and electrostatic ticks.",
+   "loop": false,
+   "end_frame": null,
+   "role": "crt"
+  },
+  {
+   "id": "TV_06",
+   "file": "dry/crt_05.wav",
+   "frame": 368,
+   "pos": [
+    16.528,
+    7.125,
+    0.596
+   ],
+   "gain_db": -11.28,
+   "notes": "PTC wobble, relay and electrostatic ticks.",
+   "loop": false,
+   "end_frame": null,
+   "role": "crt"
+  },
+  {
+   "id": "TV_06",
+   "file": "dry/snow_01.wav",
+   "frame": 368,
+   "pos": [
+    16.528,
+    7.125,
+    0.596
+   ],
+   "gain_db": -22.58,
+   "notes": "Persistent snow per MACHINES.",
+   "loop": true,
+   "end_frame": 1297,
+   "role": "bed"
+  },
+  {
+   "id": "TV_13",
+   "file": "dry/crt_12.wav",
+   "frame": 368,
+   "pos": [
+    16.539,
+    7.257,
+    1.156
+   ],
+   "gain_db": -11.74,
+   "notes": "PTC wobble, relay and electrostatic ticks.",
+   "loop": false,
+   "end_frame": null,
+   "role": "crt"
+  },
+  {
+   "id": "TV_13",
+   "file": "dry/television_bed_02.wav",
+   "frame": 368,
+   "pos": [
+    16.539,
+    7.257,
+    1.156
+   ],
+   "gain_db": -28.78,
+   "notes": "television | continuous until power loss",
+   "loop": true,
+   "end_frame": 1297,
+   "role": "bed"
+  },
+  {
+   "id": "TV_14",
+   "file": "dry/crt_13.wav",
+   "frame": 368,
+   "pos": [
+    17.272,
+    7.258,
+    1.156
+   ],
+   "gain_db": -11.79,
+   "notes": "PTC wobble, relay and electrostatic ticks.",
+   "loop": false,
+   "end_frame": null,
+   "role": "crt"
+  },
+  {
+   "id": "TV_14",
+   "file": "dry/snow_04.wav",
+   "frame": 368,
+   "pos": [
+    17.272,
+    7.258,
+    1.156
+   ],
+   "gain_db": -23.09,
+   "notes": "Persistent snow per MACHINES.",
+   "loop": true,
+   "end_frame": 1297,
+   "role": "bed"
+  },
+  {
+   "id": "TV_21",
+   "file": "dry/crt_20.wav",
+   "frame": 368,
+   "pos": [
+    17.279,
+    7.393,
+    1.716
+   ],
+   "gain_db": -11.82,
+   "notes": "PTC wobble, relay and electrostatic ticks.",
+   "loop": false,
+   "end_frame": null,
+   "role": "crt"
+  },
+  {
+   "id": "TV_28",
+   "file": "dry/crt_27.wav",
+   "frame": 368,
+   "pos": [
+    17.261,
+    7.522,
+    2.276
+   ],
+   "gain_db": -11.89,
+   "notes": "PTC wobble, relay and electrostatic ticks.",
+   "loop": false,
+   "end_frame": null,
+   "role": "crt"
+  },
+  {
+   "id": "TV_07",
+   "file": "dry/crt_06.wav",
+   "frame": 373,
+   "pos": [
+    17.272,
+    7.116,
+    0.596
+   ],
+   "gain_db": -11.42,
+   "notes": "PTC wobble, relay and electrostatic ticks.",
+   "loop": false,
+   "end_frame": null,
+   "role": "crt"
+  },
+  {
+   "id": "TV_07",
+   "file": "dry/television_bed_00.wav",
+   "frame": 373,
+   "pos": [
+    17.272,
+    7.116,
+    0.596
+   ],
+   "gain_db": -28.97,
+   "notes": "television | continuous until power loss",
+   "loop": true,
+   "end_frame": 1297,
+   "role": "bed"
+  },
+  {
+   "id": "TICK_16",
+   "file": "dry/clock_14.wav",
+   "frame": 385,
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "gain_db": -18.0,
+   "notes": "Stamped hand, ratchet and pawl at +2 frames. Spring, tooth, hand settles.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tick"
+  },
+  {
+   "id": "DRIP_05",
+   "file": "dry/drip_04.wav",
+   "frame": 398,
+   "pos": [
+    14.9,
+    2.0,
+    0.003
+   ],
+   "gain_db": -8.44,
+   "notes": "Impact P3. Tail in room.",
+   "loop": false,
+   "end_frame": null,
+   "role": "drip"
+  },
+  {
+   "id": "TICK_17",
+   "file": "dry/clock_15.wav",
+   "frame": 409,
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "gain_db": -18.0,
+   "notes": "Stamped hand, ratchet and pawl at +2 frames. Spring, tooth, hand settles.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tick"
+  },
+  {
+   "id": "FASHION",
+   "file": "dry/relay_09.wav",
+   "frame": 416,
+   "pos": [
+    21.4,
+    -7.5,
+    3.67
+   ],
+   "gain_db": -5.12,
+   "notes": "FASHION window lights.",
+   "loop": false,
+   "end_frame": null,
+   "role": "halogen"
+  },
+  {
+   "id": "FASHION_SIGN_01",
+   "file": "dry/lamp_fashion_sign_01.wav",
+   "frame": 418,
+   "pos": [
+    20.53,
+    -5.86,
+    3.48
+   ],
+   "gain_db": -4.28,
+   "notes": "Segment breakdown and arc. FASHION fascia segment.",
+   "loop": false,
+   "end_frame": null,
+   "role": "neon"
+  },
+  {
+   "id": "FASHION_SIGN_01",
+   "file": "dry/neon_bed_04.wav",
+   "frame": 418,
+   "pos": [
+    20.53,
+    -5.86,
+    3.48
+   ],
+   "gain_db": -22.88,
+   "notes": "neon | continuous until power loss",
+   "loop": true,
+   "end_frame": 1309,
+   "role": "bed"
+  },
+  {
+   "id": "FASHION_SIGN_02",
+   "file": "dry/lamp_fashion_sign_02.wav",
+   "frame": 420,
+   "pos": [
+    21.4,
+    -5.86,
+    3.48
+   ],
+   "gain_db": -5.34,
+   "notes": "Segment breakdown and arc. FASHION fascia segment.",
+   "loop": false,
+   "end_frame": null,
+   "role": "neon"
+  },
+  {
+   "id": "FASHION_SIGN_02",
+   "file": "dry/neon_bed_05.wav",
+   "frame": 420,
+   "pos": [
+    21.4,
+    -5.86,
+    3.48
+   ],
+   "gain_db": -23.94,
+   "notes": "neon | continuous until power loss",
+   "loop": true,
+   "end_frame": 1309,
+   "role": "bed"
+  },
+  {
+   "id": "FASHION_BLADE",
+   "file": "dry/lamp_fashion_blade.wav",
+   "frame": 421,
+   "pos": [
+    24.02,
+    -5.0,
+    2.72
+   ],
+   "gain_db": -4.24,
+   "notes": "Segment breakdown and arc. FASHION blade.",
+   "loop": false,
+   "end_frame": null,
+   "role": "neon"
+  },
+  {
+   "id": "FASHION_BLADE",
+   "file": "dry/neon_bed_00.wav",
+   "frame": 421,
+   "pos": [
+    24.02,
+    -5.0,
+    2.72
+   ],
+   "gain_db": -22.84,
+   "notes": "neon | continuous until power loss",
+   "loop": true,
+   "end_frame": 1321,
+   "role": "bed"
+  },
+  {
+   "id": "FASHION_SIGN_03",
+   "file": "dry/lamp_fashion_sign_03.wav",
+   "frame": 424,
+   "pos": [
+    22.31,
+    -5.86,
+    3.48
+   ],
+   "gain_db": -4.42,
+   "notes": "Segment breakdown and arc. FASHION fascia segment.",
+   "loop": false,
+   "end_frame": null,
+   "role": "neon"
+  },
+  {
+   "id": "FASHION_SIGN_03",
+   "file": "dry/neon_bed_01.wav",
+   "frame": 424,
+   "pos": [
+    22.31,
+    -5.86,
+    3.48
+   ],
+   "gain_db": -23.02,
+   "notes": "neon | continuous until power loss",
+   "loop": true,
+   "end_frame": 1309,
+   "role": "bed"
+  },
+  {
+   "id": "TURNTABLE",
+   "file": "dry/turntable.wav",
+   "frame": 426,
+   "pos": [
+    21.55,
+    -7.05,
+    0.12
+   ],
+   "gain_db": 0.7,
+   "notes": "Display platform lurches.",
+   "loop": false,
+   "end_frame": 1309,
+   "role": "motor"
+  },
+  {
+   "id": "TICK_18",
+   "file": "dry/clock_16.wav",
+   "frame": 433,
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "gain_db": -18.0,
+   "notes": "Stamped hand, ratchet and pawl at +2 frames. Spring, tooth, hand settles.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tick"
+  },
+  {
+   "id": "FASHION_RIBBON",
+   "file": "dry/fashion_ribbon.wav",
+   "frame": 436,
+   "pos": [
+    18.98,
+    -5.89,
+    1.8
+   ],
+   "gain_db": -3.0,
+   "notes": "Three satin strips. Includes deceleration at power loss.",
+   "loop": false,
+   "end_frame": null,
+   "role": "ribbon"
+  },
+  {
+   "id": "TICK_19",
+   "file": "dry/clock_17.wav",
+   "frame": 457,
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "gain_db": -18.0,
+   "notes": "Stamped hand, ratchet and pawl at +2 frames. Spring, tooth, hand settles.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tick"
+  },
+  {
+   "id": "ARCADE",
+   "file": "dry/relay_10.wav",
+   "frame": 478,
+   "pos": [
+    25.5,
+    7.5,
+    3.67
+   ],
+   "gain_db": -5.54,
+   "notes": "ARCADE window lights.",
+   "loop": false,
+   "end_frame": null,
+   "role": "halogen"
+  },
+  {
+   "id": "ARCADE_SIGN_01",
+   "file": "dry/lamp_arcade_sign_01_v6.wav",
+   "frame": 479,
+   "pos": [
+    24.63,
+    5.86,
+    3.48
+   ],
+   "gain_db": -5.14,
+   "notes": "Segment breakdown and arc. ARCADE fascia segment.",
+   "loop": false,
+   "end_frame": null,
+   "role": "neon"
+  },
+  {
+   "id": "ARCADE_SIGN_01",
+   "file": "dry/neon_bed_02.wav",
+   "frame": 479,
+   "pos": [
+    24.63,
+    5.86,
+    3.48
+   ],
+   "gain_db": -23.74,
+   "notes": "neon | continuous until power loss",
+   "loop": true,
+   "end_frame": 1321,
+   "role": "bed"
+  },
+  {
+   "id": "ARCADE_SIGN_02",
+   "file": "dry/lamp_arcade_sign_02_v6.wav",
+   "frame": 481,
+   "pos": [
+    25.5,
+    5.86,
+    3.48
+   ],
+   "gain_db": -5.07,
+   "notes": "Segment breakdown and arc. ARCADE fascia segment.",
+   "loop": false,
+   "end_frame": null,
+   "role": "neon"
+  },
+  {
+   "id": "ARCADE_SIGN_02",
+   "file": "dry/neon_bed_03.wav",
+   "frame": 481,
+   "pos": [
+    25.5,
+    5.86,
+    3.48
+   ],
+   "gain_db": -23.67,
+   "notes": "neon | continuous until power loss",
+   "loop": true,
+   "end_frame": 1321,
+   "role": "bed"
+  },
+  {
+   "id": "TICK_20",
+   "file": "dry/clock_18.wav",
+   "frame": 481,
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "gain_db": -18.0,
+   "notes": "Stamped hand, ratchet and pawl at +2 frames. Spring, tooth, hand settles.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tick"
+  },
+  {
+   "id": "ARCADE_BLADE",
+   "file": "dry/lamp_arcade_blade_v6.wav",
+   "frame": 483,
+   "pos": [
+    28.62,
+    5.0,
+    2.72
+   ],
+   "gain_db": -4.25,
+   "notes": "Segment breakdown and arc. ARCADE blade.",
+   "loop": false,
+   "end_frame": null,
+   "role": "neon"
+  },
+  {
+   "id": "ARCADE_BLADE",
+   "file": "dry/neon_bed_04.wav",
+   "frame": 483,
+   "pos": [
+    28.62,
+    5.0,
+    2.72
+   ],
+   "gain_db": -22.85,
+   "notes": "neon | continuous until power loss",
+   "loop": true,
+   "end_frame": 1321,
+   "role": "bed"
+  },
+  {
+   "id": "ARCADE_SIGN_03",
+   "file": "dry/lamp_arcade_sign_03_v6.wav",
+   "frame": 485,
+   "pos": [
+    26.41,
+    5.86,
+    3.48
+   ],
+   "gain_db": -4.95,
+   "notes": "Segment breakdown and arc. ARCADE fascia segment.",
+   "loop": false,
+   "end_frame": null,
+   "role": "neon"
+  },
+  {
+   "id": "ARCADE_SIGN_03",
+   "file": "dry/neon_bed_05.wav",
+   "frame": 485,
+   "pos": [
+    26.41,
+    5.86,
+    3.48
+   ],
+   "gain_db": -23.55,
+   "notes": "neon | continuous until power loss",
+   "loop": true,
+   "end_frame": 1321,
+   "role": "bed"
+  },
+  {
+   "id": "ARCADE_TUNNEL_01",
+   "file": "dry/lamp_arcade_tunnel_01_v6.wav",
+   "frame": 486,
+   "pos": [
+    25.2,
+    6.3,
+    2.1
+   ],
+   "gain_db": -5.17,
+   "notes": "Segment breakdown and arc. Arcade portal hoop.",
+   "loop": false,
+   "end_frame": null,
+   "role": "neon"
+  },
+  {
+   "id": "ARCADE_TUNNEL_01",
+   "file": "dry/neon_bed_00.wav",
+   "frame": 486,
+   "pos": [
+    25.2,
+    6.3,
+    2.1
+   ],
+   "gain_db": -23.77,
+   "notes": "neon | continuous until power loss",
+   "loop": true,
+   "end_frame": 1321,
+   "role": "bed"
+  },
+  {
+   "id": "ARCADE_TUNNEL_02",
+   "file": "dry/lamp_arcade_tunnel_02_v6.wav",
+   "frame": 488,
+   "pos": [
+    25.2,
+    7.19,
+    2.1
+   ],
+   "gain_db": -4.71,
+   "notes": "Segment breakdown and arc. Arcade portal hoop.",
+   "loop": false,
+   "end_frame": null,
+   "role": "neon"
+  },
+  {
+   "id": "ARCADE_TUNNEL_02",
+   "file": "dry/neon_bed_01.wav",
+   "frame": 488,
+   "pos": [
+    25.2,
+    7.19,
+    2.1
+   ],
+   "gain_db": -23.31,
+   "notes": "neon | continuous until power loss",
+   "loop": true,
+   "end_frame": 1321,
+   "role": "bed"
+  },
+  {
+   "id": "CAB_03",
+   "file": "dry/arcade_02.wav",
+   "frame": 489,
+   "pos": [
+    25.25,
+    10.35,
+    1.28
+   ],
+   "gain_db": -2.23,
+   "notes": "Coin-op boot, attract mode.",
+   "loop": false,
+   "end_frame": null,
+   "role": "cabinet"
+  },
+  {
+   "id": "ARCADE_TUNNEL_03",
+   "file": "dry/lamp_arcade_tunnel_03_v6.wav",
+   "frame": 491,
+   "pos": [
+    25.2,
+    8.08,
+    2.1
+   ],
+   "gain_db": -4.63,
+   "notes": "Segment breakdown and arc. Arcade portal hoop.",
+   "loop": false,
+   "end_frame": null,
+   "role": "neon"
+  },
+  {
+   "id": "ARCADE_TUNNEL_03",
+   "file": "dry/neon_bed_02.wav",
+   "frame": 491,
+   "pos": [
+    25.2,
+    8.08,
+    2.1
+   ],
+   "gain_db": -23.23,
+   "notes": "neon | continuous until power loss",
+   "loop": true,
+   "end_frame": 1321,
+   "role": "bed"
+  },
+  {
+   "id": "ARCADE_TUNNEL_04",
+   "file": "dry/lamp_arcade_tunnel_04_v6.wav",
+   "frame": 493,
+   "pos": [
+    25.2,
+    8.97,
+    2.1
+   ],
+   "gain_db": -5.3,
+   "notes": "Segment breakdown and arc. Arcade portal hoop.",
+   "loop": false,
+   "end_frame": null,
+   "role": "neon"
+  },
+  {
+   "id": "ARCADE_TUNNEL_04",
+   "file": "dry/neon_bed_03.wav",
+   "frame": 493,
+   "pos": [
+    25.2,
+    8.97,
+    2.1
+   ],
+   "gain_db": -23.9,
+   "notes": "neon | continuous until power loss",
+   "loop": true,
+   "end_frame": 1321,
+   "role": "bed"
+  },
+  {
+   "id": "CAB_04",
+   "file": "dry/arcade_03.wav",
+   "frame": 494,
+   "pos": [
+    26.1,
+    10.4,
+    1.28
+   ],
+   "gain_db": -2.04,
+   "notes": "Coin-op boot, attract mode.",
+   "loop": false,
+   "end_frame": null,
+   "role": "cabinet"
+  },
+  {
+   "id": "CAB_05",
+   "file": "dry/arcade_04.wav",
+   "frame": 496,
+   "pos": [
+    26.95,
+    10.33,
+    1.28
+   ],
+   "gain_db": -2.07,
+   "notes": "Coin-op boot, attract mode.",
+   "loop": false,
+   "end_frame": null,
+   "role": "cabinet"
+  },
+  {
+   "id": "CLAW",
+   "file": "dry/claw.wav",
+   "frame": 497,
+   "pos": [
+    27.12,
+    6.98,
+    1.45
+   ],
+   "gain_db": -2.2,
+   "notes": "Crane relay and lamp.",
+   "loop": false,
+   "end_frame": null,
+   "role": "claw"
+  },
+  {
+   "id": "CAB_06",
+   "file": "dry/arcade_05.wav",
+   "frame": 502,
+   "pos": [
+    27.8,
+    10.38,
+    1.28
+   ],
+   "gain_db": -1.37,
+   "notes": "Coin-op boot, attract mode.",
+   "loop": false,
+   "end_frame": null,
+   "role": "cabinet"
+  },
+  {
+   "id": "ROCKET",
+   "file": "dry/chaser_v6.wav",
+   "frame": 503,
+   "pos": [
+    27.0,
+    4.5,
+    1.08
+   ],
+   "gain_db": -13.0,
+   "notes": "Three-frame relay chase.",
+   "loop": false,
+   "end_frame": 1321,
+   "role": "bulb"
+  },
+  {
+   "id": "TICK_21",
+   "file": "dry/clock_19.wav",
+   "frame": 505,
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "gain_db": -18.0,
+   "notes": "Stamped hand, ratchet and pawl at +2 frames. Spring, tooth, hand settles.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tick"
+  },
+  {
+   "id": "CAB_02",
+   "file": "dry/arcade_01.wav",
+   "frame": 509,
+   "pos": [
+    23.52,
+    6.92,
+    1.28
+   ],
+   "gain_db": -2.21,
+   "notes": "Coin-op boot, attract mode.",
+   "loop": false,
+   "end_frame": null,
+   "role": "cabinet"
+  },
+  {
+   "id": "ROCKET_MOTOR",
+   "file": "dry/rocket_motor.wav",
+   "frame": 512,
+   "pos": [
+    27.0,
+    4.5,
+    0.31
+   ],
+   "gain_db": 0.8,
+   "notes": "Gearbox catches and rocks.",
+   "loop": false,
+   "end_frame": 1321,
+   "role": "motor"
+  },
+  {
+   "id": "ROCKET_MOTOR",
+   "file": "dry/rocket_tune.wav",
+   "frame": 512,
+   "pos": [
+    27.0,
+    4.5,
+    0.31
+   ],
+   "gain_db": -8.5,
+   "notes": "Worn piezo with a skipped note.",
+   "loop": false,
+   "end_frame": null,
+   "role": "ride"
+  },
+  {
+   "id": "CAB_01",
+   "file": "dry/arcade_00.wav",
+   "frame": 513,
+   "pos": [
+    22.72,
+    6.95,
+    1.28
+   ],
+   "gain_db": -1.59,
+   "notes": "Coin-op boot, attract mode.",
+   "loop": false,
+   "end_frame": null,
+   "role": "cabinet"
+  },
+  {
+   "id": "DRIP_06",
+   "file": "dry/drip_05.wav",
+   "frame": 518,
+   "pos": [
+    24.75,
+    2.3,
+    0.003
+   ],
+   "gain_db": -6.05,
+   "notes": "Impact P5. Tail in room.",
+   "loop": false,
+   "end_frame": null,
+   "role": "drip"
+  },
+  {
+   "id": "ROCKET_DUST",
+   "file": "dry/rocket_dust.wav",
+   "frame": 520,
+   "pos": [
+    27.0,
+    4.5,
+    1.2
+   ],
+   "gain_db": -10.0,
+   "notes": "Sheet of dust leaves nose.",
+   "loop": false,
+   "end_frame": null,
+   "role": "dust"
+  },
+  {
+   "id": "TICK_22",
+   "file": "dry/clock_20.wav",
+   "frame": 529,
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "gain_db": -18.0,
+   "notes": "Stamped hand, ratchet and pawl at +2 frames. Spring, tooth, hand settles.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tick"
+  },
+  {
+   "id": "TICK_23",
+   "file": "dry/clock_21.wav",
+   "frame": 553,
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "gain_db": -18.0,
+   "notes": "Stamped hand, ratchet and pawl at +2 frames. Spring, tooth, hand settles.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tick"
+  },
+  {
+   "id": "TICK_24",
+   "file": "dry/clock_22.wav",
+   "frame": 577,
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "gain_db": -18.0,
+   "notes": "Stamped hand, ratchet and pawl at +2 frames. Spring, tooth, hand settles.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tick"
+  },
+  {
+   "id": "ESC_START",
+   "file": "dry/esc_start.wav",
+   "frame": 587,
+   "pos": [
+    29.5,
+    -0.85,
+    0.1
+   ],
+   "gain_db": 1.3,
+   "notes": "Motor strains. First half-step.",
+   "loop": false,
+   "end_frame": null,
+   "role": "motor"
+  },
+  {
+   "id": "ESC_LEAVES",
+   "file": "dry/leaves.wav",
+   "frame": 592,
+   "pos": [
+    29.5,
+    -0.85,
+    0.1
+   ],
+   "gain_db": -3.6,
+   "notes": "Leaves caught under comb.",
+   "loop": false,
+   "end_frame": 606,
+   "role": "leaves"
+  },
+  {
+   "id": "ESC_JAM",
+   "file": "dry/esc_jam.wav",
+   "frame": 599,
+   "pos": [
+    29.5,
+    -0.85,
+    0.1
+   ],
+   "gain_db": 3.4,
+   "notes": "Chain locks. Heavy bang.",
+   "loop": false,
+   "end_frame": null,
+   "role": "jam"
+  },
+  {
+   "id": "TICK_25",
+   "file": "dry/clock_23.wav",
+   "frame": 601,
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "gain_db": -18.0,
+   "notes": "Stamped hand, ratchet and pawl at +2 frames. Spring, tooth, hand settles.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tick"
+  },
+  {
+   "id": "ESC_SLIP",
+   "file": "dry/esc_slip.wav",
+   "frame": 610,
+   "pos": [
+    29.5,
+    -0.85,
+    0.1
+   ],
+   "gain_db": -2.2,
+   "notes": "Belt squeal, pawl releases.",
+   "loop": false,
+   "end_frame": null,
+   "role": "slip"
+  },
+  {
+   "id": "ESC_HEAD",
+   "file": "dry/esc_head.wav",
+   "frame": 619,
+   "pos": [
+    39.8,
+    -0.85,
+    4.57
+   ],
+   "gain_db": -10.2,
+   "notes": "Upper drive motor. Ramp and gear mesh.",
+   "loop": false,
+   "end_frame": 1333,
+   "role": "run"
+  },
+  {
+   "id": "ESC_RUN",
+   "file": "dry/esc_run.wav",
+   "frame": 619,
+   "pos": [
+    29.5,
+    -0.85,
+    0.1
+   ],
+   "gain_db": -3.2,
+   "notes": "Lower comb. 0.40 m treads, first crest at +16 frames.",
+   "loop": false,
+   "end_frame": 1333,
+   "role": "run"
+  },
+  {
+   "id": "TICK_26",
+   "file": "dry/clock_24.wav",
+   "frame": 625,
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "gain_db": -18.0,
+   "notes": "Stamped hand, ratchet and pawl at +2 frames. Spring, tooth, hand settles.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tick"
+  },
+  {
+   "id": "ESC_CUP",
+   "file": "dry/crushed_cup.wav",
+   "frame": 634,
+   "pos": [
+    32.23,
+    -0.629,
+    1.015
+   ],
+   "gain_db": -10.5,
+   "notes": "Crushed paper rustles after settling on the running step.",
+   "loop": false,
+   "end_frame": 644,
+   "role": "paper"
+  },
+  {
+   "id": "TICK_27",
+   "file": "dry/clock_25.wav",
+   "frame": 649,
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "gain_db": -18.0,
+   "notes": "Stamped hand, ratchet and pawl at +2 frames. Spring, tooth, hand settles.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tick"
+  },
+  {
+   "id": "BOOTH_CHARGE",
+   "file": "dry/booth_charge.wav",
+   "frame": 658,
+   "pos": [
+    33.2,
+    4.95,
+    1.47
+   ],
+   "gain_db": -5.0,
+   "notes": "Capacitor ramps up.",
+   "loop": false,
+   "end_frame": 668,
+   "role": "charge"
+  },
+  {
+   "id": "BOOTH_FLASH_1",
+   "file": "dry/booth_flash_00.wav",
+   "frame": 668,
+   "pos": [
+    33.2,
+    4.95,
+    1.47
+   ],
+   "gain_db": 2.23,
+   "notes": "Blue flash behind curtain, relay pop.",
+   "loop": false,
+   "end_frame": null,
+   "role": "flash"
+  },
+  {
+   "id": "TICK_28",
+   "file": "dry/clock_26.wav",
+   "frame": 673,
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "gain_db": -18.0,
+   "notes": "Stamped hand, ratchet and pawl at +2 frames. Spring, tooth, hand settles.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tick"
+  },
+  {
+   "id": "ESC_RAIL",
+   "file": "dry/esc_rail.wav",
+   "frame": 679,
+   "pos": [
+    34.65,
+    -0.27,
+    3.4
+   ],
+   "gain_db": -7.2,
+   "notes": "Rubber at guide roller.",
+   "loop": false,
+   "end_frame": 694,
+   "role": "squeak"
+  },
+  {
+   "id": "BOOTH_FLASH_2",
+   "file": "dry/booth_flash_01.wav",
+   "frame": 684,
+   "pos": [
+    33.2,
+    4.95,
+    1.47
+   ],
+   "gain_db": 1.87,
+   "notes": "Blue flash behind curtain, relay pop.",
+   "loop": false,
+   "end_frame": null,
+   "role": "flash"
+  },
+  {
+   "id": "TICK_29",
+   "file": "dry/clock_27.wav",
+   "frame": 697,
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "gain_db": -18.0,
+   "notes": "Stamped hand, ratchet and pawl at +2 frames. Spring, tooth, hand settles.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tick"
+  },
+  {
+   "id": "BOOTH_FLASH_3",
+   "file": "dry/booth_flash_02.wav",
+   "frame": 699,
+   "pos": [
+    33.2,
+    4.95,
+    1.47
+   ],
+   "gain_db": 2.55,
+   "notes": "Blue flash behind curtain, relay pop.",
+   "loop": false,
+   "end_frame": null,
+   "role": "flash"
+  },
+  {
+   "id": "DRIP_07",
+   "file": "dry/drip_06.wav",
+   "frame": 703,
+   "pos": [
+    22.2,
+    0.18,
+    0.003
+   ],
+   "gain_db": -9.17,
+   "notes": "Impact P6. Tail in room.",
+   "loop": false,
+   "end_frame": null,
+   "role": "drip"
+  },
+  {
+   "id": "BOOTH_FLASH_4",
+   "file": "dry/booth_flash_03.wav",
+   "frame": 715,
+   "pos": [
+    33.2,
+    4.95,
+    1.47
+   ],
+   "gain_db": 2.78,
+   "notes": "Blue flash behind curtain, relay pop.",
+   "loop": false,
+   "end_frame": null,
+   "role": "flash"
+  },
+  {
+   "id": "BOOTH_STRIP",
+   "file": "dry/booth_strip.wav",
+   "frame": 720,
+   "pos": [
+    33.62,
+    4.39,
+    1.08
+   ],
+   "gain_db": 2.9,
+   "notes": "Printer feeds strip, drops it into slot.",
+   "loop": false,
+   "end_frame": 734,
+   "role": "strip"
+  },
+  {
+   "id": "TICK_30",
+   "file": "dry/clock_28.wav",
+   "frame": 721,
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "gain_db": -18.0,
+   "notes": "Stamped hand, ratchet and pawl at +2 frames. Spring, tooth, hand settles.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tick"
+  },
+  {
+   "id": "TICK_31",
+   "file": "dry/clock_29.wav",
+   "frame": 745,
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "gain_db": -18.0,
+   "notes": "Stamped hand, ratchet and pawl at +2 frames. Spring, tooth, hand settles.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tick"
+  },
+  {
+   "id": "TICK_32",
+   "file": "dry/clock_30.wav",
+   "frame": 769,
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "gain_db": -18.0,
+   "notes": "Stamped hand, ratchet and pawl at +2 frames. Spring, tooth, hand settles.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tick"
+  },
+  {
+   "id": "DRIP_08",
+   "file": "dry/drip_07.wav",
+   "frame": 780,
+   "pos": [
+    14.9,
+    2.0,
+    0.003
+   ],
+   "gain_db": -7.39,
+   "notes": "Impact P3. Tail in room.",
+   "loop": false,
+   "end_frame": null,
+   "role": "drip"
+  },
+  {
+   "id": "TICK_33",
+   "file": "dry/clock_31.wav",
+   "frame": 793,
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "gain_db": -18.0,
+   "notes": "Stamped hand, ratchet and pawl at +2 frames. Spring, tooth, hand settles.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tick"
+  },
+  {
+   "id": "TICK_34",
+   "file": "dry/clock_32.wav",
+   "frame": 817,
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "gain_db": -18.0,
+   "notes": "Stamped hand, ratchet and pawl at +2 frames. Spring, tooth, hand settles.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tick"
+  },
+  {
+   "id": "TICK_35",
+   "file": "dry/clock_33.wav",
+   "frame": 841,
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "gain_db": -18.0,
+   "notes": "Stamped hand, ratchet and pawl at +2 frames. Spring, tooth, hand settles.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tick"
+  },
+  {
+   "id": "FOOD_ARROW",
+   "file": "dry/lamp_food_arrow.wav",
+   "frame": 843,
+   "pos": [
+    39.45,
+    6.82,
+    7.44
+   ],
+   "gain_db": -5.5,
+   "notes": "Early FOOD COURT attempts, followed by a steady hold.",
+   "loop": false,
+   "end_frame": null,
+   "role": "arrow"
+  },
+  {
+   "id": "CONTACTOR2",
+   "file": "dry/contactor_01.wav",
+   "frame": 846,
+   "pos": [
+    41.8,
+    7.6,
+    6.4
+   ],
+   "gain_db": 2.0,
+   "notes": "Food court breaker.",
+   "loop": false,
+   "end_frame": null,
+   "role": "contactor"
+  },
+  {
+   "id": "TICK_36",
+   "file": "dry/clock_34.wav",
+   "frame": 865,
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "gain_db": -18.0,
+   "notes": "Stamped hand, ratchet and pawl at +2 frames. Spring, tooth, hand settles.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tick"
+  },
+  {
+   "id": "F1",
+   "file": "dry/bank_on_08.wav",
+   "frame": 875,
+   "pos": [
+    44.5,
+    0.0,
+    9.1
+   ],
+   "gain_db": -3.0,
+   "notes": "Breaker body, primary relay, conduit and fluorescent bus.",
+   "loop": false,
+   "end_frame": null,
+   "role": "bank"
+  },
+  {
+   "id": "F1_N",
+   "file": "dry/lamp_f1_n.wav",
+   "frame": 875,
+   "pos": [
+    44.5,
+    7.2,
+    9.25
+   ],
+   "gain_db": -10.51,
+   "notes": "Warm-up impulses. Food court lights.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tube"
+  },
+  {
+   "id": "F1_N",
+   "file": "dry/ballast_bed_10.wav",
+   "frame": 875,
+   "pos": [
+    44.5,
+    7.2,
+    9.25
+   ],
+   "gain_db": -27.51,
+   "notes": "ballast | continuous until power loss",
+   "loop": true,
+   "end_frame": 1345,
+   "role": "bed"
+  },
+  {
+   "id": "F1_S",
+   "file": "dry/lamp_f1_s.wav",
+   "frame": 877,
+   "pos": [
+    44.5,
+    -7.2,
+    9.25
+   ],
+   "gain_db": -10.93,
+   "notes": "Warm-up impulses. Food court lights.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tube"
+  },
+  {
+   "id": "F1_S",
+   "file": "dry/ballast_bed_00.wav",
+   "frame": 877,
+   "pos": [
+    44.5,
+    -7.2,
+    9.25
+   ],
+   "gain_db": -27.93,
+   "notes": "ballast | continuous until power loss",
+   "loop": true,
+   "end_frame": 1345,
+   "role": "bed"
+  },
+  {
+   "id": "PALM",
+   "file": "dry/lamp_palm.wav",
+   "frame": 885,
+   "pos": [
+    45.6,
+    2.9,
+    6.09
+   ],
+   "gain_db": -3.26,
+   "notes": "Segment breakdown and arc. Pink trunk.",
+   "loop": false,
+   "end_frame": null,
+   "role": "neon"
+  },
+  {
+   "id": "PALM",
+   "file": "dry/neon_bed_04.wav",
+   "frame": 885,
+   "pos": [
+    45.6,
+    2.9,
+    6.09
+   ],
+   "gain_db": -17.56,
+   "notes": "neon | continuous until power loss",
+   "loop": true,
+   "end_frame": 1345,
+   "role": "bed"
+  },
+  {
+   "id": "TICK_37",
+   "file": "dry/clock_35.wav",
+   "frame": 889,
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "gain_db": -18.0,
+   "notes": "Stamped hand, ratchet and pawl at +2 frames. Spring, tooth, hand settles.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tick"
+  },
+  {
+   "id": "FROND_01",
+   "file": "dry/lamp_frond_01_v6f.wav",
+   "frame": 890,
+   "pos": [
+    45.6,
+    2.9,
+    7.9
+   ],
+   "gain_db": -6.62,
+   "notes": "Segment breakdown and arc. Green frond.",
+   "loop": false,
+   "end_frame": null,
+   "role": "neon"
+  },
+  {
+   "id": "FROND_01",
+   "file": "dry/neon_bed_05.wav",
+   "frame": 890,
+   "pos": [
+    45.6,
+    2.9,
+    7.9
+   ],
+   "gain_db": -24.12,
+   "notes": "neon | continuous until power loss",
+   "loop": true,
+   "end_frame": 1345,
+   "role": "bed"
+  },
+  {
+   "id": "FROND_02",
+   "file": "dry/lamp_frond_02_v6f.wav",
+   "frame": 894,
+   "pos": [
+    45.6,
+    2.9,
+    7.9
+   ],
+   "gain_db": -5.41,
+   "notes": "Segment breakdown and arc. Green frond.",
+   "loop": false,
+   "end_frame": null,
+   "role": "neon"
+  },
+  {
+   "id": "FROND_02",
+   "file": "dry/neon_bed_00.wav",
+   "frame": 894,
+   "pos": [
+    45.6,
+    2.9,
+    7.9
+   ],
+   "gain_db": -22.91,
+   "notes": "neon | continuous until power loss",
+   "loop": true,
+   "end_frame": 1345,
+   "role": "bed"
+  },
+  {
+   "id": "FROND_03",
+   "file": "dry/lamp_frond_03_v6f.wav",
+   "frame": 896,
+   "pos": [
+    45.6,
+    2.9,
+    7.9
+   ],
+   "gain_db": -5.45,
+   "notes": "Segment breakdown and arc. Green frond.",
+   "loop": false,
+   "end_frame": null,
+   "role": "neon"
+  },
+  {
+   "id": "FROND_03",
+   "file": "dry/neon_bed_01.wav",
+   "frame": 896,
+   "pos": [
+    45.6,
+    2.9,
+    7.9
+   ],
+   "gain_db": -22.95,
+   "notes": "neon | continuous until power loss",
+   "loop": true,
+   "end_frame": 1345,
+   "role": "bed"
+  },
+  {
+   "id": "DRIP_09",
+   "file": "dry/drip_08.wav",
+   "frame": 897,
+   "pos": [
+    4.78,
+    -0.59,
+    0.003
+   ],
+   "gain_db": -9.78,
+   "notes": "Impact P1. Tail in room.",
+   "loop": false,
+   "end_frame": null,
+   "role": "drip"
+  },
+  {
+   "id": "FROND_04",
+   "file": "dry/lamp_frond_04_v6f.wav",
+   "frame": 900,
+   "pos": [
+    45.6,
+    2.9,
+    7.9
+   ],
+   "gain_db": -6.11,
+   "notes": "Segment breakdown and arc. Green frond.",
+   "loop": false,
+   "end_frame": null,
+   "role": "neon"
+  },
+  {
+   "id": "FROND_04",
+   "file": "dry/neon_bed_02.wav",
+   "frame": 900,
+   "pos": [
+    45.6,
+    2.9,
+    7.9
+   ],
+   "gain_db": -23.61,
+   "notes": "neon | continuous until power loss",
+   "loop": true,
+   "end_frame": 1345,
+   "role": "bed"
+  },
+  {
+   "id": "FROND_05",
+   "file": "dry/lamp_frond_05_v6f.wav",
+   "frame": 905,
+   "pos": [
+    45.6,
+    2.9,
+    7.9
+   ],
+   "gain_db": -6.12,
+   "notes": "Segment breakdown and arc. Green frond.",
+   "loop": false,
+   "end_frame": null,
+   "role": "neon"
+  },
+  {
+   "id": "FROND_05",
+   "file": "dry/neon_bed_03.wav",
+   "frame": 905,
+   "pos": [
+    45.6,
+    2.9,
+    7.9
+   ],
+   "gain_db": -23.62,
+   "notes": "neon | continuous until power loss",
+   "loop": true,
+   "end_frame": 1345,
+   "role": "bed"
+  },
+  {
+   "id": "FROND_06",
+   "file": "dry/lamp_frond_06_v6f.wav",
+   "frame": 909,
+   "pos": [
+    45.6,
+    2.9,
+    7.9
+   ],
+   "gain_db": -6.28,
+   "notes": "Segment breakdown and arc. Green frond.",
+   "loop": false,
+   "end_frame": null,
+   "role": "neon"
+  },
+  {
+   "id": "FROND_06",
+   "file": "dry/neon_bed_04.wav",
+   "frame": 909,
+   "pos": [
+    45.6,
+    2.9,
+    7.9
+   ],
+   "gain_db": -23.78,
+   "notes": "neon | continuous until power loss",
+   "loop": true,
+   "end_frame": 1345,
+   "role": "bed"
+  },
+  {
+   "id": "TICK_38",
+   "file": "dry/clock_36.wav",
+   "frame": 913,
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "gain_db": -18.0,
+   "notes": "Stamped hand, ratchet and pawl at +2 frames. Spring, tooth, hand settles.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tick"
+  },
+  {
+   "id": "FROND_07",
+   "file": "dry/lamp_frond_07_v6f.wav",
+   "frame": 914,
+   "pos": [
+    45.6,
+    2.9,
+    7.9
+   ],
+   "gain_db": -5.57,
+   "notes": "Segment breakdown and arc. Green frond.",
+   "loop": false,
+   "end_frame": null,
+   "role": "neon"
+  },
+  {
+   "id": "FROND_07",
+   "file": "dry/neon_bed_05.wav",
+   "frame": 914,
+   "pos": [
+    45.6,
+    2.9,
+    7.9
+   ],
+   "gain_db": -23.07,
+   "notes": "neon | continuous until power loss",
+   "loop": true,
+   "end_frame": 1345,
+   "role": "bed"
+  },
+  {
+   "id": "FROND_08",
+   "file": "dry/lamp_frond_08_v6f.wav",
+   "frame": 920,
+   "pos": [
+    45.6,
+    2.9,
+    7.9
+   ],
+   "gain_db": -6.05,
+   "notes": "Segment breakdown and arc. Green frond.",
+   "loop": false,
+   "end_frame": null,
+   "role": "neon"
+  },
+  {
+   "id": "FROND_08",
+   "file": "dry/neon_bed_00.wav",
+   "frame": 920,
+   "pos": [
+    45.6,
+    2.9,
+    7.9
+   ],
+   "gain_db": -23.55,
+   "notes": "neon | continuous until power loss",
+   "loop": true,
+   "end_frame": 1345,
+   "role": "bed"
+  },
+  {
+   "id": "MENU_01",
+   "file": "dry/lamp_menu_01_v6.wav",
+   "frame": 923,
+   "pos": [
+    45.5,
+    12.0,
+    7.46
+   ],
+   "gain_db": -0.61,
+   "notes": "Warm-up impulses. Backlit menu.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tube"
+  },
+  {
+   "id": "MENU_01",
+   "file": "dry/ballast_bed_01.wav",
+   "frame": 923,
+   "pos": [
+    45.5,
+    12.0,
+    7.46
+   ],
+   "gain_db": -21.61,
+   "notes": "ballast | continuous until power loss",
+   "loop": true,
+   "end_frame": 1345,
+   "role": "bed"
+  },
+  {
+   "id": "MENU_02",
+   "file": "dry/lamp_menu_02_v6.wav",
+   "frame": 932,
+   "pos": [
+    53.5,
+    12.0,
+    7.46
+   ],
+   "gain_db": -1.68,
+   "notes": "Warm-up impulses. Backlit menu.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tube"
+  },
+  {
+   "id": "MENU_02",
+   "file": "dry/ballast_bed_02.wav",
+   "frame": 932,
+   "pos": [
+    53.5,
+    12.0,
+    7.46
+   ],
+   "gain_db": -22.68,
+   "notes": "ballast | continuous until power loss",
+   "loop": true,
+   "end_frame": 1357,
+   "role": "bed"
+  },
+  {
+   "id": "TICK_39",
+   "file": "dry/clock_37.wav",
+   "frame": 937,
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "gain_db": -18.0,
+   "notes": "Stamped hand, ratchet and pawl at +2 frames. Spring, tooth, hand settles.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tick"
+  },
+  {
+   "id": "MENU_03",
+   "file": "dry/lamp_menu_03_v6.wav",
+   "frame": 946,
+   "pos": [
+    61.5,
+    12.0,
+    7.46
+   ],
+   "gain_db": -1.36,
+   "notes": "Warm-up impulses. Backlit menu.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tube"
+  },
+  {
+   "id": "MENU_03",
+   "file": "dry/ballast_bed_03.wav",
+   "frame": 946,
+   "pos": [
+    61.5,
+    12.0,
+    7.46
+   ],
+   "gain_db": -22.36,
+   "notes": "ballast | continuous until power loss",
+   "loop": true,
+   "end_frame": 1357,
+   "role": "bed"
+  },
+  {
+   "id": "F2",
+   "file": "dry/bank_on_09.wav",
+   "frame": 951,
+   "pos": [
+    50.5,
+    0.0,
+    9.1
+   ],
+   "gain_db": -3.5,
+   "notes": "Breaker body, primary relay, conduit and fluorescent bus.",
+   "loop": false,
+   "end_frame": null,
+   "role": "bank"
+  },
+  {
+   "id": "F2_N",
+   "file": "dry/lamp_f2_n_v6.wav",
+   "frame": 951,
+   "pos": [
+    50.5,
+    7.2,
+    9.25
+   ],
+   "gain_db": -10.66,
+   "notes": "Warm-up impulses. Food court lights.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tube"
+  },
+  {
+   "id": "F2_N",
+   "file": "dry/ballast_bed_04.wav",
+   "frame": 951,
+   "pos": [
+    50.5,
+    7.2,
+    9.25
+   ],
+   "gain_db": -27.66,
+   "notes": "ballast | continuous until power loss",
+   "loop": true,
+   "end_frame": 1357,
+   "role": "bed"
+  },
+  {
+   "id": "F2_S",
+   "file": "dry/lamp_f2_s_v6.wav",
+   "frame": 954,
+   "pos": [
+    50.5,
+    -7.2,
+    9.25
+   ],
+   "gain_db": -11.23,
+   "notes": "Warm-up impulses. Food court lights.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tube"
+  },
+  {
+   "id": "F2_S",
+   "file": "dry/ballast_bed_05.wav",
+   "frame": 954,
+   "pos": [
+    50.5,
+    -7.2,
+    9.25
+   ],
+   "gain_db": -28.23,
+   "notes": "ballast | continuous until power loss",
+   "loop": true,
+   "end_frame": 1357,
+   "role": "bed"
+  },
+  {
+   "id": "MENU_04",
+   "file": "dry/lamp_menu_04_v6.wav",
+   "frame": 960,
+   "pos": [
+    65.5,
+    6.0,
+    7.46
+   ],
+   "gain_db": -1.21,
+   "notes": "Warm-up impulses. Backlit menu.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tube"
+  },
+  {
+   "id": "MENU_04",
+   "file": "dry/ballast_bed_06.wav",
+   "frame": 960,
+   "pos": [
+    65.5,
+    6.0,
+    7.46
+   ],
+   "gain_db": -22.21,
+   "notes": "ballast | continuous until power loss",
+   "loop": true,
+   "end_frame": 1357,
+   "role": "bed"
+  },
+  {
+   "id": "TICK_40",
+   "file": "dry/clock_38.wav",
+   "frame": 961,
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "gain_db": -18.0,
+   "notes": "Stamped hand, ratchet and pawl at +2 frames. Spring, tooth, hand settles.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tick"
+  },
+  {
+   "id": "FAN",
+   "file": "dry/fan.wav",
+   "frame": 970,
+   "pos": [
+    56.5,
+    4.2,
+    8.7
+   ],
+   "gain_db": -3.3,
+   "notes": "Slow fan drags a web.",
+   "loop": false,
+   "end_frame": 1357,
+   "role": "fan"
+  },
+  {
+   "id": "MENU_05",
+   "file": "dry/lamp_menu_05_v6.wav",
+   "frame": 972,
+   "pos": [
+    65.5,
+    -6.0,
+    7.46
+   ],
+   "gain_db": -0.75,
+   "notes": "Warm-up impulses. Buzzing menu.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tube"
+  },
+  {
+   "id": "MENU_05",
+   "file": "dry/bad_choke_bed_00.wav",
+   "frame": 972,
+   "pos": [
+    65.5,
+    -6.0,
+    7.46
+   ],
+   "gain_db": -7.0,
+   "notes": "bad_choke | continuous until power loss",
+   "loop": true,
+   "end_frame": 1357,
+   "role": "bed"
+  },
+  {
+   "id": "DRIP_10",
+   "file": "dry/drip_09.wav",
+   "frame": 977,
+   "pos": [
+    47.35,
+    -1.08,
+    4.803
+   ],
+   "gain_db": -5.66,
+   "notes": "Impact P7. Tail in room.",
+   "loop": false,
+   "end_frame": null,
+   "role": "drip"
+  },
+  {
+   "id": "MENU_06",
+   "file": "dry/lamp_menu_06_v6.wav",
+   "frame": 983,
+   "pos": [
+    61.5,
+    -12.0,
+    7.46
+   ],
+   "gain_db": -0.55,
+   "notes": "Warm-up impulses. Backlit menu.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tube"
+  },
+  {
+   "id": "MENU_06",
+   "file": "dry/ballast_bed_08.wav",
+   "frame": 983,
+   "pos": [
+    61.5,
+    -12.0,
+    7.46
+   ],
+   "gain_db": -21.55,
+   "notes": "ballast | continuous until power loss",
+   "loop": true,
+   "end_frame": 1357,
+   "role": "bed"
+  },
+  {
+   "id": "TICK_41",
+   "file": "dry/clock_39.wav",
+   "frame": 985,
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "gain_db": -18.0,
+   "notes": "Stamped hand, ratchet and pawl at +2 frames. Spring, tooth, hand settles.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tick"
+  },
+  {
+   "id": "MENU_07",
+   "file": "dry/lamp_menu_07_v6.wav",
+   "frame": 993,
+   "pos": [
+    53.5,
+    -12.0,
+    7.46
+   ],
+   "gain_db": -1.29,
+   "notes": "Warm-up impulses. Backlit menu.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tube"
+  },
+  {
+   "id": "MENU_07",
+   "file": "dry/ballast_bed_09.wav",
+   "frame": 993,
+   "pos": [
+    53.5,
+    -12.0,
+    7.46
+   ],
+   "gain_db": -22.29,
+   "notes": "ballast | continuous until power loss",
+   "loop": true,
+   "end_frame": 1357,
+   "role": "bed"
+  },
+  {
+   "id": "MENU_08",
+   "file": "dry/lamp_menu_08_v6.wav",
+   "frame": 1006,
+   "pos": [
+    45.5,
+    -12.0,
+    7.46
+   ],
+   "gain_db": -0.58,
+   "notes": "Warm-up impulses. Backlit menu.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tube"
+  },
+  {
+   "id": "MENU_08",
+   "file": "dry/ballast_bed_10.wav",
+   "frame": 1006,
+   "pos": [
+    45.5,
+    -12.0,
+    7.46
+   ],
+   "gain_db": -21.58,
+   "notes": "ballast | continuous until power loss",
+   "loop": true,
+   "end_frame": 1345,
+   "role": "bed"
+  },
+  {
+   "id": "F3",
+   "file": "dry/bank_on_10.wav",
+   "frame": 1009,
+   "pos": [
+    57.0,
+    0.0,
+    9.1
+   ],
+   "gain_db": -5.0,
+   "notes": "Breaker body, primary relay, conduit and fluorescent bus.",
+   "loop": false,
+   "end_frame": null,
+   "role": "bank"
+  },
+  {
+   "id": "F3_N",
+   "file": "dry/lamp_f3_n_v6.wav",
+   "frame": 1009,
+   "pos": [
+    57.0,
+    7.2,
+    9.25
+   ],
+   "gain_db": -10.44,
+   "notes": "Warm-up impulses. Food court lights.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tube"
+  },
+  {
+   "id": "F3_N",
+   "file": "dry/ballast_bed_00.wav",
+   "frame": 1009,
+   "pos": [
+    57.0,
+    7.2,
+    9.25
+   ],
+   "gain_db": -27.44,
+   "notes": "ballast | continuous until power loss",
+   "loop": true,
+   "end_frame": 1357,
+   "role": "bed"
+  },
+  {
+   "id": "TICK_42",
+   "file": "dry/clock_40.wav",
+   "frame": 1009,
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "gain_db": -18.0,
+   "notes": "Stamped hand, ratchet and pawl at +2 frames. Spring, tooth, hand settles.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tick"
+  },
+  {
+   "id": "F3_S",
+   "file": "dry/lamp_f3_s_v6.wav",
+   "frame": 1012,
+   "pos": [
+    57.0,
+    -7.2,
+    9.25
+   ],
+   "gain_db": -11.41,
+   "notes": "Warm-up impulses. Food court lights.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tube"
+  },
+  {
+   "id": "F3_S",
+   "file": "dry/ballast_bed_01.wav",
+   "frame": 1012,
+   "pos": [
+    57.0,
+    -7.2,
+    9.25
+   ],
+   "gain_db": -28.41,
+   "notes": "ballast | continuous until power loss",
+   "loop": true,
+   "end_frame": 1357,
+   "role": "bed"
+  },
+  {
+   "id": "TICK_43",
+   "file": "dry/clock_41.wav",
+   "frame": 1033,
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "gain_db": -18.0,
+   "notes": "Stamped hand, ratchet and pawl at +2 frames. Spring, tooth, hand settles.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tick"
+  },
+  {
+   "id": "CHAIR_CREAK",
+   "file": "dry/oak_settle.wav",
+   "frame": 1038,
+   "pos": [
+    49.193,
+    8.792,
+    5.562
+   ],
+   "gain_db": -6.0,
+   "notes": "A distant oak chair takes its weight once.",
+   "loop": false,
+   "end_frame": null,
+   "role": "creak"
+  },
+  {
+   "id": "TICK_44",
+   "file": "dry/clock_42.wav",
+   "frame": 1057,
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "gain_db": -18.0,
+   "notes": "Stamped hand, ratchet and pawl at +2 frames. Spring, tooth, hand settles.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tick"
+  },
+  {
+   "id": "TICK_45",
+   "file": "dry/clock_43.wav",
+   "frame": 1081,
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "gain_db": -18.0,
+   "notes": "Stamped hand, ratchet and pawl at +2 frames. Spring, tooth, hand settles.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tick"
+  },
+  {
+   "id": "TABLE_DRIP",
+   "file": "dry/table_drop.wav",
+   "frame": 1098,
+   "pos": [
+    51.031,
+    2.878,
+    5.54
+   ],
+   "gain_db": -12.0,
+   "notes": "One bead hitting dry laminate.",
+   "loop": false,
+   "end_frame": null,
+   "role": "drip"
+  },
+  {
+   "id": "TICK_46",
+   "file": "dry/clock_44.wav",
+   "frame": 1105,
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "gain_db": -18.0,
+   "notes": "Stamped hand, ratchet and pawl at +2 frames. Spring, tooth, hand settles.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tick"
+  },
+  {
+   "id": "DRIP_11",
+   "file": "dry/drip_10.wav",
+   "frame": 1118,
+   "pos": [
+    47.35,
+    -1.08,
+    4.803
+   ],
+   "gain_db": -9.06,
+   "notes": "Impact P7. Tail in room.",
+   "loop": false,
+   "end_frame": null,
+   "role": "drip"
+  },
+  {
+   "id": "TICK_47",
+   "file": "dry/clock_45.wav",
+   "frame": 1129,
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "gain_db": -18.0,
+   "notes": "Stamped hand, ratchet and pawl at +2 frames. Spring, tooth, hand settles.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tick"
+  },
+  {
+   "id": "TICK_48",
+   "file": "dry/clock_46.wav",
+   "frame": 1153,
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "gain_db": -18.0,
+   "notes": "Stamped hand, ratchet and pawl at +2 frames. Spring, tooth, hand settles.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tick"
+  },
+  {
+   "id": "TICK_49",
+   "file": "dry/clock_47.wav",
+   "frame": 1177,
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "gain_db": -18.0,
+   "notes": "Stamped hand, ratchet and pawl at +2 frames. Spring, tooth, hand settles.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tick"
+  },
+  {
+   "id": "TICK_50",
+   "file": "dry/clock_48.wav",
+   "frame": 1201,
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "gain_db": -18.0,
+   "notes": "Stamped hand, ratchet and pawl at +2 frames. Spring, tooth, hand settles.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tick"
+  },
+  {
+   "id": "TICK_51",
+   "file": "dry/clock_49.wav",
+   "frame": 1225,
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "gain_db": -18.0,
+   "notes": "Stamped hand, ratchet and pawl at +2 frames. Spring, tooth, hand settles.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tick"
+  },
+  {
+   "id": "CUP_PAPER",
+   "file": "dry/cup_seam.wav",
+   "frame": 1233,
+   "pos": [
+    51.5,
+    -1.2,
+    5.61
+   ],
+   "gain_db": -23.7,
+   "notes": "Paper flexes at hot seam.",
+   "loop": false,
+   "end_frame": 1240,
+   "role": "paper"
+  },
+  {
+   "id": "OFF_WEST",
+   "file": "dry/bank_off_00.wav",
+   "frame": 1249,
+   "pos": [
+    -15.5,
+    0.0,
+    9.1
+   ],
+   "gain_db": 5.0,
+   "notes": "Cabinet drops out. Split food circuits share one ripple.",
+   "loop": false,
+   "end_frame": null,
+   "role": "bank_off"
+  },
+  {
+   "id": "RING_01",
+   "file": "dry/coffee_00.wav",
+   "frame": 1249,
+   "pos": [
+    51.5,
+    -1.2,
+    5.623
+   ],
+   "gain_db": -25.64,
+   "notes": "One fine coffee wave. WEST",
+   "loop": false,
+   "end_frame": null,
+   "role": "ring"
+  },
+  {
+   "id": "TICK_52",
+   "file": "dry/clock_50.wav",
+   "frame": 1249,
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "gain_db": -18.0,
+   "notes": "Stamped hand, ratchet and pawl at +2 frames. Spring, tooth, hand settles.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tick"
+  },
+  {
+   "id": "OFF_COURT",
+   "file": "dry/bank_off_01.wav",
+   "frame": 1261,
+   "pos": [
+    -1.5,
+    0.0,
+    9.1
+   ],
+   "gain_db": 4.8,
+   "notes": "Cabinet drops out. Split food circuits share one ripple.",
+   "loop": false,
+   "end_frame": null,
+   "role": "bank_off"
+  },
+  {
+   "id": "RING_02",
+   "file": "dry/coffee_01.wav",
+   "frame": 1261,
+   "pos": [
+    51.5,
+    -1.2,
+    5.623
+   ],
+   "gain_db": -26.13,
+   "notes": "One fine coffee wave. COURT",
+   "loop": false,
+   "end_frame": null,
+   "role": "ring"
+  },
+  {
+   "id": "OFF_B1",
+   "file": "dry/bank_off_02.wav",
+   "frame": 1273,
+   "pos": [
+    9.5,
+    0.0,
+    9.1
+   ],
+   "gain_db": 4.6,
+   "notes": "Cabinet drops out. Split food circuits share one ripple.",
+   "loop": false,
+   "end_frame": null,
+   "role": "bank_off"
+  },
+  {
+   "id": "RING_03",
+   "file": "dry/coffee_02.wav",
+   "frame": 1273,
+   "pos": [
+    51.5,
+    -1.2,
+    5.623
+   ],
+   "gain_db": -25.48,
+   "notes": "One fine coffee wave. B1",
+   "loop": false,
+   "end_frame": null,
+   "role": "ring"
+  },
+  {
+   "id": "TICK_53",
+   "file": "dry/clock_51.wav",
+   "frame": 1273,
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "gain_db": -18.0,
+   "notes": "Stamped hand, ratchet and pawl at +2 frames. Spring, tooth, hand settles.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tick"
+  },
+  {
+   "id": "DRIP_12",
+   "file": "dry/drip_11.wav",
+   "frame": 1277,
+   "pos": [
+    47.35,
+    -1.08,
+    4.803
+   ],
+   "gain_db": -9.38,
+   "notes": "Impact P7. Tail in room.",
+   "loop": false,
+   "end_frame": null,
+   "role": "drip"
+  },
+  {
+   "id": "OFF_B2",
+   "file": "dry/bank_off_03.wav",
+   "frame": 1285,
+   "pos": [
+    13.5,
+    0.0,
+    9.1
+   ],
+   "gain_db": 4.3,
+   "notes": "Cabinet drops out. Split food circuits share one ripple.",
+   "loop": false,
+   "end_frame": null,
+   "role": "bank_off"
+  },
+  {
+   "id": "RING_04",
+   "file": "dry/coffee_03.wav",
+   "frame": 1285,
+   "pos": [
+    51.5,
+    -1.2,
+    5.623
+   ],
+   "gain_db": -26.13,
+   "notes": "One fine coffee wave. B2",
+   "loop": false,
+   "end_frame": null,
+   "role": "ring"
+  },
+  {
+   "id": "OFF_B3",
+   "file": "dry/bank_off_04.wav",
+   "frame": 1297,
+   "pos": [
+    17.5,
+    0.0,
+    9.1
+   ],
+   "gain_db": 4.0,
+   "notes": "Cabinet drops out. Split food circuits share one ripple.",
+   "loop": false,
+   "end_frame": null,
+   "role": "bank_off"
+  },
+  {
+   "id": "RING_05",
+   "file": "dry/coffee_04.wav",
+   "frame": 1297,
+   "pos": [
+    51.5,
+    -1.2,
+    5.623
+   ],
+   "gain_db": -25.55,
+   "notes": "One fine coffee wave. B3",
+   "loop": false,
+   "end_frame": null,
+   "role": "ring"
+  },
+  {
+   "id": "TICK_54",
+   "file": "dry/clock_52.wav",
+   "frame": 1297,
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "gain_db": -18.0,
+   "notes": "Stamped hand, ratchet and pawl at +2 frames. Spring, tooth, hand settles.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tick"
+  },
+  {
+   "id": "OFF_B4",
+   "file": "dry/bank_off_05.wav",
+   "frame": 1309,
+   "pos": [
+    21.5,
+    0.0,
+    9.1
+   ],
+   "gain_db": 3.8,
+   "notes": "Cabinet drops out. Split food circuits share one ripple.",
+   "loop": false,
+   "end_frame": null,
+   "role": "bank_off"
+  },
+  {
+   "id": "RING_06",
+   "file": "dry/coffee_05.wav",
+   "frame": 1309,
+   "pos": [
+    51.5,
+    -1.2,
+    5.623
+   ],
+   "gain_db": -25.85,
+   "notes": "One fine coffee wave. B4",
+   "loop": false,
+   "end_frame": null,
+   "role": "ring"
+  },
+  {
+   "id": "OFF_B5",
+   "file": "dry/bank_off_06.wav",
+   "frame": 1321,
+   "pos": [
+    25.5,
+    0.0,
+    9.1
+   ],
+   "gain_db": 3.3,
+   "notes": "Cabinet drops out. Split food circuits share one ripple.",
+   "loop": false,
+   "end_frame": null,
+   "role": "bank_off"
+  },
+  {
+   "id": "RING_07",
+   "file": "dry/coffee_06.wav",
+   "frame": 1321,
+   "pos": [
+    51.5,
+    -1.2,
+    5.623
+   ],
+   "gain_db": -25.15,
+   "notes": "One fine coffee wave. B5",
+   "loop": false,
+   "end_frame": null,
+   "role": "ring"
+  },
+  {
+   "id": "TICK_55",
+   "file": "dry/clock_53.wav",
+   "frame": 1321,
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "gain_db": -18.0,
+   "notes": "Stamped hand, ratchet and pawl at +2 frames. Spring, tooth, hand settles.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tick"
+  },
+  {
+   "id": "OFF_ESC",
+   "file": "dry/bank_off_07.wav",
+   "frame": 1333,
+   "pos": [
+    33.5,
+    0.0,
+    9.1
+   ],
+   "gain_db": 2.1,
+   "notes": "Cabinet drops out. Split food circuits share one ripple.",
+   "loop": false,
+   "end_frame": null,
+   "role": "bank_off"
+  },
+  {
+   "id": "RING_08",
+   "file": "dry/coffee_07.wav",
+   "frame": 1333,
+   "pos": [
+    51.5,
+    -1.2,
+    5.623
+   ],
+   "gain_db": -26.24,
+   "notes": "One fine coffee wave. ESC",
+   "loop": false,
+   "end_frame": null,
+   "role": "ring"
+  },
+  {
+   "id": "OFF_F1",
+   "file": "dry/bank_off_08.wav",
+   "frame": 1345,
+   "pos": [
+    44.5,
+    0.0,
+    9.1
+   ],
+   "gain_db": -2.5,
+   "notes": "Cabinet drops out. Split food circuits share one ripple.",
+   "loop": false,
+   "end_frame": null,
+   "role": "bank_off"
+  },
+  {
+   "id": "RING_09",
+   "file": "dry/coffee_08.wav",
+   "frame": 1345,
+   "pos": [
+    51.5,
+    -1.2,
+    5.623
+   ],
+   "gain_db": -25.18,
+   "notes": "One fine coffee wave. F1",
+   "loop": false,
+   "end_frame": null,
+   "role": "ring"
+  },
+  {
+   "id": "TICK_56",
+   "file": "dry/clock_54.wav",
+   "frame": 1345,
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "gain_db": -18.0,
+   "notes": "Stamped hand, ratchet and pawl at +2 frames. Spring, tooth, hand settles.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tick"
+  },
+  {
+   "id": "OFF_F2",
+   "file": "dry/bank_off_09.wav",
+   "frame": 1357,
+   "pos": [
+    50.5,
+    0.0,
+    9.1
+   ],
+   "gain_db": -8.0,
+   "notes": "Cabinet drops out. Split food circuits share one ripple.",
+   "loop": false,
+   "end_frame": null,
+   "role": "bank_off"
+  },
+  {
+   "id": "OFF_F3",
+   "file": "dry/bank_off_10.wav",
+   "frame": 1357,
+   "pos": [
+    57.0,
+    0.0,
+    9.1
+   ],
+   "gain_db": -17.0,
+   "notes": "Cabinet drops out. Split food circuits share one ripple.",
+   "loop": false,
+   "end_frame": null,
+   "role": "bank_off"
+  },
+  {
+   "id": "RING_10",
+   "file": "dry/coffee_09.wav",
+   "frame": 1357,
+   "pos": [
+    51.5,
+    -1.2,
+    5.623
+   ],
+   "gain_db": -26.22,
+   "notes": "One fine coffee wave. F2, F3",
+   "loop": false,
+   "end_frame": null,
+   "role": "ring"
+  },
+  {
+   "id": "TICK_57",
+   "file": "dry/clock_55.wav",
+   "frame": 1369,
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "gain_db": -1.0,
+   "notes": "Stamped hand, ratchet and pawl at +2 frames. Final three ticks, heard from food court.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tick"
+  },
+  {
+   "id": "TICK_58",
+   "file": "dry/clock_56.wav",
+   "frame": 1393,
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "gain_db": -1.0,
+   "notes": "Stamped hand, ratchet and pawl at +2 frames. Final three ticks, heard from food court.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tick"
+  },
+  {
+   "id": "TICK_59",
+   "file": "dry/clock_57.wav",
+   "frame": 1417,
+   "pos": [
+    0.0,
+    0.0,
+    3.4
+   ],
+   "gain_db": -1.0,
+   "notes": "Single damped latch. No return contact.",
+   "loop": false,
+   "end_frame": null,
+   "role": "tick"
+  }
+ ]
+}

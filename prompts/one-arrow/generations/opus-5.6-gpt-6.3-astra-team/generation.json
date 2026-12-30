@@ -1,0 +1,80 @@
+{
+  "label": "Claude Opus 5.6 + GPT-6.3 Astra (agent team)",
+  "model_requested": "Claude Opus 5.6 (orchestrator and 10 agents) and GPT-6.3 Astra (1 agent, sound)",
+  "model_reported": [
+    "claude-opus-5-6",
+    "gpt-6.3-astra"
+  ],
+  "harness": "Claude Code 2.1.354 and Codex 0.180.0 via T3 Code, one orchestrator and 11 delegated agents",
+  "reasoning_effort": "xhigh",
+  "date": "2026-12-24",
+  "timeline_local": {
+    "started": "2026-12-24T18:13-06:00",
+    "all_agents_started": "2026-12-24T18:21-06:00",
+    "final_render_started": "2026-12-24T22:05-06:00",
+    "last_frame_rendered": "2026-12-25T03:33-06:00",
+    "film_delivered": "2026-12-25T03:44-06:00"
+  },
+  "build_time_minutes": 571,
+  "time_limit_minutes": 706,
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "blender": "5.2.1 LTS, background mode only",
+  "renderer": "Blender Cycles (OptiX), OpenImageDenoise, adaptive sampling: 96 samples, 192 for the last two scenes",
+  "agent_count": 12,
+  "agents": {
+    "claude-opus-5-6": [
+      "orchestrator",
+      "ASM",
+      "CAM",
+      "LOOK",
+      "ARROW",
+      "ARCHER",
+      "POSE",
+      "ARMY",
+      "CATCH",
+      "FIRE",
+      "WORLD"
+    ],
+    "gpt-6.3-astra": [
+      "SOUND"
+    ]
+  },
+  "follow_up_messages": [],
+  "api_cost_usd": 540.31,
+  "tokens": {
+    "orchestrator_opus": {
+      "input": 1608,
+      "cache_write_1h": 1251527,
+      "cache_read": 126102112,
+      "output": 240218,
+      "api_cost_usd": 40.04
+    },
+    "agents_1_to_10_opus": {
+      "input": 9292,
+      "cache_write_1h": 17756233,
+      "cache_read": 1020544953,
+      "output": 4984447,
+      "api_cost_usd": 445.88
+    },
+    "agent_11_astra": {
+      "input": 103953938,
+      "input_cached": 103190521,
+      "output": 175076,
+      "api_cost_usd": 54.39
+    },
+    "note": "From the go message to delivery, counted from the session logs. For Astra, input includes the cached part. Finding the idea and the shot plan are not included."
+  },
+  "price_basis": "List prices. Claude Opus 5.6: $4 / 1M input, $20 / 1M output, $8 / 1M one-hour cache write, $0.20 / 1M cache read. GPT-6.3 Astra: $8 / 1M input, $0.40 / 1M cached input, $40 / 1M output",
+  "video": {
+    "file": "one-arrow.mp4",
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "frames": 864,
+    "duration_seconds": 36.0,
+    "codec": "h264 High, yuv420p, BT.709, two-pass about 20 Mbit/s, copy of the 165 MB film in the release",
+    "audio": "aac 48 kHz stereo, -14.0 LUFS, copied unchanged",
+    "size_bytes": 93047624
+  },
+  "notes": "Build time is wall-clock time from the go message to the delivered film, with all rendering. Local paths in the prompts and scripts are replaced with placeholders. The full-quality films, all eleven Blender scenes and the sound files are a separate download: https://github.com/RezAIT00/agent-demos/releases/tag/one-arrow-scene"
+}

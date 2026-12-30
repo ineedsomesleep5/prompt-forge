@@ -1,0 +1,1 @@
+date +%T; for f in tmp/locks/res-*; do v=$(cat $f 2>/dev/null); [ "$v" != "0" ] && echo -n "$(basename $f):$v  "; done; echo; ls tmp/locks | grep wait | sed 's/_.*//' | sort | uniq -c | tr '\n' ' '; tail -3 tmp/qlog.csv | cut -c1-120

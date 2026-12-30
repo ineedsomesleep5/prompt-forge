@@ -1,0 +1,206 @@
+"""ARMY layout: where every man, spear, banner stands. venv/Scripts/python.exe work/ARMY/layout.py  ->  core/army_layout.npz (read by core/army.py, same in every section)
+Everything seeded. Facing: model looks +X at yaw 0. Units m, rad."""
+import sys, os, json, math, numpy as np; sys.path.insert(0, 'core'); import path as PA; from ground import ground_z as GZ; import firetable as FT
+R = np.random.default_rng; ST = os.environ.get('ARMY_STAGE'); D_ = 'work/ARMY/stage/' if ST else 'core/'; meta = json.load(open(D_ + 'army_meta.json')); SOL = meta["soldiers"]; SPE = [dict(kind="spear") | s for s in meta["spears"]]; FLG = meta["flags"]
+try:
+    d = d_film = json.load(open('core/cams/FILM.json')); C = np.array([e["loc"] for e in sorted(d["f"], key=lambda e: e["n"])], float); FR = np.array(sorted(e["n"] for e in d["f"])); print("camera from FILM.json", len(C))
+except Exception as e: print("no camera file, using the arrow path", e); FR = np.arange(1, 865); C = np.array([PA.tip(f) for f in FR]) + [-.35, 0, .12]
+A_ = np.array([PA.tip(f) for f in range(1, 865)]); ARR = np.concatenate([A_, A_ - [.9, 0, 0]])
+def noise2(p, seed, f):
+    r = R(seed); g = r.random((64, 64)); q = np.asarray(p) * f + 100; i = np.floor(q).astype(int); t = q - i; t = t * t * (3 - 2 * t); a = lambda x, y: g[(i[:, 0] + x) % 64, (i[:, 1] + y) % 64]
+    return (a(0, 0) * (1 - t[:, 0]) + a(1, 0) * t[:, 0]) * (1 - t[:, 1]) + (a(0, 1) * (1 - t[:, 0]) + a(1, 1) * t[:, 0]) * t[:, 1]
+def dart(lo, hi, n, rad, seed, keep=None):
+    """random points with a local minimum distance rad(p); no grid"""
+    r = R(seed); P = r.uniform(lo, hi, (n, 2)); rd = rad(P); 
+    if keep is not None: k = keep(P, r); P, rd = P[k], rd[k]
+    cell = {}; out = []; s = 1.2
+    for p, q in zip(P, rd):
+        i = (int(p[0] // s), int(p[1] // s)); ok = True
+        for a in (-1, 0, 1):
+            for b in (-1, 0, 1):
+                for w in cell.get((i[0] + a, i[1] + b), ()):
+                    if (w[0] - p[0]) ** 2 + (w[1] - p[1]) ** 2 < max(q, w[2]) ** 2: ok = False; break
+                if not ok: break
+            if not ok: break
+        if ok: cell.setdefault(i, []).append((p[0], p[1], q)); out.append(p)
+    return np.array(out)
+def rot(yaw): c, s = np.cos(yaw), np.sin(yaw); return np.array([[c, -s, 0], [s, c, 0], [0, 0, 1.]])
+def seg_dist(a, b, Q):
+    """smallest distance of points Q to segment ab"""
+    d = b - a; t = np.clip(((Q - a) @ d) / (d @ d), 0, 1); return np.linalg.norm(Q - a - t[:, None] * d, axis=1)
+men, spears, flags = [], [], []      # rows
+KSP = [i for i, s in enumerate(SPE) if s['kind'] == 'spear']; KTO = [i for i, s in enumerate(SPE) if s['kind'] == 'torch']; KSA = {sd: [i for i, s in enumerate(SPE) if s['kind'] == 'sashi' and s['side'] == sd] for sd in 'AB'}
+def by_pose(names, side): return [i for i, s in enumerate(SOL) if s["pose"] in names and s["side"] in (side, "*")]
+def put(p, yaw, v, r, h=None, spear=None, clear=(.34, .15, .30, .15), amp=1., b_=None, sashi=None, turn=None):
+    """try to place soldier variant v; False if he or his spear would touch the camera or the arrow. clear = body-cam, body-arrow, spear-cam, spear-arrow"""
+    s = SOL[v]; h = h or r.normal(1.0, .035); h = float(np.clip(h, .92, 1.08)); M = rot(yaw); near = abs(p[1]) < 5; g0 = np.array([p[0], p[1], float(GZ(p[0], p[1]))]); new = []
+    if near:
+        hd = M @ (np.array(s.get("hat", (0, 0, 1.76))) * h) + g0; lean = hd[2] - .02
+        for Q, m in ((C, clear[0]), (ARR, clear[1])):
+            q = np.linalg.norm(Q[:, :2] - hd[:2], axis=1); dz = Q[:, 2] - lean; dist = np.where(dz > .08, np.hypot(np.maximum(q - .20, 0), dz - .08), np.maximum(q - .30, 0))
+            if dist.min() < m: return False
+    def add(g, d, k, bb, tn, cl):
+        L = SPE[k]["len"]; w = g0 + g
+        if near:
+            a0, a1 = w - d * bb, w + d * (L - bb); pad = 1.9 if SPE[k]["kind"] == "sashi" else 0
+            if seg_dist(a0, a1, C).min() < cl[0] + pad or seg_dist(a0, a1, ARR).min() < cl[1] + min(pad, .4): return False
+        new.append((p[0], p[1], *g, *d, bb, k, tn)); return True
+    if s.get("spear"):
+        d = M @ np.array(s["spear"]["dir"]); d = d + r.normal(0, .03, 3) * [1, 1, 0] * (b_ is None); d /= np.linalg.norm(d); k = spear if spear is not None else int(KSP[r.integers(len(KSP))])
+        if not add(M @ np.array(s["spear"]["grip"]) * h, d, k, b_ if b_ is not None else s["spear"]["b"] * h, r.random() * 6.283 if turn is None else turn, clear[2:]): return False
+    ks = KSA[s["side"]]
+    if ks and (r.random() < .13 if sashi is None else sashi) and s["pose"] not in ("FALL", "BLOCK", "DRAW", "NOCK", "DOWN", "CRAWL"): d = M @ np.array(s["back"]["d"]); add(M @ np.array(s["back"]["p"]) * h, d / np.linalg.norm(d), int(ks[r.integers(len(ks))]), .34, 100 + r.normal(0, .45), (.05, .05))
+    m = len(men); men.append((p[0], p[1], yaw, h, v, r.random() * 6.283, r.uniform(.5, 1.5) * amp, r.uniform(1.6, 4.2), r.random(), 0 if s["side"] == "B" else 1)); spears.extend((*x, m) for x in new)
+    return True
+taken = []      # men placed by hand; the crowd keeps .55 m away
+def free(P): 
+    for q in taken: P = P[np.hypot(P[:, 0] - q[0], P[:, 1] - q[1]) > .56]
+    return P
+def by_hand(target, yaw, pose, side, r, off=(0, 0), **k):
+    """man whose shaft passes exactly through the world point target"""
+    v = [i for i in by_pose([pose], side)]; v = int(v[r.integers(len(v))]); s = SOL[v]; M = rot(yaw); h = 1.; g = M @ np.array(s["spear"]["grip"]); d = M @ np.array(s["spear"]["dir"]); z = float(GZ(target[0], target[1])); t = (target[2] - z - g[2]) / d[2]; p = np.array(target[:2]) - (g + d * t)[:2]
+    ok = put(p, yaw, v, r, h=h, **k); 
+    if ok: taken.append(p)
+    return ok, p, t
+def crowd(P, face, mix, side, seed, amp=1., spread=.17):
+    r = R(seed); names = list(mix); pr = np.array([mix[n] for n in names], float); pr /= pr.sum(); last = {}
+    for p in P[np.argsort(np.hypot(P[:, 1], 0))]:
+        for _ in range(11):
+            nm = names[r.choice(len(names), p=pr)]; vs = by_pose([nm], side)
+            if not vs: continue
+            v = int(vs[r.integers(len(vs))]); key = (int(p[0] // 1.6), int(p[1] // 1.6))
+            of = SOL[v]["outfit"]; nb = [w for a in (-1, 0, 1) for b in (-1, 0, 1) for w in last.get((key[0] + a, key[1] + b), ())]
+            if _ < 7 and any(w == v or (of["back"] == "mino" and SOL[w]["outfit"]["back"] == "mino" and r.random() < .85) or (of["hat"], of["back"]) == (SOL[w]["outfit"]["hat"], SOL[w]["outfit"]["back"]) for w in nb): continue      # no twins next to each other
+            if put(p, face + r.normal(0, spread) + (r.uniform(-1.1, 1.1) if r.random() < .06 else 0), v, r, amp=amp): last.setdefault(key, []).append(v); break
+near = lambda P, a, b, w: np.interp(np.hypot(P[:, 1], 0), [0, w], [a, b])
+# ------------------------------------------------ shafts that pass the lens on purpose (frame, side +1 = +Y = left, distance), and the torch bearers
+r = R(7); cam = lambda f: C[int(np.argmin(np.abs(FR - f)))]
+atx = lambda X: C[int(np.argmin(np.abs(C[:, 0] - X) + (FR > 330) * 99))]
+for X, sd, dist, pose, yaw, tilt in ((7.5, 1, .30, "COLD", -.2, 0), (9.2, -1, .40, "TURN", .15, 0), (10.8, -1, .26, "LEAN", .2, 0), (12.2, 1, .38, "BRACE", -.3, 0), (13.5, 1, .15, "SLANT", .9, 1), (14.9, -1, .36, "COLD", .1, 0), (16.2, -1, .28, "PORT", -.2, 0), (17.6, 1, .42, "TURN", .2, 0), (19.0, 1, .24, "BRACE", .3, 0), (20.3, -1, .38, "SHOUT", -.1, 0), (21.5, -1, .28, "SLANT", -.8, 1), (22.9, 1, .36, "COLD", .25, 0)):
+    c = atx(X); done = False
+    for dd in (0, .03, .06, .10):
+        for dx in (0, .15, -.15, .3, -.3, .5):
+            for ya in (yaw, yaw + .4, yaw - .4, yaw + .8, yaw - .8, yaw + 1.2, yaw - 1.2):
+                ok, p, t = by_hand(c + [dx, sd * (dist + dd), .03], ya, pose, "B", r, clear=(.13, .10, dist - .04, .10), sashi=False)
+                if ok: done = True; break
+            if done: break
+        if done: break
+    print("pass x", X, "f", int(FR[int(np.argmin(np.abs(C[:, 0] - X)))]), "left" if sd > 0 else "right", round(dist + dd, 2), pose, "ok" if done else "!! no place")
+for n in [k for k in FT.FIRES if FT.FIRES[k]["kind"] == "torch"]:
+    T = np.array(FT.FIRES[n]["at"], float); sd = "A" if T[0] > 60 else "B"; yaw = math.pi if sd == "A" else 0.; done = False
+    for pose in (("PORT", "TURN", "COLD") if len(KTO) else ()):
+        for ya in np.linspace(-.9, .9, 7):
+            v = int(by_pose([pose], sd)[0]); s = SOL[v]; M = rot(yaw + ya); g = M @ np.array(s["spear"]["grip"]); d = M @ np.array(s["spear"]["dir"]); z = float(GZ(T[0], T[1])); t = (T[2] + .03 - z - g[2]) / d[2]; L = SPE[KTO[0]]["len"]
+            if put(T[:2] - (g + d * t)[:2], yaw + ya, v, r, h=1., spear=int(KTO[int(n[1]) % len(KTO)]), b_=L - t, sashi=False, clear=(.2, .15, .25, .15)): done = True; taken.append(T[:2] - (g + d * t)[:2]); break
+        if done: break
+    print("torch", n, T.round(2), "ok" if done else "!! no man")
+# ------------------------------------------------ riders: officers above the hats (B, silhouettes against the fire) and before A's line
+r = R(171)
+for side, pts in (("B", ((13.4, 6.9), (14.9, 8.3), (19.6, -7.6), (21.3, 9.8), (22.2, -11.5), (9.5, -12.5), (17.0, 15.5), (12.0, 21.), (20.5, -21.), (-13.5, 9.5), (-15.2, 11.))), ("A", ((84.9, 7.1), (86.2, -7.8), (78.5, 16.2), (77.6, 19.), (79.2, -20.6), (81.2, 9.4), (80.1, 11.8), (82.0, 14.1), (81.0, -12.2), (79.6, -14.6), (82.4, 23.), (81.5, -26.), (80.8, -28.5), (90., 7.5), (93., -9.), (97., 14.), (101., -16.), (88., 33.), (91., -36.), (104., 9.)))):
+    last = -1
+    for x, y in pts:
+        vs = [v for v in by_pose(["RIDE", "RIDE2"], side) if v != last]
+        if not vs: continue
+        v = int(vs[r.integers(len(vs))]); last = v
+        if put(np.array([x, y]) + r.normal(0, .3, 2), (0 if side == "B" else math.pi) + r.normal(0, .28), v, r, amp=.5, sashi=r.random() < .5): taken += [np.array([x + d, y + e]) for d in (-.75, -.25, .25, .75) for e in (-.25, .25)]
+# ------------------------------------------------ B's army, backs to us
+def keepB(P, r):
+    g = noise2(P, 5, .16); g2 = noise2(P, 9, .055); lane = np.interp(P[:, 0], [3, 8, 11, 23, 24.6], [1.0, .75, .0, .0, 1.3]); back = 3.0 + np.interp(np.abs(P[:, 1]), [2, 6], [0, 1]) * 4.2 * noise2(np.c_[P[:, 1], P[:, 1] * 0], 8, .26); front = 23.9 + 1.7 * (noise2(np.c_[P[:, 1], P[:, 1] * 0], 3, .22) - .5) * 2
+    y = np.abs(P[:, 1]); return (y > lane) & (P[:, 0] < front) & (P[:, 0] > back) & (r.random(len(P)) < np.where(y < 5, .97, np.clip((g - .22) * 5, 0, 1) * np.clip((g2 - .20) * 7, 0, 1)))
+PB = dart((3.0, -64), (25.6, 64), 60000, lambda P: np.interp(np.abs(P[:, 1]), [0, 6, 64], [.66, .72, .95]), 11, keepB)
+crowd(free(PB), 0., dict(BRACE=.22, LEAN=.12, TURN=.10, SHOUT=.13, STEP=.13, COLD=.12, PORT=.12, SLANT=.06), "B", 21)
+nB = len(men)
+# front rank lowers its spears
+# ------------------------------------------------ archers beside and behind B
+r = R(31); P = dart((-9, -34), (2.4, 34), 900, lambda P: np.full(len(P), 1.5), 32, lambda P, r: (np.abs(P[:, 1]) > np.interp(P[:, 0], [-9, -3, 2.4], [1.3, 2.4, 3.4])) & (r.random(len(P)) < .5))
+crowd(free(P), 0., dict(DRAW=.6, NOCK=.4), "B", 33)
+P = dart((-28, -40), (-9, 40), 500, lambda P: np.full(len(P), 2.2), 34, lambda P, r: r.random(len(P)) < .6 * noise2(P, 35, .1)); crowd(free(P), 0., dict(NOCK=.2, TURN=.3, COLD=.3, LEAN=.2, STEP=.2), "B", 36, spread=.6)
+nB2 = len(men)
+# ------------------------------------------------ the melee behind the hero fighters: pairs
+P = dart((26.5, -62), (46.5, 62), 5000, lambda P: np.interp(np.abs(P[:, 1]), [5, 30, 62], [2.3, 2.1, 2.3]), 41, lambda P, r: (np.abs(P[:, 1]) > np.interp(P[:, 0], [26, 30, 44, 47], [6., 6.4, 6.4, 5.])) & (r.random(len(P)) < np.clip((noise2(P, 42, .12) - .12) * 4, 0, 1)))
+r = R(43); PR = [("CUT", "GUARD", 1.35), ("CUT", "BLOCK", 1.3), ("THRUST", "GUARD", 2.3), ("THRUST", "FALL", 2.2), ("BEAT", "SLANT", 3.0), ("CHARGE", "SLANT", 3.2), ("GUARD", "GUARD", 1.5), ("CUT", "FALL", 1.4), ("BEAT", "BLOCK", 2.4), ("CHARGE", "FALL", 2.4)]
+for p in P:
+    a, b, dist = PR[r.integers(len(PR))]; s = "B" if r.random() < .5 else "A"; o = "A" if s == "B" else "B"; yaw = (0 if s == "B" else math.pi) + r.normal(0, .55); d = np.array([math.cos(yaw), math.sin(yaw)]) * dist * r.uniform(.9, 1.1) / 2
+    va, vb = by_pose([a], s), by_pose([b], o)
+    if va: put(p - d, yaw, int(r.choice(va)), r, amp=2.5)
+    if vb: put(p + d, yaw + math.pi + r.normal(0, .2), int(r.choice(vb)), r, amp=2.5)
+# the ring round the hero fighters, |y| 1.8..10.5: pairs that face each other across the lane, runners, men down. Nothing within 1 m of the path.
+FG = json.load(open('core/fighters.json'))["groups"]; HERO = np.array([[G["x"] + m[3] * math.cos(math.radians(G["rot"])) - m[4] * math.sin(math.radians(G["rot"])), G["y"] + m[3] * math.sin(math.radians(G["rot"])) + m[4] * math.cos(math.radians(G["rot"]))] for G in FG.values() for m in G["members"].values()])
+FIR = np.array([v["at"][:2] for v in FT.FIRES.values() if v["kind"] == "wood"]); here = []; reach = dict(THRUST=2.6, CHARGE=2.6, SLANT=2.6, RUN=2.4, CUT=1.5, GUARD=1.5, BEAT=1.6, KNEE=1.1)
+def ok_at(p, yaw, pose, gap=1.0):
+    q = p + np.array([math.cos(yaw), math.sin(yaw)]) * reach.get(pose, .9)
+    return abs(p[1]) > 1.55 and (min(abs(p[1]), abs(q[1])) > 1.05 and p[1] * q[1] > 0) and np.hypot(*(HERO - p).T).min() > gap and np.hypot(*(HERO - (p + q) / 2).T).min() > .75 and np.hypot(*(FIR - p).T).min() > 1.7 and (not here or np.hypot(*(np.array(here) - p).T).min() > .85)
+def one(p, yaw, pose, side, r):
+    vs = by_pose([pose], side)
+    if vs and ok_at(p, yaw, pose) and put(p, yaw, int(r.choice(vs)), r, amp=2.5, clear=(.5, .5, .45, .45), sashi=r.random() < .18): here.append(p); return True
+    return False
+PR2 = PR + [("CUT", "DOWN", 1.35), ("THRUST", "DOWN", 2.1), ("DASH", "GUARD", 1.9), ("CUT", "KNEE", 1.3), ("DASH", "BLOCK", 1.8), ("BEAT", "DOWN", 2.2)]
+r = R(143); n2 = 0
+for (lo, hi, dm, sd) in (((25.6, -10.5), (47, 10.5), 2.15, 141),):
+    P = dart(lo, hi, 2500, lambda P: np.interp(np.abs(P[:, 1]), [2, 5, 10], [1.8, 2.0, 2.3]), sd, lambda P, r: np.abs(P[:, 1]) > np.interp(P[:, 0], [25, 27, 44, 47], [3.2, 2.0, 2.0, 5.0]))
+    for p in P[np.argsort(np.abs(P[:, 1]))]:
+        for _ in range(14):
+            a, b, dist = PR2[r.integers(len(PR2))]; s = "B" if r.random() < .5 else "A"; o = "A" if s == "B" else "B"; yaw = math.pi / 2 * (1 if r.random() < .5 else -1) + r.uniform(-.95, .95) if r.random() < .75 else (0 if s == "B" else math.pi) + r.normal(0, .5); d = np.array([math.cos(yaw), math.sin(yaw)]) * dist * r.uniform(.9, 1.1) / 2; y2 = yaw + math.pi + r.normal(0, .2)
+            if not (by_pose([a], s) and by_pose([b], o) and ok_at(p - d, yaw, a) and ok_at(p + d, y2, b)): continue
+            if one(p - d, yaw, a, s, r): one(p + d, y2, b, o, r); n2 += 1; break
+# men still running in from both sides, thinner with distance; a few down or on one knee between them
+P = dart((24.4, -40), (59.5, 40), 6000, lambda P: np.interp(np.abs(P[:, 1]), [2, 12, 40], [1.5, 1.9, 2.4]), 151, lambda P, r: (np.abs(P[:, 1]) > np.interp(P[:, 0], [24, 27, 47, 52, 60], [2.6, 2.4, 3.5, 7, 9])) & (r.random(len(P)) < np.where(P[:, 0] < 47, .55, np.interp(P[:, 0], [47, 60], [.42, .08])))); n3 = 0; HAVE = np.array([m[:2] for m in men[nB2:]])
+for p in P:
+    if np.hypot(*(HAVE - p).T).min() < 1.0: continue
+    s = "B" if r.random() < np.interp(p[0], [26, 34, 46, 50], [.95, .6, .25, 0]) else "A"; pose = ("RUN", "DASH", "CHARGE", "KNEE", "DOWN", "CRAWL")[r.choice(6, p=(.30, .27, .19, .09, .08, .07) if p[0] < 47 else (.42, .36, .20, .02, 0, 0))]; n3 += one(p, (0 if s == "B" else math.pi) + (r.normal(0, .35) if pose not in ("DOWN", "CRAWL", "KNEE") else r.uniform(-2, 2)), pose, s, r)
+print("melee ring: pairs", n2, "runners and fallen", n3)
+nM = len(men)
+# ------------------------------------------------ A's army behind him, faces to us
+# units with gaps: every one has its own front, depth, density, arms and mood
+r = R(251); UN = []
+LANES = ((-23.5, 2.3), (14.5, 1.9), (-44., 3.), (37., 2.6))      # snow seen between the units, all the way back
+for row, (x0, x1, y0) in enumerate(((79.5, 90., -66.), (92., 99.5, -70.), (102., 109., -72.))):
+    y = y0 + r.uniform(0, 5)
+    while y < -y0:
+        w = r.uniform(5.5, 13.5); cx = r.uniform(x0, x1); mid = abs(y + w / 2) < 8
+        if row == 0 and not mid: cx = (x0, x1)[len(UN) % 2] + r.uniform(-1.5, 1.5) * (1 if len(UN) % 2 else 1.) + (r.uniform(0, 3.5) if len(UN) % 2 == 0 else -r.uniform(0, 3.5))      # near, far, near ..
+        if row == 0 and mid: cx = r.uniform(84.4, 86.)      # behind A: the closed dark ranks he stands against
+        UN.append(dict(y0=y, y1=y + w, x=cx, dep=r.uniform(3.2, 8.5), sk=r.uniform(-.22, .22), den=r.uniform(.80, 1.) if mid else r.uniform(.55, 1.), kind=int(r.integers(5)) if not (row == 0 and mid) else 0, yaw=math.pi + r.normal(0, .10) + np.clip(y / 66, -1, 1) * .28, wob=r.uniform(.5, 1.6), sd=int(r.integers(1e6)))); y += w + (r.uniform(1.1, 3.6) if not mid else r.uniform(.5, 1.))
+MIX = (dict(BRACE=.24, LEAN=.08, TURN=.06, SHOUT=.18, STEP=.12, COLD=.06, PORT=.14, SLANT=.12), dict(SHOUT=.4, BRACE=.35, STEP=.25), dict(SLANT=.3, STEP=.3, PORT=.25, SHOUT=.15), dict(COLD=.35, LEAN=.25, TURN=.15, BRACE=.25), dict(BRACE=.6, PORT=.4))
+for u in UN:
+    yc = (u["y0"] + u["y1"]) / 2; fx = lambda q: u["x"] + (q[:, 1] - yc) * u["sk"] + u["wob"] * (noise2(np.c_[q[:, 1], q[:, 1] * 0], u["sd"] % 997, .45) - .5) * 2
+    P = dart((u["x"] - 3.5, u["y0"]), (u["x"] + u["dep"] + 3.5, u["y1"]), 2600, lambda P: np.full(len(P), (.78, .82, .86, .92, .80)[u["kind"]]), u["sd"], lambda P, r: (P[:, 0] > fx(P)) & (P[:, 0] < fx(P) + u["dep"] + 1.5 * (r.random(len(P)) - .5)) & (r.random(len(P)) < u["den"])); P = free(P)
+    for ly, lw in LANES: P = P[np.abs(P[:, 1] - ly - (P[:, 0] - 85) * ly / 60) > lw * (1 + .25 * np.sin(P[:, 0] * 1.3 + ly))]
+    if len(men) > nM and len(P): H_ = np.array([m[:2] for m in men[nM:]]); P = P[[np.hypot(*(H_ - p).T).min() > .7 for p in P]]
+    if not len(P): continue
+    front = P[:, 0] < fx(P) + .8
+    if u["kind"] in (2, 4) and front.sum() > 4:      # first row on one knee, spears up or levelled
+        rk = R(u["sd"] + 1); vs = by_pose(["KNEE", "SLANT", "BLOCK"], "A"); [put(p, u["yaw"] + rk.normal(0, .15), int(vs[rk.integers(len(vs))]), rk) for p in P[front]]; P = P[~front]
+    crowd(P, u["yaw"], MIX[u["kind"]], "A", u["sd"] + 2)
+# single men between and before the units: messengers, men falling in, a few on one knee
+P = dart((70, -60), (92, 60), 900, lambda P: np.full(len(P), 2.6), 257, lambda P, r: (np.abs(P[:, 1]) > np.interp(P[:, 0], [70, 80, 84], [22, 8, 8])) & (r.random(len(P)) < .16)); HAVE = np.array([m[:2] for m in men[nM:]])
+rk = R(258); P = free(P)
+for p in P:
+    if np.hypot(*(HAVE - p).T).min() < .9: continue
+    pose = ("RUN", "DASH", "TURN", "SHOUT", "KNEE", "STEP")[rk.integers(6)]; vs = by_pose([pose], "A"); put(p, math.pi + rk.normal(0, .5), int(vs[rk.integers(len(vs))]), rk)
+P = dart((113, -105), (130, 105), 20000, lambda P: np.full(len(P), 1.4), 61, lambda P, r: (np.abs(P[:, 1]) > 7) & ((P[:, 0] < 117.5) | (P[:, 0] > 123.5)) & (r.random(len(P)) < np.clip((noise2(P, 62, .05) - .42) * 7, 0, 1))); crowd(free(P), math.pi, dict(BRACE=.4, SHOUT=.3, PORT=.3), "A", 63)
+SKY = [(*C[int(np.argmin(np.abs(FR - f)))][:2], 80.0, 0.) for f in range(690, 768, 6)]
+# ------------------------------------------------ tall war banners (nobori): cloth to leeward (+Y)
+for lo, hi, n, sd, side, dmin in (((4, -60), (23, 60), 70, 71, 0, 3.4), ((84.5, -64), (110, 64), 56, 72, 1, 1.7), ((-24, -34), (-8, 34), 7, 73, 0, 6), ((113, -90), (118, 90), 16, 74, 1, 4)):
+    P = dart(lo, hi, n * 14, lambda P: np.full(len(P), dmin), sd, lambda P, r: noise2(P, 75, .11) > .52); r = R(sd); vs = [i for i, f in enumerate(FLG) if f["side"] in (side, 2)]; P = P[r.permutation(len(P))[:n]]
+    for p in P:
+        k = int(vs[r.integers(len(vs))]); h = r.uniform(.74, 1.16); a, b = np.array([p[0], p[1], 0]), np.array([p[0], p[1], 5.2 * h])
+        if abs(p[1]) < 4 and (seg_dist(a, b, C).min() < 1.1 or seg_dist(a, b + [0, .8, 0], C).min() < .9): continue
+        if side == 1 and any(-1.2 < (cy + (ay - cy) * (p[0] + 0 - cx) / (ax - cx)) - p[1] < 1.9 for cx, cy, ax, ay in SKY): continue      # the sky behind A's helmet stays clear, seen from the lens in f690-790
+        if side == 1: h = r.choice([r.uniform(.55, .8), r.uniform(.8, 1.05), r.uniform(1.05, 1.3)], p=(.4, .4, .2))
+        flags.append((p[0], p[1], r.normal(0, .30), h, k, r.random() * 6.283, r.normal(0, .06), r.normal(.02, .07)))
+men = np.array(men, np.float32); spears = np.array(spears, np.float32); flags = np.array(flags, np.float32); np.savez_compressed(D_ + 'army_layout.npz', men=men, spears=spears, flags=flags)
+print("B", nB, "archers", nB2 - nB, "melee", nM - nB2, "A", len(men) - nM, "spears", len(spears), "flags", len(flags))
+# passes: spears close to the camera in B3 (for SOUND and CAM)
+S0, S1 = spears[:, 2:5] + np.c_[spears[:, :2], GZ(spears[:, 0], spears[:, 1])], spears[:, 5:8]; k = (FR >= 140) & (FR <= 330); out = []
+for i in np.where((np.abs(spears[:, 1]) < 4) & (spears[:, 0] < 30) & (spears[:, 0] > 2))[0]:
+    L = SPE[int(spears[i, 9])]["len"]; a = S0[i] - S1[i] * spears[i, 8]; b = S0[i] + S1[i] * (L - spears[i, 8]); d_ = seg_dist(a, b, C[k]); j = d_.argmin()
+    if d_[j] < 1.1: c = C[k][j]; t = np.clip((c - a) @ (b - a) / ((b - a) @ (b - a)), 0, 1); q = a + t * (b - a); out.append((int(FR[k][j]), round(float(d_[j]), 2), "left" if q[1] > c[1] else "right", round(float(q[0]), 2)))
+out.sort(); json.dump(out, open('work/ARMY/stage/passes.json' if ST else 'work/ARMY/data/passes.json', 'w')); print("close spears", len(out), out)
+
+# who is ever closer than 3.4 m (core/army.py TABLE[0], same rule as S.lod): merge.py keeps the heavy level 0 only for these. Order: layout.py, then merge.py
+try:
+    q = np.array([e["quat"] for e in sorted(d_film["f"], key=lambda e: e["n"])]); w, x, y, z = q.T; FW = -np.stack([2 * (x * z + w * y), 2 * (y * z - w * x), 1 - 2 * (x * x + y * y)], 1); PM = np.c_[men[:, :2], GZ(men[:, 0], men[:, 1]) + 1.5]; dm = np.empty(len(PM))
+    for i in range(0, len(PM), 1500): v = PM[i:i + 1500, None] - C[None]; dd = np.maximum(np.linalg.norm(v, axis=2) - .5, .02); dm[i:i + 1500] = np.where((v * FW[None]).sum(2) < -.8, dd * 6, dd).min(1)
+    u0 = sorted({int(v) for v in men[dm < 3.7, 4]}); ua = sorted({int(v) for v in men[men[:, 0] >= 60, 4]}); u0a = sorted({int(v) for v in men[(dm < 3.7) & (men[:, 0] >= 60), 4]}); json.dump(dict(l0=u0, late=ua, late_l0=u0a), open('work/ARMY/data/l0_used.json', 'w')); print("level 0 needed by", len(u0), "of", len(SOL), "soldiers")
+except NameError: pass

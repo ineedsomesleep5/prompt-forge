@@ -1,0 +1,40 @@
+{
+  "label": "GPT-6.3 Astra · Codex team",
+  "model_reported": [
+    "gpt-6.3-astra"
+  ],
+  "harness": "Codex via T3 Code",
+  "date": "2026-12-30",
+  "build_time_minutes": 1199,
+  "blender": "5.2.1 LTS",
+  "renderer": "Cycles OptiX",
+  "assignments_archived": 64,
+  "video": {
+    "file": "the-city-that-blinks.mp4",
+    "size_bytes": 91846381,
+    "sha256": "31e435fa3b9c20ecec591e7e937f8d0e202a06e93af94fd66d505171a094e646",
+    "width": 1080,
+    "height": 1350,
+    "fps": 30,
+    "frames": 1800,
+    "duration_seconds": 60,
+    "codec": "H.264 High, yuv420p, BT.709",
+    "audio": "48 kHz stereo AAC, 2814 packets identical to the approved revision"
+  },
+  "release": {
+    "url": "https://github.com/RezAIT00/agent-demos/releases/tag/the-city-that-blinks",
+    "assets": [
+      {
+        "file": "the-city-that-blinks-native.mp4",
+        "size_bytes": 356987537,
+        "sha256": "e41b61a4c106dd4ac22f49b16eb29678fd78e6b0dc603023c63dbe20e32fbbcb"
+      },
+      {
+        "file": "the-city-that-blinks-stills.zip",
+        "size_bytes": 431886929,
+        "sha256": "10ecb49efc31f84b99088f75fb15163a7af830d225ea00a86d0d34ec742b6fa5"
+      }
+    ]
+  },
+  "notes": "Elapsed production time includes holds and interruptions. See NOTES.md for the final picture pass."
+}
