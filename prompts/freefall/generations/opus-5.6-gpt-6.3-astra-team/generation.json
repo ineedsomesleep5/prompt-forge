@@ -1,0 +1,20 @@
+{
+  "label": "Opus 5.6 + GPT-6.3 Astra team",
+  "harness": "T3 Code",
+  "date": "2026-12-31",
+  "build_time_minutes": 117,
+  "video": {
+    "file": "freefall.mp4",
+    "size_bytes": 64822270,
+    "sha256": "a56ffa25c94e881e4a33dbbc10f8055c86b376d5e5d6194fcbafc180e80c0a28",
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "frames": 720,
+    "duration_seconds": 30
+  },
+  "release": {
+    "url": "https://github.com/RezAIT00/agent-demos/releases/tag/freefall",
+    "sha256": "1406f3704ff1a04c73f50e2eb90d785136bd9cf8605ccf8f1c5a8e9522b87000"
+  }
+}
