@@ -33,6 +33,7 @@ These are Unity's and the Blender skills. On this PC they are installed for both
 |---|---|---|
 | Lightning that every player sees the same | `parts/unity-seeded-lightning/` | see its README |
 | Graphics quality that settles by itself | `parts/unity-quality-settler/` | see its README |
+| Free BVH animations turned into Unity clips | `parts/bvh-to-unity/` | see its README |
 | Room codes, matchmaking and connections for friends | private `game-parts` repo (below) | proven |
 
 **Private parts.** Code taken from our own games lives in a private repo, `ineedsomesleep5/game-parts`, cloned next to this one at `../game-parts`. Read its `README.md` if the folder exists. Never copy anything from it into this public repo.
@@ -42,12 +43,14 @@ These are Unity's and the Blender skills. On this PC they are installed for both
 | Need | Entry | Status |
 |---|---|---|
 | Hands gripping weapons and tools | `skills/handcraft.md` | proven |
+| Vaults, ladders, cover, sharp turns, grabbing items on the run | `skills/ajian-motion.md` | MIT; eight clips tested on a Humanoid character in a test project, not in a game yet. Convert them with the part above |
 | Rivers and floods that flow around land | `skills/sierra-water.md`, the solver only | proven, ported to C# |
 | Free sounds and characters | `toolkits/cc0-game-assets.md` | proven |
 | Weapons, recoil, muzzle flash | `studies/fps-weapons-workflow.md` | not tried |
 | Characters, clothing and rigs | `toolkits/character-rigging.md` | not tried as a whole |
 | Shared storms, bots that hold seats, stable leaders | `studies/too-close.md` | ideas only |
 | Water colour by depth, spray and a breaking flood front | `studies/wave-ride.md` | MIT; needs rewriting for Unity, not tried yet |
+| Distant water that looks alive without simulating it | `studies/water-slide.md` | ideas only; non-commercial license, so write our own |
 | Ground, grass, wind and light that look natural | `studies/backyard-pov.md` | ideas only; no license, so write our own |
 | Fire, explosion and portal looks | `studies/vfx-forge.md` | ideas only; far too heavy to port whole |
 

@@ -1,6 +1,27 @@
 [
  {
   "type": "part",
+  "name": "BVH animations to Unity",
+  "path": "parts/bvh-to-unity",
+  "for": "Turning free BVH animation files into FBX clips that play correctly on a Unity Humanoid character",
+  "engine": "Unity, through Blender",
+  "cost": "none at run time",
+  "tested": "Blender 5.2 and Unity 6000.7 on 2027-01-01, with eight Ajian Motion clips on a rigged character. Not used in a game yet",
+  "license": "MIT",
+  "tags": [
+   "animation",
+   "bvh",
+   "fbx",
+   "retarget",
+   "humanoid",
+   "blender",
+   "unity"
+  ],
+  "source": "",
+  "added": "2027-01-01"
+ },
+ {
+  "type": "part",
   "name": "Quality settler for Unity",
   "path": "parts/unity-quality-settler",
   "for": "Picking a graphics level the player's machine can hold, on the menu, without changing it mid-round",
@@ -60,6 +81,33 @@
   ],
   "source": "",
   "added": "2026-12-23"
+ },
+ {
+  "type": "skill",
+  "name": "Ajian Motion (200 body animations and a tool that makes more)",
+  "path": "skills/ajian-motion.md",
+  "for": "200 full-body animations (running, vaulting, climbing, cover, pick-ups, stairs)",
+  "engine": "any (BVH or JSON; Unity and others through Blender)",
+  "cost": "low, ordinary animation clips",
+  "tested": "on this PC 2027-01-01. All 200 clips measured, and eight played on a Humanoid character in Unity 6000.7. Not used in a game yet. The generator was not run",
+  "license": "MIT (the preview character is separate, non-commercial)",
+  "tags": [
+   "animation",
+   "parkour",
+   "vault",
+   "ladder",
+   "cover",
+   "locomotion",
+   "turn",
+   "stairs",
+   "bvh",
+   "retarget",
+   "unity",
+   "blender",
+   "humanoid"
+  ],
+  "source": "https://github.com/Ajian-Motion/ajian-motion",
+  "added": "2027-01-01"
  },
  {
   "type": "skill",
@@ -334,11 +382,11 @@
   "type": "toolkit",
   "name": "Prasenjit's open worlds and games",
   "path": "toolkits/prasenjit-builds.md",
-  "for": "Finished three.js worlds with the exact prompts that made them (wave, sword fight with a mountain, jungle, Miami drive, steampunk city, sea in a bottle, cycling), most of them MIT",
+  "for": "Finished three.js worlds with the exact prompts that made them (wave, sword fight with a mountain, jungle, Miami drive, steampunk city, sea in a bottle, cycling, a house to smash, water slide), most of them MIT",
   "engine": "three.js",
   "cost": "varies",
-  "tested": "Wave Ride only",
-  "license": "mostly MIT, three with none stated",
+  "tested": "Wave Ride and Water Slide only",
+  "license": "mostly MIT; two non-commercial, three with none stated",
   "tags": [],
   "source": "https://github.com/StarKnightt?tab=repositories",
   "added": "2026-12-23"
@@ -659,6 +707,34 @@
   ],
   "source": "https://github.com/kevintngo/vfx-forge",
   "added": "2026-12-23"
+ },
+ {
+  "type": "study",
+  "name": "Water Slide, simulated water that stays affordable (code study)",
+  "path": "studies/water-slide.md",
+  "for": "unknown",
+  "engine": "raw WebGPU",
+  "cost": "whole scene about 19 to 20 ms a frame at 1080p on an RTX 2070 SUPER, 14 to 15 ms at 78% scale (its own bench)",
+  "tested": "ran and rode the built page; code read, not reused",
+  "license": "PolyForm Noncommercial 1.0.0 (ideas only for anything commercial)",
+  "tags": [
+   "water",
+   "river",
+   "rapids",
+   "flood",
+   "foam",
+   "glitter",
+   "shallow-water",
+   "simulation",
+   "webgpu",
+   "track",
+   "tunnel",
+   "first-person",
+   "critic-loop",
+   "unity"
+  ],
+  "source": "https://github.com/StarKnightt/water-slide",
+  "added": "2027-01-01"
  },
  {
   "type": "study",
@@ -1238,6 +1314,19 @@
   "tags": [],
   "source": "https://x.com/kevin_t_ngo/status/2135360835937772021",
   "added": "2026-12-23"
+ },
+ {
+  "type": "showcase",
+  "name": "Water Slide (ride a tube from a jungle down into the sea)",
+  "path": "showcase/water-slide",
+  "for": "unknown",
+  "engine": "raw WebGPU, no engine",
+  "cost": "unknown",
+  "tested": "yes, on an RTX 2070 SUPER at 1080p (about 71 fps, after it lowered its own resolution to 78%)",
+  "license": "in repo (PolyForm Noncommercial 1.0.0, no commercial use)",
+  "tags": [],
+  "source": "https://x.com/prasenx/status/2138998633941139957",
+  "added": "2027-01-01"
  },
  {
   "type": "showcase",

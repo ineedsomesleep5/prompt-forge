@@ -30,7 +30,7 @@ It also ships a starter kit of WebGPU modules taken from The Golden Line.
 
 - It's the "taste" part of a brief, packaged once and reused across builds. A brief can say "use the world-taste skill" instead of repeating art-direction rules.
 - "It looks fine to you because you wrote it": the skill is built around not trusting the agent's own eye.
-- Proven: The Golden Line (`showcase/golden-line/`) and Wave Ride (`showcase/wave-ride/`) were built with it.
+- Proven: The Golden Line (`showcase/golden-line/`), Wave Ride (`showcase/wave-ride/`) and Water Slide (`showcase/water-slide/`) were built with it.
 
 ## Worth knowing (checked 2026-12-23, version 1.2.0)
 

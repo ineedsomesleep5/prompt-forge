@@ -20,6 +20,8 @@ Every item here was released as CC0 (public domain) when we used it in Starved G
 | [Universal Animation Library](https://quaternius.com/packs/universalanimationlibrary.html) | Quaternius | 23 movement clips, retargeted with Unity Humanoid |
 | [Ultimate Animated Animals](https://quaternius.com/packs/ultimateanimatedanimals.html) | Quaternius | Wolf and deer, with their motion |
 
+**Need more moves?** `skills/ajian-motion.md` has 200 more body animations. They are MIT rather than CC0, so keep the license text with them, and we haven't shipped them yet.
+
 ## Sound packs
 
 | Pack | By | Good for |

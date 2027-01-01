@@ -31,3 +31,9 @@
 [submodule "references/wave-ride"]
 	path = references/wave-ride
 	url = https://github.com/StarKnightt/wave-ride
+[submodule "references/ajian-motion"]
+	path = references/ajian-motion
+	url = https://github.com/Ajian-Motion/ajian-motion
+[submodule "references/water-slide"]
+	path = references/water-slide
+	url = https://github.com/StarKnightt/water-slide

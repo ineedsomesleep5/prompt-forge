@@ -311,3 +311,20 @@ For a model that runs for hours on its own (e.g. GPT Astra in persistence mode),
 - **Expect the count to go up.** New parts bring new faults, so save critic rounds for after the big additions.
 - **Make effects a formula of time.** If place, size and light come only from a number and the clock, any moment can be drawn, filmed or shown the same to every player.
 - **Shine and see-through need different ripples.** Fine detail for reflections, broad shapes for what is seen through the water.
+
+## Patterns from Water Slide (`studies/water-slide.md`)
+
+- **Simulate near, replay far.** Run the real simulation only around the player. Record a short looping patch of the same simulation at load time and play it everywhere else.
+- **Loop by blending.** Simulate a little longer than needed, then fade the last frames into the first. No seam, and no need for a simulation that repeats.
+- **Turn lost detail into roughness.** Store how much the ripples vary. When they get smaller than a pixel, make the surface rougher instead of letting it sparkle.
+- **Draw the path as two lists.** Keep bend and steepness by distance, and let a solver nudge them so the end lands where you want.
+- **Change the world in the dark.** Move or swap scenery while the player is in a tunnel, a doorway or a flash.
+- **One still, then motion, then play.** Don't add controls until a single frame holds up beside a photo.
+- **A fresh critic each round,** who names the worst thing first. One who has seen earlier rounds gets used to the flaws.
+
+## Patterns from Ajian Motion (`skills/ajian-motion.md`)
+
+- **A checker that names the second.** Measure sliding feet, sinking, sudden jumps and impossible balance, and report when each happens. The agent can then look at that moment instead of the whole clip.
+- **Look, even when every number passes.** Our first conversion was "valid" in Unity and its feet didn't slide, yet the whole body was mirrored. Only a picture showed it.
+- **Ask for the move, not the keys.** Give speed, turn, side and weight as settings with limits, and let code write the joint angles.
+- **Say how it was made.** The agent reports whether a clip is new, adjusted or taken from the library, so nobody mistakes a near match for the real thing.

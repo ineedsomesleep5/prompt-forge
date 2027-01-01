@@ -34,7 +34,8 @@ The top half is sorted by hand. The **Full catalog** at the bottom is regenerate
 - **Tornado, storm sky and flying debris (three.js TSL, MIT-0 code):** Too Close. See `studies/too-close.md`. Copy: `references/spawnite-arcade`.
 - **Lightning, fire, explosions, smoke, water bursts, portals and shields (plain WebGL2 shaders, MIT):** VFX Forge, fifteen effects with full landscapes. See `showcase/vfx-forge/` and `studies/vfx-forge.md`. Copy: `references/vfx-forge`.
 - **Water that glows, breaks and sprays (three.js WebGPU, MIT):** Wave Ride, a giant wave you surf inside, with its full prompt. We ran it. See `showcase/wave-ride/` and `studies/wave-ride.md`. Copy: `references/wave-ride`.
-- **Finished worlds with the prompts that made them:** eleven builds by the author of world-taste, most of them MIT. See `toolkits/prasenjit-builds.md`.
+- **Running water that reacts to the player (raw WebGPU, non-commercial, ideas only):** Water Slide, a tube ride through simulated water. We ran it. See `showcase/water-slide/` and `studies/water-slide.md`. Copy: `references/water-slide`.
+- **Finished worlds with the prompts that made them:** fifteen builds by the author of world-taste, most of them MIT. See `toolkits/prasenjit-builds.md`.
 - **Water (rivers, lakes, wakes, caustics):** Sierra Water. A drop-in three.js block plus a standalone river solver. Code is MIT, art CC BY. See `skills/sierra-water.md`. Copy: `references/sierra-water`.
 - **Systems:** `toolkits/game-engine-building-blocks.md`. For the browser, meshoptimizer; the rest are reference implementations.
 
@@ -43,8 +44,9 @@ The top half is sorted by hand. The **Full catalog** at the bottom is regenerate
 - **Start here:** `toolkits/unity-web-game.md`. Which skill, part or entry to use for each job, and what we learned shipping Starved Games.
 - **Lightning every player sees the same:** `parts/unity-seeded-lightning/`.
 - **Graphics quality that settles by itself:** `parts/unity-quality-settler/`.
+- **Free BVH animations onto your character:** `parts/bvh-to-unity/`.
 - **Free sounds, characters and animals (CC0):** `toolkits/cc0-game-assets.md`.
-- **Hands and grips:** `skills/handcraft.md`. **Rivers and floods:** the solver in `skills/sierra-water.md`. Both are in Starved Games. **How water looks (depth colour, foam, spray):** `studies/wave-ride.md`.
+- **Running, vaulting, climbing, cover:** `skills/ajian-motion.md`. **Hands and grips:** `skills/handcraft.md`. **Rivers and floods:** the solver in `skills/sierra-water.md`. Handcraft and the solver are in Starved Games. **How water looks (depth colour, foam, spray):** `studies/wave-ride.md`.
 - **Characters, clothing and rigs:** `toolkits/character-rigging.md`. **Weapons and recoil:** `studies/fps-weapons-workflow.md`.
 
 ## Games
@@ -64,6 +66,7 @@ The top half is sorted by hand. The **Full catalog** at the bottom is regenerate
 - **One-line goal prompts for GPT Astra in persistence mode:** `studies/astra-persistence-goal-prompt.md`. It also has a section on what Claude can borrow. Covers the 24-hour racing-game prompt, why it works and a version with checks.
 - **Agent makes the assets in Blender, game ships in the browser:** `toolkits/ai-3d-game-stack.md`. Covers Codex/Astra, Blender plus Blender MCP or BlenderCLI (Windows), TreeGen plants and rocks, R3F, Rapier, postprocessing, three-mesh-bvh and glTF-Transform, all with checked licenses.
 - **Hand and grip animations (64 clips, MIT):** Handcraft, with retargeting to your rig, a weight and prop interaction rig, and Blender, Unreal and glTF versions. See `skills/handcraft.md`. Copy: `references/handcraft`.
+- **Body animations (200 clips, MIT):** Ajian Motion. Running, sharp turns, vaults, rooftop jumps, ladders, cover, pick-ups and stairs, plus a tool and agent skill that make more. No fighting moves. See `skills/ajian-motion.md`. Copy: `references/ajian-motion`.
 - **Agent-made keyframe animation:** Clay Graph (Windows, proprietary, built-in MCP, free in early access), plus the zeroed-rig, two-call loop. See `skills/clay-graph.md`.
 - **Physics and destruction (baked):** Physika, built on Jolt. It plugs into Blender, works from Python or the command line, exports USD or Alembic, and has an agent skill. The engine is MIT or Apache. See `skills/physika.md`. Copy: `references/physika`.
 - **Godot or your own engine:** `toolkits/game-engine-building-blocks.md`.
@@ -73,7 +76,7 @@ The top half is sorted by hand. The **Full catalog** at the bottom is regenerate
 
 - **Toolkit:** `toolkits/character-rigging.md`. Modeling, clothing that fits, animation, and AI 3D tools (Tripo, Meshy) for Unity and other engines. Licenses checked in each repo.
 - **One hero character plus VFX, with Claude driving Blender:** `toolkits/blender-character-vfx.md`. Kensei's 13-repo "iron sorcerer" pipeline covers welding loose parts (PyMeshLab), auto-rig, spring-bone cloak, Ucupaint textures, Mantaflow / OpenVDB smoke and fire, geonodes lightning and glTF export. MeshLib is non-commercial only.
-- **Already tracked, still useful here:** Meng To's image-to-rigged-character skills (`skills/mengto-skills.md`), Handcraft grips (`skills/handcraft.md`), Clay Graph keyframes (`skills/clay-graph.md`), and the Blender MCP route in `toolkits/ai-3d-game-stack.md`.
+- **Already tracked, still useful here:** Meng To's image-to-rigged-character skills (`skills/mengto-skills.md`), Handcraft grips (`skills/handcraft.md`), Ajian body animations (`skills/ajian-motion.md`), Clay Graph keyframes (`skills/clay-graph.md`), and the Blender MCP route in `toolkits/ai-3d-game-stack.md`.
 
 ## Films and motion made in code
 
@@ -118,12 +121,14 @@ When `/track` saves something new, it also adds a line under the right heading a
 
 **Parts (tested code)**
 
+- [BVH animations to Unity](parts/bvh-to-unity/): Turning free BVH animation files into FBX clips that play correctly on a Unity Humanoid character
 - [Quality settler for Unity](parts/unity-quality-settler/): Picking a graphics level the player's machine can hold, on the menu, without changing it mid-round
 - [Seeded lightning for Unity](parts/unity-seeded-lightning/): A lightning strike that looks the same for every player, with its flicker, light and delayed thunder
 - [Web game harness](parts/web-game-harness/): Building a browser game an agent can play and photograph by itself, at any second, the same way every time
 
 **Skills**
 
+- [Ajian Motion (200 body animations and a tool that makes more)](skills/ajian-motion.md): 200 full-body animations (running, vaulting, climbing, cover, pick-ups, stairs)
 - [Clay Graph (animation software with a built-in MCP)](skills/clay-graph.md): Agent-made keyframe animation
 - [C++ 3D Styles (Code to Video skill)](skills/cpp-3d-styles.md): Films made in plain C++: 630 looks with recipes, and an agent workflow
 - [Handcraft (64 reusable hand animations)](skills/handcraft.md): 64 hand and grip animations, retargetable to your rig
@@ -144,7 +149,7 @@ When `/track` saves something new, it also adds a line under the right heading a
 - [Game engine building blocks](toolkits/game-engine-building-blocks.md): Adding AAA-style systems (physics, terrain, navigation, animation, effects) to a game with Claude Code or Codex
 - [Meng To's builds and repos](toolkits/mengto-builds.md): Studying finished three.js sites, walks and films, with the build prompts that made them (Kyoto walks, a moss landscape, a bookshelf, towers, a short film), plus ThreeUI components
 - [Nano Banana repos](toolkits/nano-banana-repos.md): Building with Google's Nano Banana image models (3D scenes from one image, moving characters, layered parallax, slides, image-generation skills and MCP servers for agents)
-- [Prasenjit's open worlds and games](toolkits/prasenjit-builds.md): Finished three.js worlds with the exact prompts that made them (wave, sword fight with a mountain, jungle, Miami drive, steampunk city, sea in a bottle, cycling), most of them MIT
+- [Prasenjit's open worlds and games](toolkits/prasenjit-builds.md): Finished three.js worlds with the exact prompts that made them (wave, sword fight with a mountain, jungle, Miami drive, steampunk city, sea in a bottle, cycling, a house to smash, water slide), most of them MIT
 - [Unity game toolkit (web and Windows)](toolkits/unity-web-game.md): Building or upgrading a Unity 6 game, especially one that runs in the browser with friends
 - [Unreal FPS game toolkit](toolkits/unreal-fps-game.md): Building a first-person shooter in Unreal Engine with Claude Code
 
@@ -178,6 +183,7 @@ When `/track` saves something new, it also adds a line under the right heading a
 - [Too Close, a multiplayer tornado game (code study)](studies/too-close.md): David Zarinski / Spawnite (MIT-0)
 - [Unreal Night Raid prompt and the "AI game studio" workflow](studies/unreal-night-raid.md): Kensei (@0xKense1)
 - [VFX Forge, fifteen shader effects (code study)](studies/vfx-forge.md): Kevin Ngo (MIT)
+- [Water Slide, simulated water that stays affordable (code study)](studies/water-slide.md): Prasenjit Nayak (StarKnightt), PolyForm Noncommercial 1.0.0
 - [Wave Ride, a breaking wave made in code (prompt and code study)](studies/wave-ride.md): Prasenjit Nayak (StarKnightt), MIT
 
 **Projects**
@@ -207,5 +213,6 @@ When `/track` saves something new, it also adds a line under the right heading a
 - [Too Close](showcase/too-close/): game
 - [Unreal Night Raid (special forces mission)](showcase/unreal-night-raid/): game
 - [VFX Forge](showcase/vfx-forge/): interactive
+- [Water Slide (ride a tube from a jungle down into the sea)](showcase/water-slide/): interactive
 - [Wave Ride (surf inside a giant wave)](showcase/wave-ride/): interactive
 <!-- CATALOG:END -->

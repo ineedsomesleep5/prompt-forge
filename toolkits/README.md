@@ -6,12 +6,12 @@ Curated sets of repos for one kind of build, with licenses checked. Use `/track`
 |---|---|---|
 | [AI 3D game stack (agent + Blender + browser)](ai-3d-game-stack.md) | Games and worlds where an agent (Astra via Codex, or Claude) makes every asset in Blender and ships a fast browser game in three.js | 10 |
 | [Blender character + VFX pipeline (Claude drives Blender)](blender-character-vfx.md) | One hero character taken from loose parts to a rigged, textured, game-ready model with cloak physics and smoke / fire / lightning, all set up by Claude in code | 13 |
-| [Character modeling, rigging and clothing fit](character-rigging.md) | Rigged game characters for Unity and other engines: modeling, clothing that fits, animation, and AI 3D tools such as Meshy and Tripo | 24 |
+| [Character modeling, rigging and clothing fit](character-rigging.md) | Rigged game characters for Unity and other engines: modeling, clothing that fits, animation, and AI 3D tools such as Meshy and Tripo | 25 |
 | [Free game assets we have shipped (CC0)](cc0-game-assets.md) | Sound effects, music samples, characters, animals and motion clips that are free for commercial games | 14 |
 | [Game engine building blocks](game-engine-building-blocks.md) | Adding AAA-style systems (physics, terrain, navigation, animation, effects) to a game with Claude Code or Codex | 10 |
 | [Meng To's builds and repos](mengto-builds.md) | Studying finished three.js sites, walks and films, with the build prompts that made them (Kyoto walks, a moss landscape, a bookshelf, towers, a short film), plus ThreeUI components | 10 |
 | [Nano Banana repos](nano-banana-repos.md) | Building with Google's Nano Banana image models (3D scenes from one image, moving characters, layered parallax, slides, image-generation skills and MCP servers for agents) | 20 |
-| [Prasenjit's open worlds and games](prasenjit-builds.md) | Finished three.js worlds with the exact prompts that made them (wave, sword fight with a mountain, jungle, Miami drive, steampunk city, sea in a bottle, cycling), most of them MIT | 11 |
+| [Prasenjit's open worlds and games](prasenjit-builds.md) | Finished three.js worlds with the exact prompts that made them (wave, sword fight with a mountain, jungle, Miami drive, steampunk city, sea in a bottle, cycling, a house to smash, water slide), most of them MIT | 15 |
 | [Unity game toolkit (web and Windows)](unity-web-game.md) | Building or upgrading a Unity 6 game, especially one that runs in the browser with friends | 0 |
 | [Unreal FPS game toolkit](unreal-fps-game.md) | Building a first-person shooter in Unreal Engine with Claude Code | 12 |
 

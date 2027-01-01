@@ -40,6 +40,7 @@ This is the list for building rigged characters: concept or illustration in, a s
 | 22 | [ai-3d-character-pipeline](https://github.com/bakboem/ai-3d-character-pipeline) | 4-view concept to Tripo Studio MCP, Blender weights, Mixamo bake, meshopt GLB | MIT | 2026-12-14 | README name: charpipe. Whole-body dressed meshes swapped at runtime, sharing one Mixamo library. Demo is Three.js / WebGPU ([senk.dev](https://senk.dev)). The GLB path can still feed Unity. |
 | 23 | [threejs-playground](https://github.com/ryanfitzpatrickio/threejs-playground) | Three.js avatar, outfit and cloth experiments | MIT | 2026-07-21 | Ryan Fitzpatrick's post ([X](https://x.com/rfitzpatrick_io/status/2080275912357285924)) links this repo and says Hunyuan / Tripo / Meshy clothes can be applied to open-source skeletons with mesh-merge tools. README: avatar/outfit pipeline, garment cloth, Mesh2Motion default skeleton, Mixamo route, Tripo-sourced meshes. Outfit reference notes target a UBC 65-joint skeleton. `public/assets/simoutfits/LICENSE.txt` is a separate asset notice. Three.js, not Unity. |
 | 24 | [glTFast](https://github.com/Unity-Technologies/com.unity.cloud.gltfast) | Unity's glTF / GLB importer, including skinned characters | Apache-2.0 | 2026-08-25 | Useful when the pipeline exports GLB rather than FBX. Kensei lists it on the warrior thread. |
+| 25 | [Ajian Motion](https://github.com/Ajian-Motion/ajian-motion) | 200 body animations (running, vaulting, ladders, cover, pick-ups) as BVH and JSON, and a tool that makes more | MIT | 2027-01-01 | The preview character is separate and non-commercial. No fighting moves. Convert with `parts/bvh-to-unity/`. Our guide and test: `skills/ajian-motion.md`. |
 
 ## How the pieces fit
 
@@ -48,7 +49,7 @@ For a Unity battle-royale character, the short path is:
 1. Draw a front / side / back sheet, empty hands, A-pose.
 2. Generate the mesh with Tripo Studio MCP (row 8) or Meshy. threejs-game-skills and arjun988/blender-skills show how an agent can call those APIs; neither is a Unity editor plugin.
 3. Clean, remesh and fit clothes in Blender. Drive Blender with MCP for Blender or Blender Lab MCP. Use EL4CTEO blender-skills for rigging and clothing checks, AutoRemesher or UniRig / GameRig for topology and bones, Robust Weight Transfer when a garment must follow a body.
-4. Retarget locomotion (Animation Retargeting, Mixamo, Handcraft for grips). Spring bones or Wiggle 2 for loose cloth. Clay Graph if a person is keying hero motion.
+4. Retarget locomotion (Animation Retargeting, Mixamo, Ajian Motion for parkour and cover, Handcraft for grips). Spring bones or Wiggle 2 for loose cloth. Clay Graph if a person is keying hero motion.
 5. Export FBX, or GLB through glTFast. Check penetration, triangle budget and a walk cycle in Unity.
 
 Charakuru is the VRM / VTuber route, not a Unity combat rig. dream-loop and crucible help look and scene review; they do not replace a character rig. opengame is a studio agent around Unity / Unreal, not a clothing solver. ai-3d-character-pipeline is the closest end-to-end dressed-character recipe, written for a web ARPG. threejs-playground is the clothing-on-a-shared-skeleton reference, also for the browser.
