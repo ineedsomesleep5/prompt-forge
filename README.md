@@ -8,6 +8,7 @@ Fixed prompts for coding agents, and what different models built from them. Ever
 
 | Prompt | What it builds | Generations |
 |---|---|---|
+| [The Last Second of the Year](prompts/the-last-second-of-the-year/) | A looping 60-second Blender flight through a single second on New Year's Eve, from a champagne cork to the final tick of a clock tower | 1 |
 | [FREEFALL](prompts/freefall/) | A 30-second Blender film in one continuous shot through a falling chandelier in an empty opera house | 1 |
 | [The City That Blinks](prompts/the-city-that-blinks/) | A rescue craft sends a distress signal and a city of 20,000 towers answers. A 60-second Blender trailer with 64 agent briefs | 1 |
 | [New York](prompts/new-york/) | A voxel diorama of New York City on a floating island at blue hour: one three.js HTML file and a 12-second looping video | 2 |
