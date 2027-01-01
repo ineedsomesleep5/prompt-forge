@@ -261,6 +261,7 @@ For a model that runs for hours on its own (e.g. GPT Astra in persistence mode),
 - **Bake the spectacle, simulate the gameplay.** Pre-bake huge or destructive physics offline (thousands of pieces) and play it back. Keep live physics for what the player touches.
 - **Tools that report in JSON.** A bake or build command that returns a machine-readable report ("what happened, what to fix") lets an agent close the loop without guessing.
 - **Tiny run first.** Try a few frames or a small slice before the full, expensive run.
+- **List the silent failures.** Keep one page of what goes wrong without an error and what to do instead, including when a rival tool is the better choice. An agent can't see these from a passing run.
 
 ## Patterns from Low Sun (`studies/low-sun.md`)
 

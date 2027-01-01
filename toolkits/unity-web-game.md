@@ -52,6 +52,7 @@ These are Unity's and the Blender skills. On this PC they are installed for both
 | Water colour by depth, spray and a breaking flood front | `studies/wave-ride.md` | MIT; needs rewriting for Unity, not tried yet |
 | Distant water that looks alive without simulating it | `studies/water-slide.md` | ideas only; non-commercial license, so write our own |
 | Ground, grass, wind and light that look natural | `studies/backyard-pov.md` | ideas only; no license, so write our own |
+| Banners in the wind, tearing cloth, falling towers, smoke sheets | `skills/physika.md` | recordings baked in Blender; the Unity setup is untested, so try one flag first |
 | Fire, explosion and portal looks | `studies/vfx-forge.md` | ideas only; far too heavy to port whole |
 
 Browser code (three.js, GLSL) never drops into Unity. Take the idea, rewrite it in C# or HLSL, and keep the credit.

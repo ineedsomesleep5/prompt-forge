@@ -68,7 +68,7 @@ The top half is sorted by hand. The **Full catalog** at the bottom is regenerate
 - **Hand and grip animations (64 clips, MIT):** Handcraft, with retargeting to your rig, a weight and prop interaction rig, and Blender, Unreal and glTF versions. See `skills/handcraft.md`. Copy: `references/handcraft`.
 - **Body animations (200 clips, MIT):** Ajian Motion. Running, sharp turns, vaults, rooftop jumps, ladders, cover, pick-ups and stairs, plus a tool and agent skill that make more. No fighting moves. See `skills/ajian-motion.md`. Copy: `references/ajian-motion`.
 - **Agent-made keyframe animation:** Clay Graph (Windows, proprietary, built-in MCP, free in early access), plus the zeroed-rig, two-call loop. See `skills/clay-graph.md`.
-- **Physics and destruction (baked):** Physika, built on Jolt. It plugs into Blender, works from Python or the command line, exports USD or Alembic, and has an agent skill. The engine is MIT or Apache. See `skills/physika.md`. Copy: `references/physika`.
+- **Cloth, soft bodies, smoke and destruction (baked):** Physika. It plugs into Blender, works from Python or the command line, exports USD, Alembic, glTF and textures for game engines, and has an agent skill. Its Unity setup is untested. The engine is MIT or Apache. See `skills/physika.md`. Copy: `references/physika`.
 - **Godot or your own engine:** `toolkits/game-engine-building-blocks.md`.
 - **Character modeling, rigging and clothing fit:** `toolkits/character-rigging.md`. See the heading below.
 
@@ -134,7 +134,7 @@ When `/track` saves something new, it also adds a line under the right heading a
 - [Handcraft (64 reusable hand animations)](skills/handcraft.md): 64 hand and grip animations, retargetable to your rig
 - [image-blaster](skills/image-blaster.md): turning one image into an explorable 3D world (Gaussian splat environment, movable 3D objects, sound effects) with a local React viewer
 - [Meng To's Skills](skills/mengto-skills.md): 3D scenes, procedural films, landing pages, browser games and illustration in three.js and HTML (285 skills, each a SKILL.md, many with a runnable demo and the prompt that made it)
-- [Physika (agent-friendly physics engine for Blender and USD)](skills/physika.md): Physics and destruction baked in Blender
+- [Physika (agent-friendly physics engine for Blender and USD)](skills/physika.md): Cloth, soft bodies, smoke and destruction baked in Blender and played back
 - [Sierra Water (real-time river and lake for three.js)](skills/sierra-water.md): Rivers, lakes, wakes and a flow solver
 - [Spawnite plugin (game-builder, model-builder, sprite-builder)](skills/spawnite-plugin.md): Building, testing and publishing multiplayer browser games on the Spawnite engine
 - [Unreal MCP (chongdashu)](skills/unreal-mcp.md): Letting an AI assistant drive the Unreal Engine editor (spawn actors, edit blueprints) through MCP
