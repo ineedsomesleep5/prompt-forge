@@ -51,12 +51,17 @@ install: git submodule update --init references/ajian-motion
 - **Feet stay put.** While a foot is planted it drifts 0.7 cm in the middle clip and 3.6 cm in the worst. We used our own checker, not the author's.
 - **Hardly any of them loop.** Only 7 of 200 end in the pose they start in. They are one-off moves, so you still need a normal walk and run cycle around them.
 - **Few repeats.** No two clips are the same body motion, though many are close variations on one move.
-- **They work in Unity, after one fix.** Eight clips (rail vault, second vault, gap jump, ladder, cover, stumble, sprint-and-reverse, jump) played well on a rigged Humanoid character of our own. Planted feet drifted 2.1 cm at most. Arms and legs pointed 4 to 18 degrees away from the original on average, and the pictures looked natural.
+- **They work in Unity, after two fixes.** Eight clips (rail vault, second vault, gap jump, ladder, cover, stumble, sprint-and-reverse, jump) played well on a rigged Humanoid character of our own. Planted feet drifted 2.2 cm at most. Arms and legs pointed 4 to 5 degrees away from the original on average. Flat feet stayed flat, while feet swinging through the air differed more.
 - **Hands stay open.** On the ladder they reach the rungs but don't close. Add grips from `skills/handcraft.md`.
 
 ## Getting a clip into Unity
 
-**Use `parts/bvh-to-unity/` with `--mirror`.** The files are mirrored compared with what BVH tools expect. Converted the ordinary way, Unity accepts them without a warning, but runners lean backwards and legs cross. We saw it only when we looked at pictures.
+**Use `parts/bvh-to-unity/` with `--mirror`, and follow its three Unity steps.** Two things go wrong otherwise, and Unity warns about neither:
+
+1. The files are mirrored compared with what BVH tools expect. Without the fix the body runs back to front, with the head twisted around.
+2. Many clips start mid-run. If Unity builds the avatar from such a clip, it takes that pose as standing still, and feet point into the floor. Build it from `rest.fbx`, which the script writes.
+
+We saw both only by looking at pictures.
 
 Then trim each clip and blend it in and out of your run. Move walls, rails and ladders to fit the clip, or adjust hands and feet in the engine, because the clips assume set heights and distances.
 

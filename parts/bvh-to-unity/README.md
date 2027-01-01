@@ -23,15 +23,24 @@ blender -b --factory-startup --python bvh_to_fbx.py -- --mirror --scale 0.01 --o
 - `--mirror`: needed for Ajian Motion (`skills/ajian-motion.md`). Its files put the actor's right at +X while facing +Z, the opposite of what BVH tools expect.
 - `--scale`: 0.01 when the file is in centimetres, 1 for metres.
 
-Then in Unity, set the FBX's rig to **Humanoid** and play the clip on your own character.
+The folder now holds one FBX per clip and `rest.fbx`, the same skeleton standing still.
+
+In Unity, on each file's **Rig** tab:
+
+1. `rest.fbx`: set Animation Type to **Humanoid** and Avatar Definition to **Create From This Model**.
+2. Every clip: set **Humanoid** and **Copy From Other Avatar**, and choose the avatar of `rest.fbx`.
+3. Play the clips on your own Humanoid character.
 
 ## Check it
 
 1. The script prints `ok` for each file and exits with 1 if one is bad.
-2. **Look at the character from the side.** A mirrored file also passes the script, and Unity still calls its skeleton valid. The signs are a runner who leans backwards and legs that cross.
+2. **Look at the character from the side, feet included.** Unity calls the skeleton valid even when these are wrong:
+   - **Body back to front, head twisted around:** the file needed `--mirror`.
+   - **Feet pointing into the floor:** the avatar came from a clip and not from `rest.fbx`. In our test this also turned arms and legs by up to 18 degrees on average. With `rest.fbx` it was 4 to 5.
 
 ## Traps we hit
 
+- **All clips of one run must share one skeleton.** The script stops if they don't.
 - **Replacing an FBX keeps the old skeleton setup.** If you convert a file again, delete both the FBX and its `.meta` before copying the new one in. Otherwise the pose stays twisted.
 - **Short clips got padded to 250 frames.** That is Blender's default length. The script sets the real one.
 - **Pictures taken in a single editor step can show an old pose.** Call `BakeMesh` on the skinned mesh before each picture.

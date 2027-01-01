@@ -326,6 +326,6 @@ For a model that runs for hours on its own (e.g. GPT Astra in persistence mode),
 ## Patterns from Ajian Motion (`skills/ajian-motion.md`)
 
 - **A checker that names the second.** Measure sliding feet, sinking, sudden jumps and impossible balance, and report when each happens. The agent can then look at that moment instead of the whole clip.
-- **Look, even when every number passes.** Our first conversion was "valid" in Unity and its feet didn't slide, yet the whole body was mirrored. Only a picture showed it.
+- **Look, even when every number passes.** Our first conversion was "valid" in Unity and its feet didn't slide, yet the whole body was mirrored. The next one looked fine until we checked the feet, which no number covered. Look at every part, then add a measurement for what you missed.
 - **Ask for the move, not the keys.** Give speed, turn, side and weight as settings with limits, and let code write the joint angles.
 - **Say how it was made.** The agent reports whether a clip is new, adjusted or taken from the library, so nobody mistakes a near match for the real thing.
