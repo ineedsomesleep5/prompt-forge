@@ -8,6 +8,7 @@ The top half is sorted by hand. The **Full catalog** at the bottom is regenerate
 
 - **Tested code:** `parts/`. Look here before writing something from scratch.
 - **Search:** `catalog.json` lists every entry with its engine, license, cost and whether we have tested it.
+- **Searching from another project:** run `/use-forge <what you need>`. Setup for a new computer is in `.github/README.md`.
 - **Improving a game you already have:** run `/upgrade-game`.
 - **House style:** `engine/house-style.md`. It sets the voice, how long a brief should be, and the order of its sections.
 - **Patterns:** `engine/patterns.md`, the lessons from every study, in one place.

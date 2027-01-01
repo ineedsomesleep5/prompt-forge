@@ -20,6 +20,7 @@ For coding-agent builds (films, games, worlds, sites), use the full brief shape.
 
 - **Kickoff**: the user describes a project they're starting. Read `INDEX.md` and give a starter pack, then a brief (`/kickoff`). If GPT Astra fits better, recommend it (see "Handing off to GPT Astra").
 
+- **Use**: the user is working on another project and wants anything here that helps. Follow `/use-forge`.
 - **Upgrade**: the user points at a game that already exists. Follow `/upgrade-game`.
 - **Forge**: the user wants a new prompt. Follow `engine/house-style.md`, then `engine/forge-method.md`.
 - **Improve**: the user pastes a prompt to make better. Score it with `engine/quality-rubric.md`, then rewrite it.

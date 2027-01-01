@@ -23,8 +23,28 @@ You can also call a mode directly:
 | `/study <paste a prompt or link>` | Dissect someone else's prompt into a study note |
 | `/track <link>` | Add a demo, repo, skill or list of repos (works with X posts) |
 | `/kickoff <your project>` | Get a starter pack of skills, repos, demos and patterns from `INDEX.md`, then a ready-to-run brief |
+| `/use-forge <what you need>` | From any other project: search this library and get the 3 to 5 finds that help most |
 | `/upgrade-game <game folder>` | Run the game, find its weakest points, offer 3 to 5 upgrades, then build and prove the ones you pick |
 | `/log-run <brief + results>` | Record what a model built from one of our briefs |
+
+## Use it from any project
+
+Set it up once per computer. Then every project can search the forge: type `/use-forge <what you need>` in Claude Code, or just ask what the forge has for it.
+
+On Mac, Linux or Git Bash:
+
+```bash
+for d in ~/.claude/skills ~/.agents/skills; do
+  mkdir -p "$d/use-forge"
+  curl -fsSL https://raw.githubusercontent.com/ineedsomesleep5/prompt-forge/main/.claude/skills/use-forge/SKILL.md -o "$d/use-forge/SKILL.md"
+done
+```
+
+The first folder is for Claude Code, the second for Codex. If the library isn't on that computer yet, the skill fetches the light copy by itself.
+
+In a cloud session, or with any other agent, paste this instead:
+
+> Read https://github.com/ineedsomesleep5/prompt-forge/blob/main/.claude/skills/use-forge/SKILL.md and follow it. Find anything useful for this project.
 
 ## Layout
 
@@ -44,7 +64,7 @@ prompts/       Upstream Agent Demos briefs and every model's results (don't edit
 references/    Other repos we study, linked in as submodules (list: references/README.md)
 templates/     Blank templates for every kind of entry
 scripts/       build_index.py regenerates every index
-.claude/skills Slash commands: kickoff, upgrade-game, forge, improve, study, track, log-run
+.claude/skills Slash commands: use-forge, kickoff, upgrade-game, forge, improve, study, track, log-run
 ```
 
 **Copying this repo?** The full one is over 11 GB of mostly video. `AGENTS.md` has a short command for a light copy.

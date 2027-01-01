@@ -26,6 +26,7 @@ git checkout main
 
 | You were asked to | Follow |
 |---|---|
+| Find anything useful for a project | `.claude/skills/use-forge/SKILL.md` |
 | Improve an existing game | `.claude/skills/upgrade-game/SKILL.md` |
 | Start a new game or world | `.claude/skills/kickoff/SKILL.md` |
 | Build a whole game in one go | `library/coding/one-shot-game.md` |
