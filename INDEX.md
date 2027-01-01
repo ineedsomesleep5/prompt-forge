@@ -35,6 +35,7 @@ The top half is sorted by hand. The **Full catalog** at the bottom is regenerate
 - **Tornado, storm sky and flying debris (three.js TSL, MIT-0 code):** Too Close. See `studies/too-close.md`. Copy: `references/spawnite-arcade`.
 - **Lightning, fire, explosions, smoke, water bursts, portals and shields (plain WebGL2 shaders, MIT):** VFX Forge, fifteen effects with full landscapes. See `showcase/vfx-forge/` and `studies/vfx-forge.md`. Copy: `references/vfx-forge`.
 - **Water that glows, breaks and sprays (three.js WebGPU, MIT):** Wave Ride, a giant wave you surf inside, with its full prompt. We ran it. See `showcase/wave-ride/` and `studies/wave-ride.md`. Copy: `references/wave-ride`.
+- **Rain, splashes, lightning, thunder and a rising flood (three.js, ours):** the code in `briefs/stormrunner/generations/opus-5.6-claude-code/src/`. Its notes list the known flaws.
 - **Running water that reacts to the player (raw WebGPU, non-commercial, ideas only):** Water Slide, a tube ride through simulated water. We ran it. See `showcase/water-slide/` and `studies/water-slide.md`. Copy: `references/water-slide`.
 - **Finished worlds with the prompts that made them:** fifteen builds by the author of world-taste, most of them MIT. See `toolkits/prasenjit-builds.md`.
 - **Water (rivers, lakes, wakes, caustics):** Sierra Water. A drop-in three.js block plus a standalone river solver. Code is MIT, art CC BY. See `skills/sierra-water.md`. Copy: `references/sierra-water`.
@@ -156,64 +157,64 @@ When `/track` saves something new, it also adds a line under the right heading a
 
 **Library prompts**
 
-- [Agent System Prompt Scaffold](library/agents/agent-system-prompt.md): agents
-- [Goal + Critic Loop Build Brief](library/agents/goal-critic-loop.md): agents
-- [Open Request Wrapper](library/agents/open-request-wrapper.md): agents
-- [Code Reviewer](library/coding/code-reviewer.md): coding
-- [One-shot game brief](library/coding/one-shot-game.md): coding
-- [Code-Built Film Brief](library/image-video/code-film-brief.md): image-video
-- [Image Prompt Formula](library/image-video/image-prompt.md): image-video
-- [Video Shot Writer](library/image-video/video-shot-writer.md): image-video
-- [Prompt Improver](library/meta/prompt-improver.md): meta
-- [Research Brief](library/research/research-brief.md): research
-- [Plain English Rewrite](library/writing/plain-english-rewrite.md): writing
+- [Agent System Prompt Scaffold](library/agents/agent-system-prompt.md): The starting system prompt for a chatbot, coding agent or support bot
+- [Goal + Critic Loop Build Brief](library/agents/goal-critic-loop.md): A short brief for a visual build (game, world, site, film) where a critic keeps the agent honest
+- [Open Request Wrapper](library/agents/open-request-wrapper.md): Handing an agent a short, wild idea and still getting a clean result and an honest report
+- [Code Reviewer](library/coding/code-reviewer.md): Reviewing a code change for real bugs, not style
+- [One-shot game brief](library/coding/one-shot-game.md): Asking a coding agent for a complete small game in one go, with proof that it works
+- [Code-Built Film Brief](library/image-video/code-film-brief.md): Asking a coding agent for a short film made entirely in code
+- [Image Prompt Formula](library/image-video/image-prompt.md): Writing prompts for Midjourney, Flux, Imagen and similar image models
+- [Video Shot Writer](library/image-video/video-shot-writer.md): Turning a video idea into a shot list with a prompt for each shot
+- [Prompt Improver](library/meta/prompt-improver.md): Making any prompt stronger, in any chat app
+- [Research Brief](library/research/research-brief.md): Getting a sourced briefing you can decide from
+- [Plain English Rewrite](library/writing/plain-english-rewrite.md): Making any text clearer and shorter without losing meaning
 
 **Studies**
 
-- [The Clockmaker (and the Agent Demos brief style)](studies/agent-demos-the-clockmaker.md): RezAIT00
-- [One-line goal prompt for GPT Astra 6.3 in persistence mode](studies/astra-persistence-goal-prompt.md): Pietro Schirano (@skirano)
-- [Backyard POV, a photoreal Blender film by 20 agents (prompt and code study)](studies/backyard-pov.md): Rez (RezAIT00), no license stated
-- [C++ 3D Styles - style atlas, film workflow and independent review](studies/cpp-3d-styles.md): Peter Gostev (@petergostev)
-- [How to build FPS weapons, muzzle flash and sound with AI (workflow notes)](studies/fps-weapons-workflow.md): Leonis (@leozzz515)
-- [The Golden Line build brief](studies/golden-line-brief.md): Prasenjit (StarKnightt)
-- [Hogwarts After Dark - how GPT Astra built a whole three.js world](studies/hogwarts-after-dark.md): Call Me Sensei (@juminoz)
-- [Low Sun (downhill longboard game, raw WebGPU)](studies/low-sun.md): unknown (no name found in the files read)
-- [Five workflow tips for photoreal three.js rooms (no 3D assets)](studies/realistic-threejs-room-tips.md): @maxt3chno
-- [Sea Reel (agent's film pitch and proof folder)](studies/sea-reel.md): JimGHTB12 (run), Opus 5.5 (notes)
-- [Starglade build brief and Nano Banana 3 asset pipeline](studies/starglade.md): Kevin Ngo (@kevin_t_ngo)
-- [Too Close, a multiplayer tornado game (code study)](studies/too-close.md): David Zarinski / Spawnite (MIT-0)
-- [Unreal Night Raid prompt and the "AI game studio" workflow](studies/unreal-night-raid.md): Kensei (@0xKense1)
-- [VFX Forge, fifteen shader effects (code study)](studies/vfx-forge.md): Kevin Ngo (MIT)
-- [Water Slide, simulated water that stays affordable (code study)](studies/water-slide.md): Prasenjit Nayak (StarKnightt), PolyForm Noncommercial 1.0.0
-- [Wave Ride, a breaking wave made in code (prompt and code study)](studies/wave-ride.md): Prasenjit Nayak (StarKnightt), MIT
+- [The Clockmaker (and the Agent Demos brief style)](studies/agent-demos-the-clockmaker.md): Writing a long, strict brief for a short film made in code, with proof steps and a frame-perfect video
+- [One-line goal prompt for GPT Astra 6.3 in persistence mode](studies/astra-persistence-goal-prompt.md): Writing a one-line goal for GPT Astra on an unattended run of many hours, and what Claude can borrow from it
+- [Backyard POV, a photoreal Blender film by 20 agents (prompt and code study)](studies/backyard-pov.md): Natural-looking grass, trees, wind and eyes adapting to light, and running a team of agents on one build
+- [C++ 3D Styles - style atlas, film workflow and independent review](studies/cpp-3d-styles.md): Giving an agent a big style library without flooding its memory, and reviewing a film with fresh eyes
+- [How to build FPS weapons, muzzle flash and sound with AI (workflow notes)](studies/fps-weapons-workflow.md): Weapons, muzzle flash, recoil and gun sounds for a first-person shooter
+- [The Golden Line build brief](studies/golden-line-brief.md): A short brief with a goal and a critic that produced a cinematic train ride in the browser
+- [Hogwarts After Dark - how GPT Astra built a whole three.js world](studies/hogwarts-after-dark.md): Building a huge castle world, village, crowds and music in plain JavaScript with no asset files
+- [Low Sun (downhill longboard game, raw WebGPU)](studies/low-sun.md): Realistic sunset light in a browser racing game, with baked light probes, contact shade, replay tools and cost tests
+- [Five workflow tips for photoreal three.js rooms (no 3D assets)](studies/realistic-threejs-room-tips.md): Making an indoor three.js scene look like a photo, with baked light, photo textures and close-up checks
+- [Sea Reel (agent's film pitch and proof folder)](studies/sea-reel.md): Planning a film as physical events, and proving a code-made water film is real
+- [Starglade build brief and Nano Banana 3 asset pipeline](studies/starglade.md): Making all the pixel art and sounds of a game with an image model, and splitting a build between agents
+- [Too Close, a multiplayer tornado game (code study)](studies/too-close.md): A tornado, storm sky and flying debris in one shader, plus multiplayer lobbies and bots
+- [Unreal Night Raid prompt and the "AI game studio" workflow](studies/unreal-night-raid.md): Prompting an Unreal shooter mission step by step, with numbers, checks and rollbacks
+- [VFX Forge, fifteen shader effects (code study)](studies/vfx-forge.md): Lightning, fire, explosions, smoke, water bursts, portals and shields in plain shaders
+- [Water Slide, simulated water that stays affordable (code study)](studies/water-slide.md): Running water, rapids and foam that react to the player and stay affordable
+- [Wave Ride, a breaking wave made in code (prompt and code study)](studies/wave-ride.md): Ocean waves, spray, foam and sunlight glowing through water
 
 **Projects**
 
-- [Agent Demos](projects/agent-demos.md): prompt-library
-- [Claude Cookbook](projects/anthropic-cookbook.md): course
-- [Anthropic Prompt Engineering Interactive Tutorial](projects/anthropic-prompt-tutorial.md): course
-- [Anthropic Skills](projects/anthropic-skills.md): prompt-library
-- [Awesome ChatGPT Prompts](projects/awesome-chatgpt-prompts.md): prompt-library
-- [DSPy](projects/dspy.md): framework
-- [The Golden Line](projects/golden-line.md): app
-- [Langfuse](projects/langfuse.md): tool
-- [OpenAI Cookbook](projects/openai-cookbook.md): course
-- [Prompt Engineering Guide](projects/prompt-engineering-guide.md): prompt-library
-- [promptfoo](projects/promptfoo.md): eval
-- [Sea Reel](projects/sea-reel.md): app
-- [Spawnite examples and templates](projects/spawnite-examples.md): app
-- [System Prompts and Models of AI Tools](projects/system-prompts-collection.md): prompt-library
+- [Agent Demos](projects/agent-demos.md): Comparing what different AI models build from the same brief, with 60+ finished briefs to learn from
+- [Claude Cookbook](projects/anthropic-cookbook.md): Working examples of common Claude tasks such as tool use, document search and sub-agents
+- [Anthropic Prompt Engineering Interactive Tutorial](projects/anthropic-prompt-tutorial.md): Learning to prompt Claude step by step
+- [Anthropic Skills](projects/anthropic-skills.md): Examples of agent skills to copy when writing your own
+- [Awesome ChatGPT Prompts](projects/awesome-chatgpt-prompts.md): A huge collection of role-play prompts to study
+- [DSPy](projects/dspy.md): Letting code search for the best prompt against a score
+- [The Golden Line](projects/golden-line.md): The source of an endless train ride in three.js, with terrain, trees, sky and cinematic cameras made in code
+- [Langfuse](projects/langfuse.md): Recording, versioning and scoring prompts in a live AI product
+- [OpenAI Cookbook](projects/openai-cookbook.md): Working examples for GPT models and the OpenAI API
+- [Prompt Engineering Guide](projects/prompt-engineering-guide.md): Looking up named prompting techniques and the research behind them
+- [promptfoo](projects/promptfoo.md): Testing prompts against cases and comparing models side by side
+- [Sea Reel](projects/sea-reel.md): The source of a water simulation, renderer and sound made from scratch for one whale film
+- [Spawnite examples and templates](projects/spawnite-examples.md): Full source of four small multiplayer browser games (survival, tycoon, car volleyball, farm)
+- [System Prompts and Models of AI Tools](projects/system-prompts-collection.md): Seeing how real AI coding tools word their system prompts
 
 **Showcase**
 
-- [Backyard POV](showcase/backyard-pov/): film
-- [The Golden Line (endless train ride)](showcase/golden-line/): interactive
-- [Hogwarts After Dark](showcase/hogwarts-after-dark/): world
-- [Sea Reel (humpback breaching a breaking wave)](showcase/sea-reel/): film
-- [Starglade](showcase/starglade/): game
-- [Too Close](showcase/too-close/): game
-- [Unreal Night Raid (special forces mission)](showcase/unreal-night-raid/): game
-- [VFX Forge](showcase/vfx-forge/): interactive
-- [Water Slide (ride a tube from a jungle down into the sea)](showcase/water-slide/): interactive
-- [Wave Ride (surf inside a giant wave)](showcase/wave-ride/): interactive
+- [Backyard POV](showcase/backyard-pov/): Seeing how real a garden, grass and trees can look in Blender, with every brief and the code
+- [The Golden Line (endless train ride)](showcase/golden-line/): A cinematic train ride through endless countryside in the browser
+- [Hogwarts After Dark](showcase/hogwarts-after-dark/): Seeing how big a browser world made only in code can get
+- [Sea Reel (humpback breaching a breaking wave)](showcase/sea-reel/): A whale breaking through a wave, with simulated water, rendering and sound made from scratch
+- [Starglade](showcase/starglade/): A sci-fi pixel-art battle game where an image model made all the art
+- [Too Close](showcase/too-close/): A multiplayer storm-chasing game with a tornado, cars, lobbies, voice chat and bots
+- [Unreal Night Raid (special forces mission)](showcase/unreal-night-raid/): A night-time Unreal shooter mission with its full prompt, covering wet streets, night vision and enemy cover
+- [VFX Forge](showcase/vfx-forge/): Fifteen film-style effects such as lightning, fire, explosions, smoke, portals and shields
+- [Water Slide (ride a tube from a jungle down into the sea)](showcase/water-slide/): A tube ride through simulated water that reacts to the player
+- [Wave Ride (surf inside a giant wave)](showcase/wave-ride/): Surfing inside a giant glowing wave, with its full prompt
 <!-- CATALOG:END -->

@@ -1,11 +1,13 @@
 ---
 title: Agent System Prompt Scaffold
+for: The starting system prompt for a chatbot, coding agent or support bot
 category: agents
 target: claude
 tags: [system-prompt, agent, tools]
 score: 36/40
 status: draft
 added: 2026-12-09
+engine: any
 ---
 
 # Agent System Prompt Scaffold

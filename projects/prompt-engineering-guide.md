@@ -1,10 +1,13 @@
 ---
 name: Prompt Engineering Guide
+for: Looking up named prompting techniques and the research behind them
 url: https://github.com/dair-ai/Prompt-Engineering-Guide
 kind: prompt-library
 license: MIT
 tags: [guide, techniques, papers]
 added: 2026-12-09
+engine: any
+tested: not run here
 ---
 
 # Prompt Engineering Guide

@@ -6,6 +6,7 @@ added: 2026-12-10
 engine: Godot, custom, three.js
 cost: varies
 tested: list only
+tags: [physics, terrain, textures, particles, voxel, pathfinding, animation, meshes, noise, godot]
 ---
 
 # Game engine building blocks

@@ -1,11 +1,13 @@
 ---
 title: Prompt Improver
+for: Making any prompt stronger, in any chat app
 category: meta
 target: any-llm
 tags: [meta-prompting, rewrite, rubric]
 score: 38/40
 status: draft
 added: 2026-12-09
+engine: any
 ---
 
 # Prompt Improver

@@ -1,10 +1,13 @@
 ---
 name: Anthropic Skills
+for: Examples of agent skills to copy when writing your own
 url: https://github.com/anthropics/skills
 kind: prompt-library
 license: mostly Apache-2.0 per its README; check the LICENSE.txt in each skill folder
 tags: [claude, skills, agents]
 added: 2026-12-09
+engine: any
+tested: not run here
 ---
 
 # Anthropic Skills

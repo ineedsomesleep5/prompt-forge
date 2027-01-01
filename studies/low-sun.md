@@ -1,5 +1,6 @@
 ---
 title: Low Sun (downhill longboard game, raw WebGPU)
+for: Realistic sunset light in a browser racing game, with baked light probes, contact shade, replay tools and cost tests
 source: Claude artifact "Low Sun", read from a private copy; original link unknown
 author: unknown (no name found in the files read)
 target: unknown (no prompt or model published)
@@ -8,6 +9,7 @@ added: 2026-12-21
 engine: WebGPU
 cost: unknown
 tested: not run here
+license: unconfirmed (ideas only)
 ---
 
 # Study: Low Sun

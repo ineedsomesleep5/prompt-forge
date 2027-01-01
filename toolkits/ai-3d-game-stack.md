@@ -6,6 +6,7 @@ added: 2026-12-14
 engine: three.js, Blender
 cost: varies
 tested: list only
+tags: [blender, three-js, mcp, procedural, trees, rocks, physics, optimisation, browser-game]
 ---
 
 # AI 3D game stack

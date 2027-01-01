@@ -1,10 +1,14 @@
 ---
 title: Sea Reel (agent's film pitch and proof folder)
+for: Planning a film as physical events, and proving a code-made water film is real
 source: https://github.com/JimGHTB12/sea-reel
 author: JimGHTB12 (run), Opus 5.5 (notes)
 target: claude (Claude Code, Opus 5.5, xhigh)
 tags: [code-film, film-pitch, proof, cuda, fixed-beat-order]
 added: 2026-12-09
+engine: CUDA and Python
+license: none stated
+tested: not run here
 ---
 
 # Study: Sea Reel

@@ -7,6 +7,7 @@ engine: three.js
 license: mostly MIT; two non-commercial, three with none stated
 cost: varies
 tested: Wave Ride and Water Slide only
+tags: [three-js, worlds, wave, jungle, city, driving, cycling, destruction, sword-fight, prompts]
 ---
 
 # Prasenjit's open worlds and games

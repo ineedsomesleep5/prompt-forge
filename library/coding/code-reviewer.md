@@ -1,11 +1,13 @@
 ---
 title: Code Reviewer
+for: Reviewing a code change for real bugs, not style
 category: coding
 target: claude
 tags: [code-review, bugs, pull-request]
 score: 37/40
 status: draft
 added: 2026-12-09
+engine: any
 ---
 
 # Code Reviewer

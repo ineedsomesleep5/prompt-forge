@@ -1,10 +1,13 @@
 ---
 name: promptfoo
+for: Testing prompts against cases and comparing models side by side
 url: https://github.com/promptfoo/promptfoo
 kind: eval
 license: MIT
 tags: [testing, evals, red-teaming]
 added: 2026-12-09
+engine: any
+tested: not run here
 ---
 
 # promptfoo

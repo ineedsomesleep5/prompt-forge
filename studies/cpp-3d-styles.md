@@ -1,10 +1,14 @@
 ---
 title: C++ 3D Styles - style atlas, film workflow and independent review
+for: Giving an agent a big style library without flooding its memory, and reviewing a film with fresh eyes
 source: https://github.com/petergpt/cpp-3d-styles/blob/main/skills/code-to-video-cpp/references/filmmaking.md
 author: Peter Gostev (@petergostev)
 target: gpt (GPT-6.3-Astra); lessons adapted for claude
 tags: [film, cpp, style-library, review, context-hygiene, gpt-astra]
 added: 2026-12-11
+engine: C++
+license: MIT
+tested: not run here
 ---
 
 # Study: C++ 3D Styles and what Claude can take from Astra workflows

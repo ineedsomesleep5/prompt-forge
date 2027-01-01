@@ -1,5 +1,6 @@
 ---
 title: Hogwarts After Dark - how GPT Astra built a whole three.js world
+for: Building a huge castle world, village, crowds and music in plain JavaScript with no asset files
 source: https://www.callmesensei.app/experiments/hogwarts-after-dark
 author: Call Me Sensei (@juminoz)
 target: gpt (GPT-6.3 Astra, Ultra effort); lessons for claude too
@@ -8,6 +9,7 @@ added: 2026-12-12
 engine: three.js
 cost: unknown
 tested: not run here
+license: none stated (fan work of a known brand, methods only)
 ---
 
 # Study: Hogwarts After Dark

@@ -1,11 +1,13 @@
 ---
 title: Plain English Rewrite
+for: Making any text clearer and shorter without losing meaning
 category: writing
 target: any-llm
 tags: [editing, clarity, rewrite]
 score: 37/40
 status: draft
 added: 2026-12-09
+engine: any
 ---
 
 # Plain English Rewrite

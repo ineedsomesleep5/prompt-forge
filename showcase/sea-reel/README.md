@@ -1,11 +1,15 @@
 ---
 title: Sea Reel (humpback breaching a breaking wave)
+for: A whale breaking through a wave, with simulated water, rendering and sound made from scratch
 author: JimGHTB12
 source: https://github.com/JimGHTB12/sea-reel
 made_with: Claude Code + Opus 5.5 (xhigh), one 6 h 20 min run, no follow-ups
 kind: film
 code: in repo (no license)
 added: 2026-12-09
+engine: CUDA and Python
+tested: not run here
+tags: [film, ocean, water, whale, fluid-simulation, path-tracing, sound]
 ---
 
 # Sea Reel

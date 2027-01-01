@@ -1,5 +1,6 @@
 ---
 title: Unreal Night Raid prompt and the "AI game studio" workflow
+for: Prompting an Unreal shooter mission step by step, with numbers, checks and rollbacks
 source: https://x.com/0xKense1/status/2130676295730155525
 author: Kensei (@0xKense1)
 target: claude (Claude Code, Opus 5.5 builder, Fable 5.2 director, Unreal Engine 5.8)

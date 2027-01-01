@@ -1,5 +1,6 @@
 ---
 title: VFX Forge, fifteen shader effects (code study)
+for: Lightning, fire, explosions, smoke, water bursts, portals and shields in plain shaders
 source: https://github.com/kevintngo/vfx-forge
 author: Kevin Ngo (MIT)
 target: Claude Opus 5.6
@@ -8,6 +9,7 @@ added: 2026-12-23
 engine: WebGL2
 cost: high; 8 to 13 ms a frame on an M5 Max by the author
 tested: not run here
+license: MIT
 ---
 
 # Study: VFX Forge

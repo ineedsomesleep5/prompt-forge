@@ -1,10 +1,13 @@
 ---
 name: Agent Demos
+for: Comparing what different AI models build from the same brief, with 60+ finished briefs to learn from
 url: https://github.com/RezAIT00/agent-demos
 kind: prompt-library
 license: none stated
 tags: [coding-agents, benchmarks, three-js, code-film, model-comparison]
 added: 2026-12-09
+engine: any
+tested: not run here
 ---
 
 # Agent Demos

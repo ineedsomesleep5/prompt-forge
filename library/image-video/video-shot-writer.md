@@ -1,11 +1,13 @@
 ---
 title: Video Shot Writer
+for: Turning a video idea into a shot list with a prompt for each shot
 category: image-video
 target: claude
 tags: [video, sora, veo, shot-list, storyboard]
 score: 37/40
 status: draft
 added: 2026-12-09
+engine: any
 ---
 
 # Video Shot Writer

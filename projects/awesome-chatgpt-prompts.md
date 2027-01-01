@@ -1,10 +1,13 @@
 ---
 name: Awesome ChatGPT Prompts
+for: A huge collection of role-play prompts to study
 url: https://github.com/f/awesome-chatgpt-prompts
 kind: prompt-library
 license: MIT for code; prompt text dedicated to the public domain (see its LICENSE)
 tags: [role-prompts, collection]
 added: 2026-12-09
+engine: any
+tested: not run here
 ---
 
 # Awesome ChatGPT Prompts

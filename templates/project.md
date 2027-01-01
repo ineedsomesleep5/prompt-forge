@@ -1,5 +1,6 @@
 ---
 name: {{Project name}}
+for: {{what it helps you build or do, in plain words}}
 url: {{https://github.com/owner/repo}}
 kind: {{prompt-library | tool | framework | eval | agent | app | course | dataset}}
 license: {{MIT | Apache-2.0 | unknown}}

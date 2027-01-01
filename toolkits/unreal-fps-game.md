@@ -6,6 +6,7 @@ added: 2026-12-10
 engine: Unreal
 cost: varies
 tested: list only
+tags: [unreal, fps, shooter, weapons, movement, enemy-ai, real-cities, sound, performance, mcp]
 ---
 
 # Unreal FPS game toolkit

@@ -6,6 +6,7 @@ added: 2026-12-11
 engine: three.js
 cost: varies
 tested: list only
+tags: [three-js, walks, landscape, moss, film, websites, prompts]
 ---
 
 # Meng To's builds and repos

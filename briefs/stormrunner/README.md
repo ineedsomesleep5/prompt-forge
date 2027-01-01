@@ -1,3 +1,10 @@
+---
+title: Stormrunner, a one-shot browser game
+for: A complete small browser game made from one prompt, with rain, lightning, thunder and a rising flood
+engine: three.js
+tags: [game, one-shot, rain, lightning, thunder, storm, flood, weather, autopilot, three-js, sound]
+---
+
 # Stormrunner: a one-shot browser game
 
 [`prompt.md`](prompt.md) asks a coding agent for a complete small game: cross a moor in a storm where high ground draws lightning and low ground slowly floods. It is our test of the reusable template in `library/coding/one-shot-game.md`.

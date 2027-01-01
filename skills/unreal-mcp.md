@@ -10,6 +10,7 @@ added: 2026-12-10
 engine: Unreal
 cost: offline tool
 tested: not run here
+tags: [unreal, mcp, editor, blueprints]
 ---
 
 # Unreal MCP (chongdashu)

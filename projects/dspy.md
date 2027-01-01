@@ -1,10 +1,13 @@
 ---
 name: DSPy
+for: Letting code search for the best prompt against a score
 url: https://github.com/stanfordnlp/dspy
 kind: framework
 license: MIT
 tags: [optimization, pipelines, python]
 added: 2026-12-09
+engine: any
+tested: not run here
 ---
 
 # DSPy

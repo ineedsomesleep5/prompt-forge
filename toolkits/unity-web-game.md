@@ -6,6 +6,7 @@ engine: Unity
 cost: varies
 tested: used in Starved Games where marked
 added: 2026-12-23
+tags: [unity, webgl, multiplayer, water, lightning, weather, animation, characters, performance, sounds]
 ---
 
 # Unity game toolkit

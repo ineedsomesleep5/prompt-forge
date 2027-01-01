@@ -1,5 +1,6 @@
 ---
 title: The Golden Line (endless train ride)
+for: A cinematic train ride through endless countryside in the browser
 author: Prasenjit (StarKnightt)
 source: https://github.com/StarKnightt/golden-line
 made_with: Claude Code + Sonnet (next), with the world-taste skill
@@ -9,6 +10,7 @@ prompt: https://github.com/StarKnightt/golden-line/blob/master/PROMPT.md
 added: 2026-12-09
 engine: three.js
 tested: not run here
+tags: [three-js, webgpu, train, terrain, trees, sky, golden-hour, cameras, procedural]
 ---
 
 # The Golden Line

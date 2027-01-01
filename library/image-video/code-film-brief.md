@@ -1,11 +1,13 @@
 ---
 title: Code-Built Film Brief
+for: Asking a coding agent for a short film made entirely in code
 category: image-video
 target: claude
 tags: [code-film, three-js, coding-agent, long-brief, proof-gates, video]
 score: 37/40
 status: draft
 added: 2026-12-09
+engine: any
 ---
 
 # Code-Built Film Brief

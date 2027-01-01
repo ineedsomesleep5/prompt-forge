@@ -1,11 +1,13 @@
 ---
 title: Open Request Wrapper
+for: Handing an agent a short, wild idea and still getting a clean result and an honest report
 category: agents
 target: claude
 tags: [coding-agent, open-brief, house-style]
 score: 37/40
 status: draft
 added: 2026-12-09
+engine: any
 ---
 
 # Open Request Wrapper

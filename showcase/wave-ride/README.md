@@ -1,5 +1,6 @@
 ---
 title: Wave Ride (surf inside a giant wave)
+for: Surfing inside a giant glowing wave, with its full prompt
 author: Prasenjit Nayak (@prasenx, StarKnightt)
 source: https://x.com/prasenx/status/2135795913511837700
 made_with: Claude Code + Opus 5.6 (high effort), with the world-taste skill
@@ -9,6 +10,7 @@ prompt: https://github.com/StarKnightt/wave-ride/blob/main/PROMPT.md
 engine: three.js
 tested: yes, on an RTX 2070 SUPER at 1080p (about 67 fps while riding)
 added: 2026-12-23
+tags: [water, ocean, wave, surfing, spray, foam, dolphins, sunlight, webgpu, three-js]
 ---
 
 # Wave Ride

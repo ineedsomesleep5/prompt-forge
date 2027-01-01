@@ -29,7 +29,7 @@ You can also call a mode directly:
 
 ## Use it from any project
 
-Set it up once per computer. Then every project can search the forge: type `/use-forge <what you need>` in Claude Code, or just ask what the forge has for it.
+Set it up once per computer. Then every project can search the forge: type `/use-forge <what you need>` in Claude Code or `$use-forge` in Codex, or just ask what the forge has for it.
 
 On Mac, Linux or Git Bash:
 

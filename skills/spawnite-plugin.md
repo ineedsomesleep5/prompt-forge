@@ -10,6 +10,7 @@ added: 2026-12-23
 engine: Spawnite (three.js)
 cost: unknown
 tested: not run here
+tags: [multiplayer, browser-game, models, sprites, publishing]
 ---
 
 # Spawnite plugin

@@ -1,11 +1,13 @@
 ---
 title: Goal + Critic Loop Build Brief
+for: A short brief for a visual build (game, world, site, film) where a critic keeps the agent honest
 category: agents
 target: claude
 tags: [coding-agent, goal, critic-loop, short-brief, visual-build]
 score: 36/40
 status: draft
 added: 2026-12-09
+engine: any
 ---
 
 # Goal + Critic Loop Build Brief

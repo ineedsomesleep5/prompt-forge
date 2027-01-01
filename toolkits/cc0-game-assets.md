@@ -6,6 +6,7 @@ engine: any
 cost: low
 tested: used in Starved Games
 added: 2026-12-23
+tags: [sounds, music, characters, animals, animation, cc0, free-assets, unity]
 ---
 
 # Free game assets we have shipped

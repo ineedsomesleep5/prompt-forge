@@ -6,6 +6,7 @@ added: 2026-12-18
 engine: Unity, any engine
 cost: offline tool
 tested: list only
+tags: [character, rigging, clothing, skin-weights, animation, retarget, tripo, meshy, blender, unity]
 ---
 
 # Character modeling, rigging and clothing fit

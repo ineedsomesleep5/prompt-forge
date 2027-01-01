@@ -1,5 +1,6 @@
 ---
 title: The Golden Line build brief
+for: A short brief with a goal and a critic that produced a cinematic train ride in the browser
 source: https://github.com/StarKnightt/golden-line/blob/master/PROMPT.md
 author: Prasenjit (StarKnightt)
 target: claude (Claude Code)
@@ -8,6 +9,7 @@ added: 2026-12-09
 engine: three.js
 cost: unknown
 tested: not run here
+license: MIT
 ---
 
 # Study: The Golden Line build brief

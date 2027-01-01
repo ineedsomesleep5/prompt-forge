@@ -6,6 +6,7 @@ added: 2026-12-10
 engine: any
 cost: offline tool; paid APIs
 tested: list only
+tags: [images, nano-banana, gaussian-splat, parallax, slides, websites, mcp]
 ---
 
 # Nano Banana repos

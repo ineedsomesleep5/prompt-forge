@@ -1,10 +1,13 @@
 ---
 name: Anthropic Prompt Engineering Interactive Tutorial
+for: Learning to prompt Claude step by step
 url: https://github.com/anthropics/prompt-eng-interactive-tutorial
 kind: course
 license: none stated (GitHub finds no license file)
 tags: [claude, tutorial, fundamentals]
 added: 2026-12-09
+engine: any
+tested: not run here
 ---
 
 # Anthropic Prompt Engineering Interactive Tutorial

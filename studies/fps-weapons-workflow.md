@@ -1,5 +1,6 @@
 ---
 title: How to build FPS weapons, muzzle flash and sound with AI (workflow notes)
+for: Weapons, muzzle flash, recoil and gun sounds for a first-person shooter
 source: https://x.com/leozzz515/status/2130359230758842700
 author: Leonis (@leozzz515)
 target: claude (Opus 5.5, Fable 5.2) with Unity URP

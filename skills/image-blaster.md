@@ -10,6 +10,7 @@ added: 2026-12-10
 engine: three.js
 cost: high; paid APIs
 tested: not run here
+tags: [image-to-3d, gaussian-splat, world, props, sound]
 ---
 
 # image-blaster

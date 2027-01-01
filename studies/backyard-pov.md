@@ -1,5 +1,6 @@
 ---
 title: Backyard POV, a photoreal Blender film by 20 agents (prompt and code study)
+for: Natural-looking grass, trees, wind and eyes adapting to light, and running a team of agents on one build
 source: https://github.com/RezAIT00/agent-demos/tree/main/prompts/backyard-pov
 author: Rez (RezAIT00), no license stated
 target: claude (Claude Code, 20 Opus 5.6 agents, xhigh)
@@ -8,6 +9,7 @@ added: 2026-12-23
 engine: Blender
 cost: offline; about 9 s a frame on an RTX 3090 by the author
 tested: not run here
+license: none stated (ideas only)
 ---
 
 # Study: Backyard POV

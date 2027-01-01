@@ -1,10 +1,13 @@
 ---
 name: Langfuse
+for: Recording, versioning and scoring prompts in a live AI product
 url: https://github.com/langfuse/langfuse
 kind: tool
 license: MIT, except its ee/ folders (separate license)
 tags: [observability, prompt-management, tracing]
 added: 2026-12-09
+engine: any
+tested: not run here
 ---
 
 # Langfuse

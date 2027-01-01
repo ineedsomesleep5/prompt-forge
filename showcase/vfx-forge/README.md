@@ -1,5 +1,6 @@
 ---
 title: VFX Forge
+for: Fifteen film-style effects such as lightning, fire, explosions, smoke, portals and shields
 author: Kevin Ngo (@kevin_t_ngo)
 source: https://x.com/kevin_t_ngo/status/2135360835937772021
 made_with: Claude Opus 5.6 + hand-written WebGL2 / GLSL, no libraries; sound effects in the post's video made on fal
@@ -8,6 +9,7 @@ code: https://github.com/kevintngo/vfx-forge (MIT)
 added: 2026-12-23
 engine: WebGL2
 tested: not run here
+tags: [vfx, lightning, fire, explosion, smoke, frost, water, portal, shield, meteor, black-hole, webgl2, shaders]
 ---
 
 # VFX Forge

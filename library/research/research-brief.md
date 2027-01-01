@@ -1,11 +1,13 @@
 ---
 title: Research Brief
+for: Getting a sourced briefing you can decide from
 category: research
 target: any-llm
 tags: [research, sources, analysis]
 score: 36/40
 status: draft
 added: 2026-12-09
+engine: any
 ---
 
 # Research Brief

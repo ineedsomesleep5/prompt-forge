@@ -1,5 +1,6 @@
 ---
 title: Unreal Night Raid (special forces mission)
+for: A night-time Unreal shooter mission with its full prompt, covering wet streets, night vision and enemy cover
 author: Kensei (@0xKense1)
 source: https://x.com/0xKense1/status/2130676295730155525
 made_with: Claude Code + Opus 5.5 (builder), Fable 5.2 (director), Unreal Engine 5.8
@@ -8,6 +9,7 @@ code: not released
 added: 2026-12-10
 engine: Unreal
 tested: not run here
+tags: [game, unreal, fps, shooter, night, rain, wet-street, puddles, night-vision, enemy-ai]
 ---
 
 # Unreal Night Raid

@@ -1,5 +1,6 @@
 ---
 title: Water Slide, simulated water that stays affordable (code study)
+for: Running water, rapids and foam that react to the player and stay affordable
 source: https://github.com/StarKnightt/water-slide
 author: Prasenjit Nayak (StarKnightt), PolyForm Noncommercial 1.0.0
 target: claude (Claude Code, Opus 5.6)

@@ -1,5 +1,6 @@
 ---
 title: Hogwarts After Dark
+for: Seeing how big a browser world made only in code can get
 author: Call Me Sensei / Hyperbond Studio (@juminoz, co-founder)
 source: https://x.com/juminoz/status/2131618062478778389
 made_with: GPT-6.3 Astra (Ultra effort). three.js r187, WebGL2, Web Audio, plain JavaScript, Vite
@@ -9,6 +10,7 @@ prompt: not published (3,140 requests across 42 threads, heavily steered)
 added: 2026-12-12
 engine: three.js
 tested: not run here
+tags: [three-js, webgl2, castle, village, forest, lake, crowds, night, music, procedural]
 ---
 
 # Hogwarts After Dark

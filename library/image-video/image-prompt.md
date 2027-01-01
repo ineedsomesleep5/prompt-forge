@@ -1,11 +1,13 @@
 ---
 title: Image Prompt Formula
+for: Writing prompts for Midjourney, Flux, Imagen and similar image models
 category: image-video
 target: midjourney
 tags: [image, midjourney, flux, formula]
 score: 36/40
 status: draft
 added: 2026-12-09
+engine: any
 ---
 
 # Image Prompt Formula

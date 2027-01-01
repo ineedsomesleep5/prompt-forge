@@ -1,5 +1,6 @@
 ---
 name: The Golden Line
+for: The source of an endless train ride in three.js, with terrain, trees, sky and cinematic cameras made in code
 url: https://github.com/StarKnightt/golden-line
 kind: app
 license: MIT

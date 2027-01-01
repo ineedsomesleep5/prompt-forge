@@ -1,5 +1,6 @@
 ---
 title: Too Close
+for: A multiplayer storm-chasing game with a tornado, cars, lobbies, voice chat and bots
 author: David Zarinski (@Pixel369)
 source: https://x.com/Pixel369/status/2135592256501608496
 made_with: Claude Opus (version not stated) + three.js (WebGPU/TSL) on the Spawnite engine
@@ -8,6 +9,7 @@ code: https://github.com/spawnite/arcade/tree/main/too-close (code MIT-0; engine
 added: 2026-12-23
 engine: three.js on Spawnite
 tested: not run here
+tags: [game, multiplayer, tornado, storm, weather, cars, lobbies, voice-chat, bots, three-js, webgpu]
 ---
 
 # Too Close

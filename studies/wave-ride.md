@@ -1,5 +1,6 @@
 ---
 title: Wave Ride, a breaking wave made in code (prompt and code study)
+for: Ocean waves, spray, foam and sunlight glowing through water
 source: https://github.com/StarKnightt/wave-ride
 author: Prasenjit Nayak (StarKnightt), MIT
 target: claude (Claude Code, Opus 5.6, high effort)

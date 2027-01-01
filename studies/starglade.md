@@ -1,5 +1,6 @@
 ---
 title: Starglade build brief and Nano Banana 3 asset pipeline
+for: Making all the pixel art and sounds of a game with an image model, and splitting a build between agents
 source: https://github.com/kevintngo/starglade/blob/main/BRIEF.md
 author: Kevin Ngo (@kevin_t_ngo)
 target: claude (multi-agent build) + nano-banana-3
@@ -8,6 +9,7 @@ added: 2026-12-11
 engine: WebGL2
 cost: unknown
 tested: not run here
+license: none stated
 ---
 
 # Study: Starglade's brief and asset pipeline

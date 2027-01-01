@@ -1,5 +1,6 @@
 ---
 title: Too Close, a multiplayer tornado game (code study)
+for: A tornado, storm sky and flying debris in one shader, plus multiplayer lobbies and bots
 source: https://github.com/spawnite/arcade/tree/main/too-close
 author: David Zarinski / Spawnite (MIT-0)
 target: Claude Opus (version not stated)
@@ -8,6 +9,7 @@ added: 2026-12-23
 engine: three.js on Spawnite
 cost: medium; about 58 FPS on an RTX 2070 by the author
 tested: not run here
+license: MIT-0 (code)
 ---
 
 # Study: Too Close

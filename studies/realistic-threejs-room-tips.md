@@ -1,5 +1,6 @@
 ---
 title: Five workflow tips for photoreal three.js rooms (no 3D assets)
+for: Making an indoor three.js scene look like a photo, with baked light, photo textures and close-up checks
 source: https://x.com/maxt3chno/status/2132245939792605261
 author: @maxt3chno
 target: any coding agent (made with GPT-6.3 Astra, High effort, 6 stages); applies to claude

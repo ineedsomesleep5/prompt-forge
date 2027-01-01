@@ -43,7 +43,7 @@ Say which one you'd do first and why. **Wait for the user to pick**, unless they
 - One upgrade at a time, one commit each, so any of them can be dropped.
 - Browser code never drops into Unity. Port the idea to C# or HLSL.
 - Copied or ported code keeps its license text, and the game's credits file gets a line with the link, author and license.
-- Fetch a reference only when you need it: `git -C forge submodule update --init references/<name>`.
+- Fetch a reference only when you need it: `git -C forge submodule update --init --depth 1 references/<name>`.
 - Flashing effects need a gentler option in the settings.
 
 ## 6. Prove it

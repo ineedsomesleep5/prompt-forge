@@ -1,10 +1,13 @@
 ---
 name: OpenAI Cookbook
+for: Working examples for GPT models and the OpenAI API
 url: https://github.com/openai/openai-cookbook
 kind: course
 license: MIT
 tags: [gpt, recipes, guides]
 added: 2026-12-09
+engine: any
+tested: not run here
 ---
 
 # OpenAI Cookbook

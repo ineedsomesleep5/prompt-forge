@@ -1,6 +1,7 @@
 ---
 title: {{Toolkit name}}
 for: {{the kind of build it supports}}
+tags: [{{tag}}]
 source: {{where the list came from, or "ours"}}
 engine: {{Unity | Unreal | three.js | WebGL2 | Blender | any}}
 cost: {{frame cost, or unknown}}

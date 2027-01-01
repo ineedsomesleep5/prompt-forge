@@ -1,10 +1,13 @@
 ---
 name: Claude Cookbook
+for: Working examples of common Claude tasks such as tool use, document search and sub-agents
 url: https://github.com/anthropics/anthropic-cookbook
 kind: course
 license: MIT
 tags: [claude, recipes, tool-use, rag]
 added: 2026-12-09
+engine: any
+tested: not run here
 ---
 
 # Claude Cookbook

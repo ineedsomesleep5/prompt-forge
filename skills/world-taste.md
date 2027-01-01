@@ -10,6 +10,7 @@ added: 2026-12-10
 engine: three.js
 cost: none (guidance)
 tested: not run here
+tags: [three-js, webgpu, world, art-direction, lighting, reference-photos, critic-loop]
 ---
 
 # world-taste

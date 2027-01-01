@@ -1,5 +1,6 @@
 ---
 title: {{Title}}
+for: {{when to reach for it, in plain words}}
 category: {{coding | writing | research | image-video | agents | meta}}
 target: {{claude | gpt | any-llm | midjourney | flux | sora | veo | suno}}
 tags: [{{tag}}, {{tag}}]

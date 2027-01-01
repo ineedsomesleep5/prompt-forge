@@ -3,6 +3,7 @@ name: {{Skill name}}
 url: {{https://github.com/owner/repo}}
 kind: {{skill | plugin | mcp-server}}
 for: {{what kind of work it helps with}}
+tags: [{{tag}}]
 works_with: {{Claude Code, Codex, Cursor...}}
 license: {{MIT | unknown | none stated}}
 install: {{the install command, or "see the repo README"}}

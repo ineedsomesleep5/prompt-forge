@@ -1,10 +1,13 @@
 ---
 name: System Prompts and Models of AI Tools
+for: Seeing how real AI coding tools word their system prompts
 url: https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools
 kind: prompt-library
 license: GPL-3.0
 tags: [system-prompts, agents, coding-tools]
 added: 2026-12-09
+engine: any
+tested: not run here
 ---
 
 # System Prompts and Models of AI Tools

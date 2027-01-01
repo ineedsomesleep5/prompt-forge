@@ -1,5 +1,6 @@
 ---
 title: Water Slide (ride a tube from a jungle down into the sea)
+for: A tube ride through simulated water that reacts to the player
 author: Prasenjit Nayak (@prasenx, StarKnightt)
 source: https://x.com/prasenx/status/2138998633941139957
 made_with: Claude Code + Opus 5.6, with the world-taste skill
@@ -8,6 +9,7 @@ code: in repo (PolyForm Noncommercial 1.0.0, no commercial use)
 engine: raw WebGPU, no engine
 tested: yes, on an RTX 2070 SUPER at 1080p (about 71 fps, after it lowered its own resolution to 78%)
 added: 2027-01-01
+tags: [water, slide, river, rapids, foam, jungle, ocean, first-person, webgpu, simulation]
 ---
 
 # Water Slide

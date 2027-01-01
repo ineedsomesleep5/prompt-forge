@@ -6,6 +6,7 @@ added: 2026-12-20
 engine: Blender, any engine
 cost: offline tool
 tested: list only
+tags: [blender, character, rigging, cloak, spring-bones, textures, smoke, fire, lightning]
 ---
 
 # Blender character + VFX pipeline (Claude drives Blender)

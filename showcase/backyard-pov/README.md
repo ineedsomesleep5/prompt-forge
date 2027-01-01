@@ -1,5 +1,6 @@
 ---
 title: Backyard POV
+for: Seeing how real a garden, grass and trees can look in Blender, with every brief and the code
 author: Rez (@RezAIT00), shared by Mirza (@b1rkh0ff)
 source: https://x.com/RezAIT00/status/2135379666839933154
 made_with: Claude Code + 20 Opus 5.6 agents (xhigh) and one orchestrating agent, Blender 5.2 Cycles, Python
@@ -9,6 +10,7 @@ prompt: https://github.com/RezAIT00/agent-demos/blob/main/prompts/backyard-pov/p
 engine: Blender
 tested: not run here; we watched sampled frames of the video
 added: 2026-12-23
+tags: [blender, photoreal, garden, grass, trees, wind, first-person, film, agent-team]
 ---
 
 # Backyard POV

@@ -1,5 +1,7 @@
 ---
 title: {{Title}}
+for: {{what it is worth looking at for, in plain words}}
+tags: [{{what you can see in it, e.g. water, rain, city}}]
 author: {{who made it}}
 source: {{link to the repo, post or page}}
 made_with: {{harness + model(s) + engine}}

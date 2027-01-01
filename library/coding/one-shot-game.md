@@ -1,11 +1,13 @@
 ---
 title: One-shot game brief
+for: Asking a coding agent for a complete small game in one go, with proof that it works
 category: coding
 target: claude, gpt
 tags: [game, browser, unity, one-shot, gates, autopilot, tests]
 score: not scored
 status: tested once through `briefs/stormrunner/`; improved after that run, not rerun
 added: 2026-12-23
+engine: any
 ---
 
 # One-shot game brief

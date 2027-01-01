@@ -1,5 +1,6 @@
 ---
 title: Starglade
+for: A sci-fi pixel-art battle game where an image model made all the art
 author: Kevin Ngo (@kevin_t_ngo)
 source: https://x.com/kevin_t_ngo/status/2131041299927339474
 made_with: Claude (code, with a planner/lane agent setup) + Nano Banana 3 on fal (all art, and sound effects drawn as spectrograms) + ElevenLabs (music, voices); custom WebGL2 engine, TypeScript, Vite
@@ -9,6 +10,7 @@ prompt: https://github.com/kevintngo/starglade/blob/main/BRIEF.md
 added: 2026-12-11
 engine: WebGL2
 tested: not run here
+tags: [game, pixel-art, moba, abilities, minions, bot, hud, nano-banana, sound]
 ---
 
 # Starglade

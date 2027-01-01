@@ -1,10 +1,13 @@
 ---
 name: Sea Reel
+for: The source of a water simulation, renderer and sound made from scratch for one whale film
 url: https://github.com/JimGHTB12/sea-reel
 kind: app
 license: none stated
 tags: [code-film, cuda, fluid-simulation, path-tracing, synthesized-audio, opus, proof]
 added: 2026-12-09
+engine: CUDA and Python
+tested: not run here
 ---
 
 # Sea Reel

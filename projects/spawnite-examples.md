@@ -1,5 +1,6 @@
 ---
 name: Spawnite examples and templates
+for: Full source of four small multiplayer browser games (survival, tycoon, car volleyball, farm)
 url: https://github.com/spawnite/examples
 kind: app
 license: MIT-0 (code); assets vary by catalog.json; engine is closed (Spawnite License 1.0)

@@ -94,11 +94,7 @@ def main():
     for d in sorted(p for p in br.iterdir() if p.is_dir()) if br.exists() else []:
         if not (d / "prompt.md").exists():
             continue
-        title = d.name
-        readme = d / "README.md"
-        if readme.exists():
-            first = readme.read_text(encoding="utf-8").splitlines()[0]
-            title = first.lstrip("# ").strip() or d.name
+        title = frontmatter(d / "README.md").get("title", d.name) if (d / "README.md").exists() else d.name
         words = len((d / "prompt.md").read_text(encoding="utf-8").split())
         gens = d / "generations"
         runs = len([g for g in gens.iterdir() if g.is_dir()]) if gens.exists() else 0
@@ -199,9 +195,9 @@ def machine_catalog() -> int:
         add("showcase", d, m)
     for d in sorted((ROOT / "briefs").iterdir()):
         if (d / "prompt.md").exists():
-            title = (d / "README.md").read_text(encoding="utf-8").splitlines()[0].lstrip("# ").strip() if (d / "README.md").exists() else d.name
+            m = frontmatter(d / "README.md") if (d / "README.md").exists() else {}
             runs = len([g for g in (d / "generations").iterdir() if g.is_dir()]) if (d / "generations").exists() else 0
-            add("brief", d, {"title": title, "tested": f"{runs} recorded runs"})
+            add("brief", d, {**m, "tested": f"{runs} recorded runs"})
     (ROOT / "catalog.json").write_text(json.dumps(out, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     return len(out)
 
@@ -230,6 +226,9 @@ def check() -> list:
             elif (ROOT / p).exists():
                 continue
             problems.append(f"{doc.relative_to(ROOT).as_posix()} points to {p}, which doesn't exist")
+    # Agents find entries by searching these two fields. Without them an entry is saved but never found.
+    for e in json.loads((ROOT / "catalog.json").read_text(encoding="utf-8")):
+        problems += [f"{e['path']} has no '{key}' in its frontmatter" for key in ("for", "tags") if e[key] in ("", "unknown", [])]
     return problems
 
 
@@ -240,8 +239,8 @@ def catalog():
         return
     lines = ["## Full catalog (generated)", ""]
     groups = [("Skills", "skills", "name", "for"), ("Toolkits", "toolkits", "title", "for"),
-              ("Library prompts", "library", "title", "category"), ("Studies", "studies", "title", "author"),
-              ("Projects", "projects", "name", "kind")]
+              ("Library prompts", "library", "title", "for"), ("Studies", "studies", "title", "for"),
+              ("Projects", "projects", "name", "for")]
     for label, folder, name_key, desc_key in groups:
         rows = [f"- [{m.get(name_key, p.stem)}]({p.relative_to(ROOT).as_posix()}): {m.get(desc_key, '')}"
                 for p, m in entries(ROOT / folder)]
@@ -252,7 +251,7 @@ def catalog():
     for d in sorted(p for p in sc.iterdir() if p.is_dir()) if sc.exists() else []:
         m = frontmatter(d / "README.md") if (d / "README.md").exists() else {}
         if m:
-            rows.append(f"- [{m.get('title', d.name)}](showcase/{d.name}/): {m.get('kind', '')}")
+            rows.append(f"- [{m.get('title', d.name)}](showcase/{d.name}/): {m.get('for', '')}")
     if rows:
         lines += ["**Showcase**", ""] + rows + [""]
     rows = [f"- [{m.get('name', d.name)}](parts/{d.name}/): {m.get('for', '')}" for d, m in folders(ROOT / "parts")]

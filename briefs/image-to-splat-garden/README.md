@@ -1,3 +1,10 @@
+---
+title: Image to splat, swap a three.js scene for a real-looking Gaussian splat
+for: Turning one AI image into a real-looking 3D place (Gaussian splat) on your own computer
+engine: three.js
+tags: [gaussian-splat, image-to-3d, garden, walk, phone, local-gpu]
+---
+
 # Image to splat: swap a three.js scene for a real-looking Gaussian splat
 
 [`prompt.md`](prompt.md) asks a coding agent on your own computer to:

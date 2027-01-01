@@ -1,5 +1,6 @@
 ---
 title: One-line goal prompt for GPT Astra 6.3 in persistence mode
+for: Writing a one-line goal for GPT Astra on an unattended run of many hours, and what Claude can borrow from it
 source: https://x.com/skirano/status/2131468244158726622
 author: Pietro Schirano (@skirano)
 target: gpt (Astra 6.3, persistence mode)

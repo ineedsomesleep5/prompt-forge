@@ -10,6 +10,7 @@ added: 2026-12-11
 engine: three.js
 cost: varies by skill
 tested: not run here
+tags: [three-js, film, landing-page, websites, browser-game, arpg, hud, inventory, enemies, combat, illustration]
 ---
 
 # Meng To's Skills

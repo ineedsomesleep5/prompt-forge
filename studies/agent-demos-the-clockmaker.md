@@ -1,10 +1,14 @@
 ---
 title: The Clockmaker (and the Agent Demos brief style)
+for: Writing a long, strict brief for a short film made in code, with proof steps and a frame-perfect video
 source: https://github.com/RezAIT00/agent-demos/blob/main/prompts/the-clockmaker/prompt.md
 author: RezAIT00
 target: coding agents (Claude Code, Codex, OpenCode, Antigravity)
 tags: [code-film, three-js, long-brief, proof-gates, agents]
 added: 2026-12-09
+engine: three.js
+license: none stated
+tested: not run here
 ---
 
 # Study: The Clockmaker (and the Agent Demos brief style)
